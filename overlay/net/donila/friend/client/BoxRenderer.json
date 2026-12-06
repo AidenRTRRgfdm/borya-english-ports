@@ -1,0 +1,61 @@
+{
+ "before": "b30d8346247d1d67e4306d9f7b6ebb0c0bf0972fc29e32c448fb04de88fffad0",
+ "after": "827ab077cb8428bf0a3b928e1e1fea6609397da436789372371b67fbf12b9d38",
+ "edits": [
+  [
+   78,
+   122,
+   ""
+  ],
+  [
+   170,
+   685,
+   ""
+  ],
+  [
+   766,
+   931,
+   ""
+  ],
+  [
+   1790,
+   1888,
+   "\n            if (client.level"
+  ],
+  [
+   1962,
+   2128,
+   "\n\n"
+  ],
+  [
+   2331,
+   2379,
+   "OverlayGeometry.box("
+  ],
+  [
+   2530,
+   2578,
+   "OverlayGeometry.box("
+  ],
+  [
+   2722,
+   2770,
+   "OverlayGeometry.box("
+  ],
+  [
+   2885,
+   2930,
+   "box);\n"
+  ],
+  [
+   2992,
+   3909,
+   "BoxReport box) {\n        if (box.hasA() && box.hasB()) OverlayGeometry.outline(whole(box.a(),box.b()), EDGE);"
+  ],
+  [
+   4285,
+   5613,
+   ""
+  ]
+ ]
+}

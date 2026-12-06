@@ -1,0 +1,51 @@
+{
+ "before": "f0638861e33bc271040a5b9b495d3813b6fad122e710426a97c2b6bdeaf53106",
+ "after": "12e84ee32c19803776125d2640cc19a3b23c3f3f85ea6e4aa9bf30f964ee9ff4",
+ "edits": [
+  [
+   740,
+   752,
+   "EntitySpawnReason"
+  ],
+  [
+   1157,
+   1237,
+   "net.minecraft.world.level.saveddata.SavedDataType<Появление> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_borya_appeared\", Появление::new, Появление::load, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   1902,
+   1911,
+   "Or(\"решено\", false"
+  ],
+  [
+   3789,
+   3816,
+   ""
+  ],
+  [
+   3981,
+   3988,
+   "l"
+  ],
+  [
+   4317,
+   4324,
+   "l"
+  ],
+  [
+   4552,
+   4552,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   5135,
+   5139,
+   "snap"
+  ],
+  [
+   5296,
+   5308,
+   "EntitySpawnReason"
+  ]
+ ]
+}

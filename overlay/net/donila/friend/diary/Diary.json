@@ -1,0 +1,21 @@
+{
+ "before": "2725af0fccb641ff16a713d88f088cbd3f1adb4445483c8847ec17937631ada3",
+ "after": "873082174bf23ff2f50c2e647cba666323e24c1b9090250b17b5e489eec6bb5b",
+ "edits": [
+  [
+   7375,
+   7388,
+   "OrEmpty(\"Журнал\""
+  ],
+  [
+   7494,
+   7544,
+   "OrEmpty(i);\n                long id = one.getLongOr(\"номер\", 0L"
+  ],
+  [
+   7718,
+   8195,
+   "Or(\"когда\", 0L),\n                            one.getStringOr(\"что\", \"\"),\n                            one.getStringOr(\"с\", \"\"),\n                            one.getStringOr(\"вещь\", \"\"),\n                            Math.max(1, one.getIntOr(\"сколько\", 0)),\n                            one.getStringOr(\"дело\", \"\"),\n                            one.getStringOr(\"почему\", \"\"),\n                            one.getStringOr(\"кому\", \"\"),\n                            one.getStringOr(\"где\", \"\"),\n                            one.getStringOr(\"когда\", \""
+  ]
+ ]
+}

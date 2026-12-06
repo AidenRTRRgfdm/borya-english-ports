@@ -1,0 +1,131 @@
+{
+ "before": "97126575dd2c7d8ecfeea692477ffcdfe517d0c34dc59d63f6463be59b082e4f",
+ "after": "ab778f855f341f0fb9bc3019daca3d4e687e12526b3a5881e1b6a9d65d3aa4f0",
+ "edits": [
+  [
+   33,
+   33,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   1000,
+   1137,
+   "\n\n"
+  ],
+  [
+   1258,
+   1382,
+   "\nimport net.minecraft.world.item.ToolMaterial"
+  ],
+  [
+   2794,
+   2865,
+   "is(net.minecraft.tags.ItemTags.SWORDS) && Gear.material(чем) != null"
+  ],
+  [
+   2911,
+   2931,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   2981,
+   3001,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   3052,
+   3149,
+   "Gear.material(чем) != ToolMaterial.IRON && Gear.material(чем) != ToolMaterial.GOLD) {\n            return Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   3305,
+   3552,
+   "Gear.armor(чем)) {\n            String материал = Gear.armorMaterial(чем);\n            if (материал.equals(\"copper\") || материал.equals(\"leather\") || материал.equals(\"chainmail\") || материал.equals(\"turtle_scute\""
+  ],
+  [
+   3623,
+   3749,
+   "\"iron\") && !материал.equals(\"gold\")) {\n                return материал.equals(\"diamond\""
+  ],
+  [
+   9301,
+   9357,
+   "Gear.material(меч) != null ? Gear.material(меч).a"
+  ],
+  [
+   11864,
+   11967,
+   "Gear.armor(часть)\n            ? Gear.protection(часть"
+  ],
+  [
+   18335,
+   18479,
+   "sendSystemMessage(Component.translatable(меч > 0 ? \"mcfriend.gear.no_sword\" : \"mcfriend.gear.no_armor\").withStyle(ChatFormatting.GRAY)"
+  ],
+  [
+   19683,
+   19822,
+   "sendSystemMessage(Component.translatable(щит ? \"mcfriend.gear.no_shield\" : \"mcfriend.gear.no_bow\").withStyle(ChatFormatting.GRAY)"
+  ],
+  [
+   20252,
+   20332,
+   "Gear.material(чем) != null) {\n            return Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   20409,
+   20429,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   20529,
+   20549,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   20635,
+   20696,
+   "Gear.material(чем) == ToolMaterial.GOLD ? \"золотой\" : (Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   20902,
+   21069,
+   "Gear.armor(чем)) {\n            String материал = Gear.armorMaterial(чем);\n            return материал.equals(\"leather\""
+  ],
+  [
+   21155,
+   21175,
+   "\"chainmail\""
+  ],
+  [
+   21288,
+   21307,
+   "\"iron\""
+  ],
+  [
+   21442,
+   21461,
+   "\"gold\""
+  ],
+  [
+   21619,
+   21641,
+   "\"diamond\""
+  ],
+  [
+   21771,
+   21795,
+   "\"netherite\""
+  ],
+  [
+   24222,
+   24325,
+   "Gear.armor(s)) {\n                EquipmentSlot место = Gear.slot(s"
+  ],
+  [
+   26745,
+   26811,
+   "Or(\"ПросилМеч\", 0);\n        this.просилБроню = тег.getIntOr(\"ПросилБроню\", 0"
+  ]
+ ]
+}

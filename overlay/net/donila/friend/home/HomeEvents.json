@@ -1,0 +1,81 @@
+{
+ "before": "414ad54cd46dd6a776ccbb6c7b2e14b17543a4223497be9799d94395f0aff916",
+ "after": "ba84bbe9a2d4ee0b4dcbbb4fb3ce4669bab48b300891b1027cfc229ef70e7fe1",
+ "edits": [
+  [
+   6060,
+   6067,
+   "l"
+  ],
+  [
+   17095,
+   17102,
+   "l"
+  ],
+  [
+   26344,
+   26416,
+   "OrEmpty(\"СобытияДома\");\n            ListTag прежние = с.getListOrEmpty(\"объявлено\""
+  ],
+  [
+   26530,
+   26634,
+   "OrEmpty(i);\n                HomeEvents.Место м = new HomeEvents.Место(точка.getDoubleOr(\"x\", 0d), точка.getDoubleOr(\"z\", 0d"
+  ],
+  [
+   26873,
+   26885,
+   "OrEmpty(\"места\""
+  ],
+  [
+   26997,
+   27058,
+   "OrEmpty(i);\n                ListTag метки = точка.getListOrEmpty(\"метки\""
+  ],
+  [
+   27221,
+   27223,
+   "Or(k, \"\""
+  ],
+  [
+   27319,
+   27345,
+   "Or(\"x\", 0d), точка.getDoubleOr(\"z\", 0d"
+  ],
+  [
+   27480,
+   27497,
+   "Or(\"первыйДосказан\", 0L"
+  ],
+  [
+   27721,
+   27729,
+   "Or(\"почти\", false"
+  ],
+  [
+   28000,
+   28065,
+   ".orElseGet(() -> new byte[0]);\n                    long[] сказан = точка.getLongArray(\"сказан\").orElseGet(() -> new long[0]"
+  ],
+  [
+   28414,
+   28475,
+   ".orElseGet(() -> new long[0]);\n                    int[] знаки = точка.getIntArray(\"знаки\").orElseGet(() -> new int[0]"
+  ],
+  [
+   28759,
+   28770,
+   "Or(\"отложено\", 0L"
+  ],
+  [
+   28880,
+   28890,
+   "Or(\"ступень\", (byte)0"
+  ],
+  [
+   29243,
+   29255,
+   "Or(\"последнее\", 0L"
+  ]
+ ]
+}

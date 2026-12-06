@@ -1,0 +1,86 @@
+{
+ "before": "5c1927c5702ccba74e6730b2e90976550b39428b996c2dc8f1e5c533696495ae",
+ "after": "ba1f64cf4238abcf2609291748d36d00e456c1a87e0db6da154d743d3d09421e",
+ "edits": [
+  [
+   16716,
+   16735,
+   "store(\"rainOwner\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   16918,
+   16933,
+   "store(\"owner\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   18248,
+   18431,
+   "OrEmpty(\"СвояШахта\");\n            if (т.read(\"rainOwner\", net.minecraft.core.UUIDUtil.CODEC).isPresent()) {\n                this.послеДождяЧей = т.read(\"rainOwner\", net.minecraft.core.UUIDUtil.CODEC).orElse(null);\n                this.послеДождяС = Math.min(т.getLongOr(\"rainSince\", 0L"
+  ],
+  [
+   18546,
+   18554,
+   "Or(\"entry\", 0L"
+  ],
+  [
+   18618,
+   18618,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   18998,
+   18998,
+   "OrEmpty"
+  ],
+  [
+   19235,
+   19235,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   19370,
+   19370,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   19500,
+   19500,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   19634,
+   19643,
+   "Or(\"button\", false"
+  ],
+  [
+   19729,
+   19729,
+   "OrEmpty"
+  ],
+  [
+   19832,
+   20111,
+   "read(\"owner\", net.minecraft.core.UUIDUtil.CODEC).isPresent() ? п.read(\"owner\", net.minecraft.core.UUIDUtil.CODEC).orElse(null) : null;\n                поход.начат = Math.min(п.getLongOr(\"start\", 0L), сейчас);\n                поход.норма = Math.max(1, п.getIntOr(\"quota\", 0));\n                int[] доля = п.getIntArray(\"share\").orElseGet(() -> new int[0]);\n                int[] добыто = п.getIntArray(\"got\").orElseGet(() -> new int[0]"
+  ],
+  [
+   20371,
+   20371,
+   ".orElseGet(() -> new int[0])"
+  ],
+  [
+   20606,
+   20612,
+   "Or(\"step\", \""
+  ],
+  [
+   20798,
+   21136,
+   "Or(\"follow\", false);\n                поход.бросил = п.getStringOr(\"quit\", \"\");\n                поход.неРаньше = п.contains(\"notBefore\") ? Math.min(п.getLongOr(\"notBefore\", 0L), сейчас + 1200L) : -1L;\n                поход.гость = п.getBooleanOr(\"guest\", false);\n                поход.согнали = п.getIntOr(\"scared\", 0);\n                this.наверхСам = п.getBooleanOr(\"upself\", false"
+  ],
+  [
+   29878,
+   30249,
+   "Or(\"landing\", 0L));\n                this.вдоль = Math.floorMod(т.getIntOr(\"along\", 0), 4);\n                int[] длина = т.getIntArray(\"length\").orElseGet(() -> new int[0]);\n                int[] веткиДо = т.getIntArray(\"branchesUpTo\").orElseGet(() -> new int[0]);\n                int[] ветка = т.getIntArray(\"branch\").orElseGet(() -> new int[0]);\n                byte[] закрыт = т.getByteArray(\"closed\").orElseGet(() -> new byte[0]);\n                byte[] ветки = т.getByteArray(\"branchClosed\").orElseGet(() -> new byte[0]"
+  ]
+ ]
+}

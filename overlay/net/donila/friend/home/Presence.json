@@ -1,0 +1,46 @@
+{
+ "before": "09560d40db17ea2494a7885b6bdaab3d9e22d3b6fb6651ce1a80e3c13592e48b",
+ "after": "91fc3d53228a7ca52e285a55c072e451f9861a0b99c28460f9eae20fe43e92f0",
+ "edits": [
+  [
+   833,
+   910,
+   "net.minecraft.world.level.saveddata.SavedDataType<Presence> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_presence\", Presence::new, Presence::load, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   1310,
+   1331,
+   ""
+  ],
+  [
+   1608,
+   1615,
+   "l"
+  ],
+  [
+   1814,
+   1819,
+   "DarkOutside"
+  ],
+  [
+   6111,
+   6127,
+   "store(\"player\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   6565,
+   6579,
+   "OrEmpty(\"players\""
+  ],
+  [
+   6682,
+   6850,
+   "OrEmpty(i);\n            long[] ключи = один.getLongArray(\"cells\").orElseGet(() -> new long[0]);\n            int[] секунды = один.getIntArray(\"seconds\").orElseGet(() -> new int[0]);\n            long[] тики = один.getLongArray(\"ticks\").orElseGet(() -> new long[0]"
+  ],
+  [
+   7330,
+   7346,
+   "read(\"player\", net.minecraft.core.UUIDUtil.CODEC).orElse(null"
+  ]
+ ]
+}

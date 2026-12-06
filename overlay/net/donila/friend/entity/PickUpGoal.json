@@ -1,0 +1,11 @@
+{
+ "before": "90bdaf172190c67b7b465f7eeeb6a9237eaeac03edca12d5fabcfe5bd8fecde1",
+ "after": "2e4752729570c47de461ee0e75beb197d479525d064324b0f7c9cf9c8f45869c",
+ "edits": [
+  [
+   2435,
+   2449,
+   "level() instanceof net.minecraft.server.level.ServerLevel level && this.friend.wantsToPickUp(level, "
+  ]
+ ]
+}

@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "nautilus_1",
+    "topic": "nautilus",
+    "since": "1.21.11",
+    "text": "If we're riding that thing, my paws stay inside the shell.",
+    "triggers": [
+      "entity:nautilus"
+    ]
+  },
+  {
+    "id": "nautilus_2",
+    "topic": "nautilus",
+    "since": "1.21.11",
+    "text": "A sea monster with a taste for pufferfish. Finally, a picky eater I respect.",
+    "triggers": [
+      "entity:nautilus"
+    ]
+  },
+  {
+    "id": "zombie_nautilus_1",
+    "topic": "zombie_nautilus",
+    "since": "1.21.11",
+    "text": "The shell looks fine. The rest of him? Bit past fresh.",
+    "triggers": [
+      "entity:zombie_nautilus"
+    ]
+  },
+  {
+    "id": "zombie_nautilus_2",
+    "topic": "zombie_nautilus",
+    "since": "1.21.11",
+    "text": "Watch the saddle. Sometimes there's a drowned up there with a trident.",
+    "triggers": [
+      "entity:zombie_nautilus"
+    ]
+  },
+  {
+    "id": "camel_husk_1",
+    "topic": "camel_husk",
+    "since": "1.21.11",
+    "text": "That camel's all legs and bad news.",
+    "triggers": [
+      "entity:camel_husk"
+    ]
+  },
+  {
+    "id": "camel_husk_2",
+    "topic": "camel_husk",
+    "since": "1.21.11",
+    "text": "A desert camel that already died of thirst. Delightful.",
+    "triggers": [
+      "entity:camel_husk"
+    ]
+  },
+  {
+    "id": "parched_1",
+    "topic": "parched",
+    "since": "1.21.11",
+    "text": "See that dusty skeleton? Duck before it draws.",
+    "triggers": [
+      "entity:parched"
+    ]
+  },
+  {
+    "id": "parched_2",
+    "topic": "parched",
+    "since": "1.21.11",
+    "text": "Those arrows make your arms feel like wet noodles. I'd dodge.",
+    "triggers": [
+      "entity:parched"
+    ]
+  },
+  {
+    "id": "zombie_horse_1",
+    "topic": "zombie_horse",
+    "since": "1.21.11",
+    "text": "Nice horse. Shame about the smell.",
+    "triggers": [
+      "entity:zombie_horse"
+    ]
+  },
+  {
+    "id": "zombie_horse_2",
+    "topic": "zombie_horse",
+    "since": "1.21.11",
+    "text": "If the horse starts nibbling, don't offer it your hand.",
+    "triggers": [
+      "entity:zombie_horse"
+    ]
+  },
+  {
+    "id": "spear_1",
+    "topic": "spear",
+    "since": "1.21.11",
+    "text": "Long reach. I like this plan from way back here.",
+    "triggers": [
+      "item:copper_spear",
+      "item:diamond_spear",
+      "item:golden_spear",
+      "item:iron_spear",
+      "item:netherite_spear",
+      "item:stone_spear",
+      "item:wooden_spear"
+    ]
+  },
+  {
+    "id": "spear_2",
+    "topic": "spear",
+    "since": "1.21.11",
+    "text": "Get a running start. I'll keep score.",
+    "triggers": [
+      "item:copper_spear",
+      "item:diamond_spear",
+      "item:golden_spear",
+      "item:iron_spear",
+      "item:netherite_spear",
+      "item:stone_spear",
+      "item:wooden_spear"
+    ]
+  },
+  {
+    "id": "nautilus_armor_1",
+    "topic": "nautilus_armor",
+    "since": "1.21.11",
+    "text": "Armor for a creature born wearing a shell. Spoiled little thing.",
+    "triggers": [
+      "item:copper_nautilus_armor",
+      "item:diamond_nautilus_armor",
+      "item:golden_nautilus_armor",
+      "item:iron_nautilus_armor",
+      "item:netherite_nautilus_armor"
+    ]
+  },
+  {
+    "id": "nautilus_armor_2",
+    "topic": "nautilus_armor",
+    "since": "1.21.11",
+    "text": "Ooh, fancy diving gear. Does the shell get polished separately?",
+    "triggers": [
+      "item:copper_nautilus_armor",
+      "item:diamond_nautilus_armor",
+      "item:golden_nautilus_armor",
+      "item:iron_nautilus_armor",
+      "item:netherite_nautilus_armor"
+    ]
+  },
+  {
+    "id": "horse_armor_1",
+    "topic": "horse_armor",
+    "since": "1.21.11",
+    "text": "Netherite for the horse? Remind me to come back as a horse.",
+    "triggers": [
+      "item:netherite_horse_armor"
+    ]
+  },
+  {
+    "id": "copper_golem_1",
+    "topic": "copper_golem",
+    "since": "1.21.11",
+    "text": "Hey, little copper guy! Want to sort my pockets next?",
+    "triggers": [
+      "entity:copper_golem"
+    ]
+  },
+  {
+    "id": "copper_golem_2",
+    "topic": "copper_golem",
+    "since": "1.21.11",
+    "text": "Look at him work. I usually just label one chest 'stuff.'",
+    "triggers": [
+      "entity:copper_golem"
+    ]
+  },
+  {
+    "id": "copper_chest_1",
+    "topic": "copper_chest",
+    "since": "1.21.11",
+    "text": "A copper chest. That's where the little golem starts his rounds.",
+    "triggers": [
+      "block:copper_chest",
+      "block:exposed_copper_chest",
+      "block:oxidized_copper_chest",
+      "block:waxed_copper_chest",
+      "block:waxed_exposed_copper_chest",
+      "block:waxed_oxidized_copper_chest",
+      "block:waxed_weathered_copper_chest",
+      "block:weathered_copper_chest",
+      "item:copper_chest",
+      "item:exposed_copper_chest",
+      "item:oxidized_copper_chest",
+      "item:waxed_copper_chest",
+      "item:waxed_exposed_copper_chest",
+      "item:waxed_oxidized_copper_chest",
+      "item:waxed_weathered_copper_chest",
+      "item:weathered_copper_chest"
+    ]
+  },
+  {
+    "id": "copper_statue_1",
+    "topic": "copper_statue",
+    "since": "1.21.11",
+    "text": "He froze halfway through his shift. An axe ought to wake him up.",
+    "triggers": [
+      "block:copper_golem_statue",
+      "block:exposed_copper_golem_statue",
+      "block:oxidized_copper_golem_statue",
+      "block:waxed_copper_golem_statue",
+      "block:waxed_exposed_copper_golem_statue",
+      "block:waxed_oxidized_copper_golem_statue",
+      "block:waxed_weathered_copper_golem_statue",
+      "block:weathered_copper_golem_statue",
+      "item:copper_golem_statue",
+      "item:exposed_copper_golem_statue",
+      "item:oxidized_copper_golem_statue",
+      "item:waxed_copper_golem_statue",
+      "item:waxed_exposed_copper_golem_statue",
+      "item:waxed_oxidized_copper_golem_statue",
+      "item:waxed_weathered_copper_golem_statue",
+      "item:weathered_copper_golem_statue"
+    ]
+  },
+  {
+    "id": "shelf_1",
+    "topic": "shelf",
+    "since": "1.21.11",
+    "text": "A shelf just wide enough for a cat to knock everything off.",
+    "triggers": [
+      "block:acacia_shelf",
+      "block:bamboo_shelf",
+      "block:birch_shelf",
+      "block:cherry_shelf",
+      "block:crimson_shelf",
+      "block:dark_oak_shelf",
+      "block:jungle_shelf",
+      "block:mangrove_shelf",
+      "block:oak_shelf",
+      "block:pale_oak_shelf",
+      "block:spruce_shelf",
+      "block:warped_shelf",
+      "item:acacia_shelf",
+      "item:bamboo_shelf",
+      "item:birch_shelf",
+      "item:cherry_shelf",
+      "item:crimson_shelf",
+      "item:dark_oak_shelf",
+      "item:jungle_shelf",
+      "item:mangrove_shelf",
+      "item:oak_shelf",
+      "item:pale_oak_shelf",
+      "item:spruce_shelf",
+      "item:warped_shelf"
+    ]
+  },
+  {
+    "id": "happy_ghast_1",
+    "topic": "happy_ghast",
+    "since": "1.21.11",
+    "text": "Wait, that one's smiling. Is it smiling at us?",
+    "triggers": [
+      "entity:happy_ghast"
+    ]
+  },
+  {
+    "id": "happy_ghast_2",
+    "topic": "happy_ghast",
+    "since": "1.21.11",
+    "text": "A flying friend with room for passengers. I call the front!",
+    "triggers": [
+      "entity:happy_ghast"
+    ]
+  },
+  {
+    "id": "dried_ghast_1",
+    "topic": "dried_ghast",
+    "since": "1.21.11",
+    "text": "Poor dried-up thing. Let's find it some water.",
+    "triggers": [
+      "item:dried_ghast",
+      "block:dried_ghast"
+    ]
+  },
+  {
+    "id": "dried_ghast_2",
+    "topic": "dried_ghast",
+    "since": "1.21.11",
+    "text": "It's a ghast you can hold in one paw. For now.",
+    "triggers": [
+      "item:dried_ghast",
+      "block:dried_ghast"
+    ]
+  },
+  {
+    "id": "harness_1",
+    "topic": "harness",
+    "since": "1.21.11",
+    "text": "Hang this on a happy ghast and we've got ourselves a ride.",
+    "triggers": [
+      "item:black_harness",
+      "item:blue_harness",
+      "item:brown_harness",
+      "item:cyan_harness",
+      "item:gray_harness",
+      "item:green_harness",
+      "item:light_blue_harness",
+      "item:light_gray_harness",
+      "item:lime_harness",
+      "item:magenta_harness",
+      "item:orange_harness",
+      "item:pink_harness",
+      "item:purple_harness",
+      "item:red_harness",
+      "item:white_harness",
+      "item:yellow_harness"
+    ]
+  },
+  {
+    "id": "creaking_1",
+    "topic": "creaking",
+    "since": "1.21.11",
+    "text": "I'm watching the tree. You do the blinking.",
+    "triggers": [
+      "entity:creaking"
+    ]
+  },
+  {
+    "id": "creaking_2",
+    "topic": "creaking",
+    "since": "1.21.11",
+    "text": "That one's got a heart somewhere else. Look in the logs.",
+    "triggers": [
+      "entity:creaking"
+    ]
+  },
+  {
+    "id": "creaking_heart_1",
+    "topic": "creaking_heart",
+    "since": "1.21.11",
+    "text": "A tree with a heartbeat. Put your ear up to it. Your ear first.",
+    "triggers": [
+      "item:creaking_heart",
+      "block:creaking_heart"
+    ]
+  },
+  {
+    "id": "pale_garden_1",
+    "topic": "pale_garden",
+    "since": "1.21.11",
+    "text": "Even the leaves look like they've seen a ghost.",
+    "triggers": [
+      "biome:pale_garden"
+    ]
+  },
+  {
+    "id": "pale_garden_2",
+    "topic": "pale_garden",
+    "since": "1.21.11",
+    "text": "Quiet here. If a tree starts walking, we're leaving.",
+    "triggers": [
+      "biome:pale_garden"
+    ]
+  },
+  {
+    "id": "eyeblossom_1",
+    "topic": "eyeblossom",
+    "since": "1.21.11",
+    "text": "An eyeblossom. Imagine waking up just to watch us walk past.",
+    "triggers": [
+      "block:open_eyeblossom",
+      "block:closed_eyeblossom",
+      "item:open_eyeblossom",
+      "item:closed_eyeblossom"
+    ]
+  },
+  {
+    "id": "resin_1",
+    "topic": "resin",
+    "since": "1.21.11",
+    "text": "Resin. You carry it. Last time it took an hour to get out of my fur.",
+    "triggers": [
+      "item:resin_clump",
+      "block:resin_clump"
+    ]
+  },
+  {
+    "id": "firefly_bush_1",
+    "topic": "firefly_bush",
+    "since": "1.21.11",
+    "text": "A bush full of tiny lights. Let's come back after dark.",
+    "triggers": [
+      "block:firefly_bush",
+      "item:firefly_bush"
+    ]
+  },
+  {
+    "id": "wildflowers_1",
+    "topic": "wildflowers",
+    "since": "1.21.11",
+    "text": "Little yellow flowers! Leave a few here for the bees.",
+    "triggers": [
+      "block:wildflowers",
+      "item:wildflowers"
+    ]
+  },
+  {
+    "id": "leaf_litter_1",
+    "topic": "leaf_litter",
+    "since": "1.21.11",
+    "text": "Crunchy leaves. So much for sneaking up on anything.",
+    "triggers": [
+      "block:leaf_litter",
+      "item:leaf_litter"
+    ]
+  },
+  {
+    "id": "bundle_1",
+    "topic": "bundle",
+    "since": "1.21.11",
+    "text": "Another pocket for your pockets. Can you fit a fish in there?",
+    "triggers": [
+      "item:bundle",
+      "item:black_bundle",
+      "item:blue_bundle",
+      "item:brown_bundle",
+      "item:cyan_bundle",
+      "item:gray_bundle",
+      "item:green_bundle",
+      "item:light_blue_bundle",
+      "item:light_gray_bundle",
+      "item:lime_bundle",
+      "item:magenta_bundle",
+      "item:orange_bundle",
+      "item:pink_bundle",
+      "item:purple_bundle",
+      "item:red_bundle",
+      "item:white_bundle",
+      "item:yellow_bundle"
+    ]
+  },
+  {
+    "id": "golden_dandelion_1",
+    "topic": "golden_dandelion",
+    "since": "26.1",
+    "text": "A golden dandelion! Give one to a baby and it'll stay little.",
+    "triggers": [
+      "item:golden_dandelion",
+      "block:golden_dandelion"
+    ]
+  },
+  {
+    "id": "golden_dandelion_2",
+    "topic": "golden_dandelion",
+    "since": "26.1",
+    "text": "The flower keeps them small. A second one lets them grow again.",
+    "triggers": [
+      "item:golden_dandelion",
+      "block:golden_dandelion"
+    ]
+  },
+  {
+    "id": "kitten_1",
+    "topic": "kitten",
+    "since": "26.1",
+    "text": "Look at those paws! Mine used to be that small.",
+    "triggers": [
+      "baby:cat"
+    ]
+  },
+  {
+    "id": "kitten_2",
+    "topic": "kitten",
+    "since": "26.1",
+    "text": "Come on, little whiskers. Show me your fiercest meow.",
+    "triggers": [
+      "baby:cat"
+    ]
+  },
+  {
+    "id": "puppy_1",
+    "topic": "puppy",
+    "since": "26.1",
+    "text": "That puppy's trying so hard to sound tough.",
+    "triggers": [
+      "baby:wolf"
+    ]
+  },
+  {
+    "id": "puppy_2",
+    "topic": "puppy",
+    "since": "26.1",
+    "text": "I'd scratch its ears, but then we'd have to take it home.",
+    "triggers": [
+      "baby:wolf"
+    ]
+  },
+  {
+    "id": "piglet_1",
+    "topic": "piglet",
+    "since": "26.1",
+    "text": "I heard that squeak. You can't sneak up on me, piglet.",
+    "triggers": [
+      "baby:pig"
+    ]
+  },
+  {
+    "id": "piglet_2",
+    "topic": "piglet",
+    "since": "26.1",
+    "text": "Tiny snout, giant opinions.",
+    "triggers": [
+      "baby:pig"
+    ]
+  },
+  {
+    "id": "chick_1",
+    "topic": "chick",
+    "since": "26.1",
+    "text": "A little puff of yellow with two feet sticking out!",
+    "triggers": [
+      "baby:chicken"
+    ]
+  },
+  {
+    "id": "chick_2",
+    "topic": "chick",
+    "since": "26.1",
+    "text": "Did that peep come from the ground? Oh. Hello, chick.",
+    "triggers": [
+      "baby:chicken"
+    ]
+  },
+  {
+    "id": "foal_1",
+    "topic": "foal",
+    "since": "26.1",
+    "text": "Look at those long legs. Someone's still learning how to steer.",
+    "triggers": [
+      "baby:horse"
+    ]
+  },
+  {
+    "id": "foal_2",
+    "topic": "foal",
+    "since": "26.1",
+    "text": "Give the foal a little room. Its brakes are brand new.",
+    "triggers": [
+      "baby:horse"
+    ]
+  },
+  {
+    "id": "calf_1",
+    "topic": "calf",
+    "since": "26.1",
+    "text": "That calf's nose is nearly as big as its face.",
+    "triggers": [
+      "baby:cow"
+    ]
+  },
+  {
+    "id": "bunny_1",
+    "topic": "bunny",
+    "since": "26.1",
+    "text": "Did a cotton ball just hop past my foot?",
+    "triggers": [
+      "baby:rabbit"
+    ]
+  },
+  {
+    "id": "name_tag_1",
+    "topic": "name_tag",
+    "since": "26.1",
+    "text": "Paper, a metal nugget, and a name. Write something nice.",
+    "triggers": [
+      "item:name_tag"
+    ]
+  },
+  {
+    "id": "sulfur_cube_1",
+    "topic": "sulfur_cube",
+    "since": "26.2",
+    "text": "That cube wants your block. Offer it something interesting.",
+    "triggers": [
+      "entity:sulfur_cube"
+    ]
+  },
+  {
+    "id": "sulfur_cube_2",
+    "topic": "sulfur_cube",
+    "since": "26.2",
+    "text": "Try shears if you want your block back. Asking nicely didn't work.",
+    "triggers": [
+      "entity:sulfur_cube"
+    ]
+  },
+  {
+    "id": "cube_bucket_1",
+    "topic": "cube_bucket",
+    "since": "26.2",
+    "text": "A whole cube in a round bucket. Don't ask me how that works.",
+    "triggers": [
+      "item:sulfur_cube_bucket"
+    ]
+  },
+  {
+    "id": "cube_bucket_2",
+    "topic": "cube_bucket",
+    "since": "26.2",
+    "text": "Hold that bucket steady. Our passenger has corners.",
+    "triggers": [
+      "item:sulfur_cube_bucket"
+    ]
+  },
+  {
+    "id": "sulfur_caves_1",
+    "topic": "sulfur_caves",
+    "since": "26.2",
+    "text": "Yellow rock, red rock, and that smell. Sulfur caves.",
+    "triggers": [
+      "biome:sulfur_caves"
+    ]
+  },
+  {
+    "id": "sulfur_caves_2",
+    "topic": "sulfur_caves",
+    "since": "26.2",
+    "text": "Watch the pools. My nose says there's trouble in the bubbles.",
+    "triggers": [
+      "biome:sulfur_caves"
+    ]
+  },
+  {
+    "id": "potent_sulfur_1",
+    "topic": "potent_sulfur",
+    "since": "26.2",
+    "text": "That's the strong stuff. Mind the gas above the water.",
+    "triggers": [
+      "block:potent_sulfur",
+      "item:potent_sulfur"
+    ]
+  },
+  {
+    "id": "potent_sulfur_2",
+    "topic": "potent_sulfur",
+    "since": "26.2",
+    "text": "Potent sulfur. Suddenly I'm grateful my nose is this small.",
+    "triggers": [
+      "block:potent_sulfur",
+      "item:potent_sulfur"
+    ]
+  },
+  {
+    "id": "sulfur_spike_1",
+    "topic": "sulfur_spike",
+    "since": "26.2",
+    "text": "I wouldn't brush my tail on one of those spikes.",
+    "triggers": [
+      "block:sulfur_spike",
+      "item:sulfur_spike"
+    ]
+  },
+  {
+    "id": "cinnabar_1",
+    "topic": "cinnabar",
+    "since": "26.2",
+    "text": "That red stone is cinnabar. It'd look good around a fireplace.",
+    "triggers": [
+      "block:cinnabar",
+      "item:cinnabar"
+    ]
+  },
+  {
+    "id": "sulfur_1",
+    "topic": "sulfur",
+    "since": "26.2",
+    "text": "Good yellow stone. Pity we can't leave the smell underground.",
+    "triggers": [
+      "block:sulfur",
+      "item:sulfur"
+    ]
+  },
+  {
+    "id": "bounce_1",
+    "topic": "bounce",
+    "since": "26.2",
+    "text": "The label says Bounce. Go on, find a jukebox.",
+    "triggers": [
+      "item:music_disc_bounce"
+    ]
+  },
+  {
+    "id": "dappled_forest_1",
+    "topic": "dappled_forest",
+    "since": "26.3",
+    "text": "The light keeps moving through these leaves. I could chase it all day.",
+    "triggers": [
+      "biome:dappled_forest"
+    ]
+  },
+  {
+    "id": "dappled_forest_2",
+    "topic": "dappled_forest",
+    "since": "26.3",
+    "text": "Those poplars make this a fine place for a nap.",
+    "triggers": [
+      "biome:dappled_forest"
+    ]
+  },
+  {
+    "id": "poplar_leaves_1",
+    "topic": "poplar_leaves",
+    "since": "26.3",
+    "text": "Red, orange, yellow. The poplars got the good colors.",
+    "triggers": [
+      "block:orange_poplar_leaves",
+      "block:red_poplar_leaves",
+      "block:yellow_poplar_leaves",
+      "item:orange_poplar_leaves",
+      "item:red_poplar_leaves",
+      "item:yellow_poplar_leaves"
+    ]
+  },
+  {
+    "id": "poplar_wood_1",
+    "topic": "poplar_wood",
+    "since": "26.3",
+    "text": "Poplar wood. Save me a piece for a scratching post.",
+    "triggers": [
+      "block:poplar_log",
+      "item:poplar_log",
+      "block:poplar_planks",
+      "item:poplar_planks"
+    ]
+  },
+  {
+    "id": "shelf_mushroom_1",
+    "topic": "shelf_mushroom",
+    "since": "26.3",
+    "text": "A mushroom growing sideways. The tree's got its own little staircase.",
+    "triggers": [
+      "block:shelf_mushroom",
+      "item:shelf_mushroom"
+    ]
+  },
+  {
+    "id": "shelf_mushroom_2",
+    "topic": "shelf_mushroom",
+    "since": "26.3",
+    "text": "That mushroom's a bit springy. Bet I could land on it.",
+    "triggers": [
+      "block:shelf_mushroom",
+      "item:shelf_mushroom"
+    ]
+  },
+  {
+    "id": "red_shrub_1",
+    "topic": "red_shrub",
+    "since": "26.3",
+    "text": "Pretty little shrub. That red will be easy to spot on the way back.",
+    "triggers": [
+      "block:red_shrub",
+      "item:red_shrub"
+    ]
+  },
+  {
+    "id": "cushion_1",
+    "topic": "cushion",
+    "since": "26.3",
+    "text": "Put the cushion in the sunny spot. I'll test it thoroughly.",
+    "triggers": [
+      "item:black_cushion",
+      "item:blue_cushion",
+      "item:brown_cushion",
+      "item:cyan_cushion",
+      "item:gray_cushion",
+      "item:green_cushion",
+      "item:light_blue_cushion",
+      "item:light_gray_cushion",
+      "item:lime_cushion",
+      "item:magenta_cushion",
+      "item:orange_cushion",
+      "item:pink_cushion",
+      "item:purple_cushion",
+      "item:red_cushion",
+      "item:white_cushion",
+      "item:yellow_cushion",
+      "entity:cushion"
+    ]
+  },
+  {
+    "id": "cushion_2",
+    "topic": "cushion",
+    "since": "26.3",
+    "text": "A seat just my size. You can have the ground.",
+    "triggers": [
+      "item:black_cushion",
+      "item:blue_cushion",
+      "item:brown_cushion",
+      "item:cyan_cushion",
+      "item:gray_cushion",
+      "item:green_cushion",
+      "item:light_blue_cushion",
+      "item:light_gray_cushion",
+      "item:lime_cushion",
+      "item:magenta_cushion",
+      "item:orange_cushion",
+      "item:pink_cushion",
+      "item:purple_cushion",
+      "item:red_cushion",
+      "item:white_cushion",
+      "item:yellow_cushion",
+      "entity:cushion"
+    ]
+  },
+  {
+    "id": "straw_bed_1",
+    "topic": "straw_bed",
+    "since": "26.3",
+    "text": "A straw bed buys us one night. Home will still be home.",
+    "triggers": [
+      "item:straw_bed",
+      "block:straw_bed"
+    ]
+  },
+  {
+    "id": "straw_bed_2",
+    "topic": "straw_bed",
+    "since": "26.3",
+    "text": "Save that straw bed for the trail. It only lasts one sleep.",
+    "triggers": [
+      "item:straw_bed",
+      "block:straw_bed"
+    ]
+  },
+  {
+    "id": "camp_map_1",
+    "topic": "camp_map",
+    "since": "26.3",
+    "text": "An old campsite on that map? Maybe somebody left a kettle.",
+    "triggers": [
+      "item:abandoned_camp_map"
+    ]
+  },
+  {
+    "id": "camp_map_2",
+    "topic": "camp_map",
+    "since": "26.3",
+    "text": "Hold the camp map the right way up. I followed you last time.",
+    "triggers": [
+      "item:abandoned_camp_map"
+    ]
+  },
+  {
+    "id": "explorer_map_1",
+    "topic": "explorer_map",
+    "since": "26.3",
+    "text": "Another treasure map! You navigate. I'll watch where we're stepping.",
+    "triggers": [
+      "item:buried_ancient_city_map",
+      "item:buried_mineshaft_map",
+      "item:warm_ocean_ruins_map"
+    ]
+  },
+  {
+    "id": "wool_stairs_1",
+    "topic": "wool_stairs",
+    "since": "26.3",
+    "text": "Wool underfoot. Finally, stairs that understand paws.",
+    "triggers": [
+      "block:black_wool_stairs",
+      "block:blue_wool_stairs",
+      "block:brown_wool_stairs",
+      "block:cyan_wool_stairs",
+      "block:gray_wool_stairs",
+      "block:green_wool_stairs",
+      "block:light_blue_wool_stairs",
+      "block:light_gray_wool_stairs",
+      "block:lime_wool_stairs",
+      "block:magenta_wool_stairs",
+      "block:orange_wool_stairs",
+      "block:pink_wool_stairs",
+      "block:purple_wool_stairs",
+      "block:red_wool_stairs",
+      "block:white_wool_stairs",
+      "block:yellow_wool_stairs",
+      "item:black_wool_stairs",
+      "item:blue_wool_stairs",
+      "item:brown_wool_stairs",
+      "item:cyan_wool_stairs",
+      "item:gray_wool_stairs",
+      "item:green_wool_stairs",
+      "item:light_blue_wool_stairs",
+      "item:light_gray_wool_stairs",
+      "item:lime_wool_stairs",
+      "item:magenta_wool_stairs",
+      "item:orange_wool_stairs",
+      "item:pink_wool_stairs",
+      "item:purple_wool_stairs",
+      "item:red_wool_stairs",
+      "item:white_wool_stairs",
+      "item:yellow_wool_stairs",
+      "block:black_wool_slab",
+      "block:blue_wool_slab",
+      "block:brown_wool_slab",
+      "block:cyan_wool_slab",
+      "block:gray_wool_slab",
+      "block:green_wool_slab",
+      "block:light_blue_wool_slab",
+      "block:light_gray_wool_slab",
+      "block:lime_wool_slab",
+      "block:magenta_wool_slab",
+      "block:orange_wool_slab",
+      "block:pink_wool_slab",
+      "block:purple_wool_slab",
+      "block:red_wool_slab",
+      "block:white_wool_slab",
+      "block:yellow_wool_slab",
+      "item:black_wool_slab",
+      "item:blue_wool_slab",
+      "item:brown_wool_slab",
+      "item:cyan_wool_slab",
+      "item:gray_wool_slab",
+      "item:green_wool_slab",
+      "item:light_blue_wool_slab",
+      "item:light_gray_wool_slab",
+      "item:lime_wool_slab",
+      "item:magenta_wool_slab",
+      "item:orange_wool_slab",
+      "item:pink_wool_slab",
+      "item:purple_wool_slab",
+      "item:red_wool_slab",
+      "item:white_wool_slab",
+      "item:yellow_wool_slab"
+    ]
+  },
+  {
+    "id": "concrete_stairs_1",
+    "topic": "concrete_stairs",
+    "since": "26.3",
+    "text": "Colored concrete steps. Now we can build the stairs to match the house.",
+    "triggers": [
+      "block:black_concrete_stairs",
+      "block:blue_concrete_stairs",
+      "block:brown_concrete_stairs",
+      "block:cyan_concrete_stairs",
+      "block:gray_concrete_stairs",
+      "block:green_concrete_stairs",
+      "block:light_blue_concrete_stairs",
+      "block:light_gray_concrete_stairs",
+      "block:lime_concrete_stairs",
+      "block:magenta_concrete_stairs",
+      "block:orange_concrete_stairs",
+      "block:pink_concrete_stairs",
+      "block:purple_concrete_stairs",
+      "block:red_concrete_stairs",
+      "block:white_concrete_stairs",
+      "block:yellow_concrete_stairs",
+      "item:black_concrete_stairs",
+      "item:blue_concrete_stairs",
+      "item:brown_concrete_stairs",
+      "item:cyan_concrete_stairs",
+      "item:gray_concrete_stairs",
+      "item:green_concrete_stairs",
+      "item:light_blue_concrete_stairs",
+      "item:light_gray_concrete_stairs",
+      "item:lime_concrete_stairs",
+      "item:magenta_concrete_stairs",
+      "item:orange_concrete_stairs",
+      "item:pink_concrete_stairs",
+      "item:purple_concrete_stairs",
+      "item:red_concrete_stairs",
+      "item:white_concrete_stairs",
+      "item:yellow_concrete_stairs",
+      "block:black_concrete_slab",
+      "block:blue_concrete_slab",
+      "block:brown_concrete_slab",
+      "block:cyan_concrete_slab",
+      "block:gray_concrete_slab",
+      "block:green_concrete_slab",
+      "block:light_blue_concrete_slab",
+      "block:light_gray_concrete_slab",
+      "block:lime_concrete_slab",
+      "block:magenta_concrete_slab",
+      "block:orange_concrete_slab",
+      "block:pink_concrete_slab",
+      "block:purple_concrete_slab",
+      "block:red_concrete_slab",
+      "block:white_concrete_slab",
+      "block:yellow_concrete_slab",
+      "item:black_concrete_slab",
+      "item:blue_concrete_slab",
+      "item:brown_concrete_slab",
+      "item:cyan_concrete_slab",
+      "item:gray_concrete_slab",
+      "item:green_concrete_slab",
+      "item:light_blue_concrete_slab",
+      "item:light_gray_concrete_slab",
+      "item:lime_concrete_slab",
+      "item:magenta_concrete_slab",
+      "item:orange_concrete_slab",
+      "item:pink_concrete_slab",
+      "item:purple_concrete_slab",
+      "item:red_concrete_slab",
+      "item:white_concrete_slab",
+      "item:yellow_concrete_slab"
+    ]
+  }
+]

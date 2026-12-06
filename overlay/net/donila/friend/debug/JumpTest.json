@@ -1,0 +1,26 @@
+{
+ "before": "438407ea718e9de67b8f7401cddd5a9d20d57c66c040795100e2e9749b143f3d",
+ "after": "f8a24581633bc9cdb28a7ac5b03343d29c9493c14942a98508ff38b4463d5742",
+ "edits": [
+  [
+   3308,
+   3315,
+   "l"
+  ],
+  [
+   4494,
+   4498,
+   "snap"
+  ],
+  [
+   5022,
+   5026,
+   "snap"
+  ],
+  [
+   12775,
+   12839,
+   "sendOverlayMessage(Component.literal(\"[прыжок] \" + text)"
+  ]
+ ]
+}

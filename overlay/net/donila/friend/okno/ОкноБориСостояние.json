@@ -1,0 +1,11 @@
+{
+ "before": "a5702fb03238681d62728e42bc60401b9bc8723d0fab545f4b59ec6100371e68",
+ "after": "213a1c24dfd71b5097ba2adbda629c0e684d08df7b70716ddfb8575148fe2c7d",
+ "edits": [
+  [
+   1831,
+   1888,
+   "(float)(net.donila.friend.compat.WorldTime.sunAngle(б.level()) / (Math.PI * 2"
+  ]
+ ]
+}

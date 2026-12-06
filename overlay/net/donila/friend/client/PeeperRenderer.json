@@ -1,0 +1,41 @@
+{
+ "before": "ec98e9447d54c1e253d92493537d77bfb682f173d69755e7b9b2c78869bde558",
+ "after": "e7c115dec1b671d9dd88d14194126a49ecccdc9129179a4cc05d85fd05062490",
+ "edits": [
+  [
+   35,
+   117,
+   ""
+  ],
+  [
+   189,
+   189,
+   "player."
+  ],
+  [
+   416,
+   442,
+   "client.renderer.entity.state.AvatarRenderState;\nimport net.minecraft.resources.Identifier"
+  ],
+  [
+   445,
+   636,
+   "public class PeeperRenderer extends HumanoidMobRenderer<Peeper, AvatarRenderState, PlayerModel> {\n    private static final Identifier SKIN = net.donila.friend.McFriend.id(\"textures/entity/borya2.png\");"
+  ],
+  [
+   787,
+   792,
+   ""
+  ],
+  [
+   829,
+   913,
+   "    @Override public AvatarRenderState createRenderState() { return new CompanionRenderState(); }\n    @Override public void extractRenderState(Peeper entity, AvatarRenderState state, float partial) {\n        super.extractRenderState(entity, state, partial);\n        ((CompanionRenderState)state).capture(entity, partial)"
+  ],
+  [
+   921,
+   921,
+   "    @Override public Identifier getTextureLocation(AvatarRenderState state) { return SKIN; }\n"
+  ]
+ ]
+}

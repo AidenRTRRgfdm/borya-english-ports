@@ -1,0 +1,51 @@
+{
+ "before": "4fa9dd0fbc22c9de6e4d774d7922ed230c0ff60094607c734b51b89779b26d46",
+ "after": "bdd7357316c018ff9fd109bab6b3c5c7572e1c1d59ff519b6c8a42a1f7dcd1c7",
+ "edits": [
+  [
+   78,
+   122,
+   ""
+  ],
+  [
+   214,
+   312,
+   ""
+  ],
+  [
+   530,
+   596,
+   "rendertype.RenderTypes"
+  ],
+  [
+   2613,
+   2710,
+   "\n            if (мир"
+  ],
+  [
+   2842,
+   2886,
+   ""
+  ],
+  [
+   3219,
+   3395,
+   ""
+  ],
+  [
+   3663,
+   3689,
+   "float[][] corners = углы((Direction)s.getValue(BedBlock.FACING));\n                            context.submitNodes().submitCustomGeometry(стопка, RenderTypes.entityCutoutNoCull(ЛАПКА), (поза,кисть) -> {"
+  ],
+  [
+   3736,
+   3780,
+   "corners"
+  ],
+  [
+   4210,
+   4210,
+   "                            });\n"
+  ]
+ ]
+}

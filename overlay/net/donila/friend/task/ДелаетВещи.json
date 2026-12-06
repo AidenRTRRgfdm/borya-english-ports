@@ -1,0 +1,21 @@
+{
+ "before": "43393f5d3cd2c1f763536ebd0a0c8d6c59f9c3626c2cc6ed41fe0d924350d1c5",
+ "after": "f506a13357a03c819c05d753a57de098beb1098a8fd05b68b9d124be596f96c9",
+ "edits": [
+  [
+   30960,
+   31077,
+   "sendOverlayMessage(Component.translatable(this.ставитПечку ? \"mcfriend.furnace.show\" : \"mcfriend.table.show\")"
+  ],
+  [
+   38561,
+   38689,
+   "sendOverlayMessage(Component.translatable(б.запасЖелеза().ставитПечку ? \"mcfriend.furnace.cant\" : \"mcfriend.table.cant\")"
+  ],
+  [
+   38852,
+   38982,
+   "sendOverlayMessage(Component.translatable(б.запасЖелеза().ставитПечку ? \"mcfriend.furnace.shown\" : \"mcfriend.table.shown\")"
+  ]
+ ]
+}

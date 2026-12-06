@@ -1,0 +1,11 @@
+{
+ "before": "55e37c2ad6c1bde9931f9e768f8cdf8e07fbc6938e3a28f77fb0c2f80e54910d",
+ "after": "c9c28e0b4010f105bfbaf6aa8ed49ded7be964280b9dfbd0095fc8d88c59bb74",
+ "edits": [
+  [
+   5578,
+   5598,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ]
+ ]
+}

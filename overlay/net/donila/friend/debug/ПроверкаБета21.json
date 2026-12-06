@@ -1,0 +1,21 @@
+{
+ "before": "c0a5569e3f599857f6e3c8a10c0add331ec5148a6916656e5c9d1d9f94ba0579",
+ "after": "92f04aef53cce5be1a10139cb4559638e0b68238a74fdcba6e01b34a796869fe",
+ "edits": [
+  [
+   344,
+   356,
+   "EntitySpawnReason"
+  ],
+  [
+   4559,
+   4567,
+   "getSelectedSlot()"
+  ],
+  [
+   5236,
+   5248,
+   "EntitySpawnReason"
+  ]
+ ]
+}

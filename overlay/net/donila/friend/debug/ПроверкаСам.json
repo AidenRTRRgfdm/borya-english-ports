@@ -1,0 +1,51 @@
+{
+ "before": "868415033b827fa81a852979e223caacdc0c05a08750d46998fede8cf44c353d",
+ "after": "8a797b7e3e5723265cdc1aa759edcb4aed58174cf7233d037baa3b3094c06ebb",
+ "edits": [
+  [
+   23272,
+   23276,
+   "snap"
+  ],
+  [
+   27759,
+   27780,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);\n        зомби.snap"
+  ],
+  [
+   40794,
+   40812,
+   "ebugStorage.cardinal"
+  ],
+  [
+   45272,
+   45297,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n            зомби.snap"
+  ],
+  [
+   48915,
+   48944,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n                зомби.snap"
+  ],
+  [
+   54211,
+   54324,
+   "sendSystemMessage(Component.literal(\"Шахты ещё нет: сначала пройди сцену «Сам в шахту: первый поход».\")"
+  ],
+  [
+   56250,
+   56273,
+   ""
+  ],
+  [
+   57712,
+   57893,
+   "Type<ПроверкаСам.Память> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_scene_mine\", \n            ПроверкаСам.Память::new, ПроверкаСам.Память::прочитать, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   58149,
+   58149,
+   "OrEmpty"
+  ]
+ ]
+}

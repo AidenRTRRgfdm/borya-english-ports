@@ -1,0 +1,46 @@
+{
+ "before": "b1c62c3c47a3d9d7d32675abf2c01f14ffc79ab9c3773f43f946ebfc047f9a60",
+ "after": "77d341927457fbc38c318816b64b1d62781d932f493d2a9c9ec9f4075f610244",
+ "edits": [
+  [
+   34,
+   81,
+   ""
+  ],
+  [
+   235,
+   235,
+   "player."
+  ],
+  [
+   462,
+   488,
+   "client.renderer.entity.state.AvatarRenderState;\nimport net.minecraft.resources.Identifier"
+  ],
+  [
+   522,
+   805,
+   "public class WalkerRenderer extends HumanoidMobRenderer<WalkerEntity, AvatarRenderState, PlayerModel> {\n    private final Identifier skin;"
+  ],
+  [
+   873,
+   880,
+   "Identifier.withDefaultNamespace(\"textures/entity/player/slim/alex.png\"), new PlayerModel(context.bakeLayer(ModelLayers.PLAYER_SLIM), true)"
+  ],
+  [
+   889,
+   1198,
+   "    protected WalkerRenderer(Context context, Identifier skin, PlayerModel model) {\n        super(context, model"
+  ],
+  [
+   1239,
+   1334,
+   "    @Override public AvatarRenderState createRenderState() { return new CompanionRenderState(); }\n    @Override public void extractRenderState(WalkerEntity entity, AvatarRenderState state, float partial) {\n        super.extractRenderState(entity, state, partial);\n        ((CompanionRenderState)state).capture(entity, partial)"
+  ],
+  [
+   1342,
+   2009,
+   "    @Override public Identifier getTextureLocation(AvatarRenderState state) { return skin; }\n    @Override protected void setupRotations(AvatarRenderState state, PoseStack pose, float rotation, float scale) {\n        super.setupRotations(state, pose, rotation, scale);\n        if (state.swimAmount > 0) {\n            pose.mulPose(Axis.XP.rotationDegrees(Mth.lerp(state.swimAmount, 0, state.isInWater ? -90.0F-state.xRot : -90.0F)));\n            if (state.isVisuallySwimming) pose.translate(0.0F, -1.0F, 0.3F);"
+  ]
+ ]
+}

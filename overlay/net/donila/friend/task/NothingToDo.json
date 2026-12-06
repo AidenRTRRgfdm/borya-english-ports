@@ -1,0 +1,16 @@
+{
+ "before": "36fc43dd82103adb19a529284cf1b3d1db7c01ec7825e047eb0506981727fb5f",
+ "after": "746ed32c034c1e9fc0d6a7061df006541fb60faf826d793efd88b0d4d2d9889e",
+ "edits": [
+  [
+   42494,
+   42514,
+   "net.donila.friend.compat.WorldTime.sunAngle(мир"
+  ],
+  [
+   43204,
+   43221,
+   "net.donila.friend.compat.WorldTime.moon(мир"
+  ]
+ ]
+}

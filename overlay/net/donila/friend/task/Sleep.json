@@ -1,0 +1,36 @@
+{
+ "before": "13c906f3eb1d73771fcda29a986271abf656422e625d90365fa7cb9714a9a196",
+ "after": "179070d39abc4a79997e7570eb6cf75ed8156499b72d9432074b728a1ab0e266",
+ "edits": [
+  [
+   4612,
+   4615,
+   "BrightOutside"
+  ],
+  [
+   7288,
+   7291,
+   "BrightOutside"
+  ],
+  [
+   19084,
+   19087,
+   "BrightOutside"
+  ],
+  [
+   30217,
+   30220,
+   "BrightOutside"
+  ],
+  [
+   38465,
+   38468,
+   "BrightOutside"
+  ],
+  [
+   39967,
+   39970,
+   "BrightOutside"
+  ]
+ ]
+}

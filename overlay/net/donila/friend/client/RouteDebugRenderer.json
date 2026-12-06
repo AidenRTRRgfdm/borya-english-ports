@@ -1,0 +1,96 @@
+{
+ "before": "896c2a57347dcc361481d987eedb20ad3d342ee8f840e34350e208f7c26da360",
+ "after": "34ea976b42a2217a10ad27cbc55fb1956aacce55e0221531e9d2d8267c39e1f6",
+ "edits": [
+  [
+   78,
+   122,
+   ""
+  ],
+  [
+   170,
+   685,
+   ""
+  ],
+  [
+   1052,
+   1335,
+   ""
+  ],
+  [
+   1587,
+   1663,
+   ""
+  ],
+  [
+   3658,
+   3756,
+   "\n            if (client.level"
+  ],
+  [
+   3830,
+   3896,
+   ""
+  ],
+  [
+   4289,
+   4330,
+   ""
+  ],
+  [
+   4412,
+   4495,
+   "OverlayGeometry.label(\n                               "
+  ],
+  [
+   4920,
+   4971,
+   "OverlayGeometry.label("
+  ],
+  [
+   5107,
+   5263,
+   "\n"
+  ],
+  [
+   5618,
+   5705,
+   "report, from, human, owned);\n"
+  ],
+  [
+   5806,
+   5852,
+   ""
+  ],
+  [
+   6364,
+   6382,
+   ""
+  ],
+  [
+   6733,
+   6781,
+   "OverlayGeometry.box("
+  ],
+  [
+   8024,
+   8072,
+   "OverlayGeometry.box("
+  ],
+  [
+   8155,
+   8268,
+   "outline("
+  ],
+  [
+   10170,
+   11417,
+   "List<RouteDebugRenderer.Ghost> ghosts,List<Vec3[]> threads) {\n        for (Ghost ghost: ghosts) OverlayGeometry.outline(ghost.box(),ghost.rgb());\n        for (Vec3[] pair: threads) OverlayGeometry.line(pair[0],pair[1],WALK_THROUGH,1,true);"
+  ],
+  [
+   11449,
+   14025,
+   "strip(List<Vec3> points) { OverlayGeometry.path(points,1,1,1,0.9f); }\n    private static void strip(List<Vec3> points,float[] rgb) { OverlayGeometry.path(points,rgb[0],rgb[1],rgb[2],0.9f);"
+  ]
+ ]
+}

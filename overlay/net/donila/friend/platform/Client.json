@@ -1,0 +1,26 @@
+{
+ "before": "6618b4b234f1b7ea7fd3f01de8eab215a66213786392cc706ec3f9d9f64ae945",
+ "after": "a8bfa285c5024aef19387f4faebc0d5436b5bffa63b1d5b60d380d461012d0fd",
+ "edits": [
+  [
+   88,
+   140,
+   ""
+  ],
+  [
+   185,
+   231,
+   ""
+  ],
+  [
+   3143,
+   3287,
+   ""
+  ],
+  [
+   3763,
+   3763,
+   "        net.minecraft.client.renderer.SubmitNodeCollector submitNodes();\n\n"
+  ]
+ ]
+}

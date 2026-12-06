@@ -1,0 +1,46 @@
+{
+ "before": "fed2cb57b9ca089e584c08c7da31b32e4d24bc3cbb6145322dd1876993e502d0",
+ "after": "01ec97b358f6ca1d27c4180f9355a2300f43481905002fa88d9751f8c0ab8c43",
+ "edits": [
+  [
+   32580,
+   32580,
+   "OrEmpty"
+  ],
+  [
+   32633,
+   32705,
+   "keySet()) {\n            this.темнотаВид.put(вид, темнота.getLongOr(вид, 0L"
+  ],
+  [
+   32799,
+   32799,
+   "OrEmpty"
+  ],
+  [
+   32857,
+   32867,
+   "keySet"
+  ],
+  [
+   33031,
+   33036,
+   "Or(ключ, \"\""
+  ],
+  [
+   33125,
+   33145,
+   "OrEmpty(\"ШахтаТвояРуда\""
+  ],
+  [
+   33265,
+   33449,
+   "Or(\"id\", \"\"));\n            if (id != null && BuiltInRegistries.ITEM.containsKey(id) && к.getIntOr(\"n\", 0) > 0) {\n                this.твоя.merge((Item)BuiltInRegistries.ITEM.getValue(id), к.getIntOr(\"n\", 0"
+  ],
+  [
+   34932,
+   34935,
+   "entity"
+  ]
+ ]
+}

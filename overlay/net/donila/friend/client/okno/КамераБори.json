@@ -1,0 +1,146 @@
+{
+ "before": "16e339844b88f76e59f920b53f55f4a0b4cab7f2f3eaaae3075064bb667c0acc",
+ "after": "33b2fd2fb382592368c1c148145c47759daf4a6afecb57bd3d1054bd479e78a9",
+ "edits": [
+  [
+   40,
+   563,
+   ""
+  ],
+  [
+   640,
+   1171,
+   "VertexConsumer;\nimport java.util.*;\nimport net.donila.friend.client.mixin.GraphicsStateAccess"
+  ],
+  [
+   1233,
+   1283,
+   "fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry"
+  ],
+  [
+   1397,
+   2096,
+   "gui.navigation.ScreenRectangle;\nimport net.minecraft.client.gui.render.pip.PictureInPictureRenderer;\nimport net.minecraft.client.renderer.SubmitNodeCollector;\nimport net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;\nimport net.minecraft.client.renderer.entity.state.EntityRenderState;\nimport net.minecraft.client.renderer.rendertype.RenderTypes;\nimport net.minecraft.client.renderer.state.gui.pip.PictureInPictureRenderState;\nimport net.minecraft.client.renderer.state.level.CameraRenderState;\nimport net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;\nimport net.minecraft.client.resources.model.geometry.BakedQuad"
+  ],
+  [
+   2159,
+   2218,
+   ""
+  ],
+  [
+   2280,
+   2304,
+   "Direction"
+  ],
+  [
+   2375,
+   2391,
+   "Identifier"
+  ],
+  [
+   2636,
+   2742,
+   ""
+  ],
+  [
+   2794,
+   2846,
+   ""
+  ],
+  [
+   2962,
+   3074,
+   ""
+  ],
+  [
+   3112,
+   3169,
+   ""
+  ],
+  [
+   3209,
+   3226,
+   "joml.Vector3fc"
+  ],
+  [
+   3229,
+   5243,
+   "/** The game's picture-in-picture pass supplies an isolated color and depth target on each rendering backend. */\npublic final class КамераБори extends PictureInPictureRenderer<КамераБори.Frame> {\n    private static final Map<Long, Section> meshes = new HashMap<>();\n    private static final Identifier WATER = Identifier.withDefaultNamespace(\"textures/block/water_still.png\");\n    private static final Identifier LAVA = Identifier.withDefaultNamespace(\"textures/block/lava_still.png\");\n    private static final Identifier RAIN = Identifier.withDefaultNamespace(\"textures/environment/rain.png\");\n    private static final Identifier SNOW = Identifier.withDefaultNamespace(\"textures/environment/snow.png\");\n    private static final Direction[] SIDES = {null,Direction.UP,Direction.DOWN,Direction.NORTH,Direction.SOUTH,Direction.WEST,Direction.EAST};\n    private static float baseYaw = Float.NaN, offsetYaw, offsetPitch;\n    private static boolean held;\n    private static long lastTime"
+  ],
+  [
+   5251,
+   5272,
+   "ublic КамераБори() { super(); }\n    static void register() { PictureInPictureRendererRegistry.register(context -> new КамераБори()); }\n    static boolean можно() { return true; }\n    static void взять() { held=true; }\n    static void тянуть(double dx, double dy) { offsetYaw+=(float)(dx*240); offsetPitch=Mth.clamp(offsetPitch+(float)(dy*120),-25,65); }\n    static void отпустить() { held=false; }\n    static void закрыть() { meshes.clear(); baseYaw=Float.NaN; offsetYaw=offsetPitch=0; held=false; lastTime=0; }\n\n    private record Surface(BlockPos pos,BakedQuad quad,Identifier atlas,int tint,int light) {}\n    private record Water(BlockPos pos,float height,boolean lava,int light) {}\n    private record Section(List<Surface> faces,List<BlockEntity> tiles,List<Water> fluids) {}\n    private record Actor(EntityRenderState state,Vec3 pos) {}\n    private record Tile(BlockEntityRenderState state,Vec3 pos) {}\n    record Frame(int x0,int y0,int x1,int y1,ScreenRectangle bounds, View view,List<Section> sections,List<Actor> actors,List<Tile> tiles,float rain,float tick) implements PictureInPictureRenderState {\n        public float scale(){return 1f;}\n        public ScreenRectangle scissorArea(){return bounds;}"
+  ],
+  [
+   5279,
+   5874,
+   "    private record View(Vec3 origin,Vec3 center,Vec3 forward,Vec3 right,Vec3 up,Quaternionf rotation,float focal,float width,float height,int sky,boolean underwater) {\n        double depth(Vec3 p){return p.subtract(origin).dot(forward);}\n        boolean visible(Vec3 p,double radius) {\n            Vec3 local=p.subtract(origin);\n            double z=local.dot(forward);\n            return z>-radius && z<32+radius && Math.abs(local.dot(right))<width*.5*Math.max(.1,z)/focal+radius && Math.abs(local.dot(up))<height*.5*Math.max(.1,z)/focal+radius"
+  ],
+  [
+   5886,
+   6094,
+   "        boolean cut(Vec3 p) {\n            Vec3 delta=p.subtract(origin);\n            double along=delta.dot(forward);\n            return p.y>center.y-.1 && along>0 && along<3.75 && delta.subtract(forward.scale(along)).lengthSqr()<1.55"
+  ],
+  [
+   6106,
+   6719,
+   "        void place(PoseStack pose,Vec3 p) {\n            Vec3 delta=p.subtract(origin);\n            double z=Math.max(.15,delta.dot(forward));\n            float scale=(float)(focal/z);\n            pose.translate(delta.dot(right)*scale,-delta.dot(up)*scale,z);\n            pose.scale(scale,-scale,-scale);\n            pose.mulPose(rotation);"
+  ],
+  [
+   6775,
+   9799,
+   "raphics,LivingEntity cat,int x1,int y1,int x2,int y2,float tick) {\n        Minecraft game=Minecraft.getInstance();\n        float guiScale=game.getWindow().getGuiScale();\n        int x=Math.round(x1/guiScale),y=Math.round(y1/guiScale),w=Math.round(x2/guiScale)-x,h=Math.round(y2/guiScale)-y;\n        if(w<1||h<1||game.level==null)return;\n        long now=System.nanoTime();\n        float dt=lastTime==0?0:Math.min(.1f,(now-lastTime)/1e9f);\n        lastTime=now;\n        float target=Mth.rotLerp(tick,cat.yBodyRotO,cat.yBodyRot)+140f;\n        baseYaw=Float.isNaN(baseYaw)?target:baseYaw+Mth.wrapDegrees(target-baseYaw)*(1f-(float)Math.exp(-dt/.5));\n        if(!held){float fade=(float)Math.exp(-dt/.25);offsetYaw*=fade;offsetPitch*=fade;}\n        float yaw=baseYaw+offsetYaw,pitch=Mth.clamp(15+offsetPitch,-10,80);\n        Vec3 center=cat.getPosition(tick).add(0,cat.getBbHeight()*.55,0);\n        Vec3 forward=Vec3.directionFromRotation(pitch,yaw), right=forward.cross(new Vec3(0,1,0)).normalize(),up=right.cross(forward);\n        Vec3 eye=center.subtract(forward.scale(4.2));\n        МирКопия world=МирКопия.ОН;\n        ОкноБориСостояние info=ОкноБориScreen.состояние;\n        float sun=info==null?0:info.солнце(),rain=info==null?0:info.дождь();\n        float open=world.getBrightness(LightLayer.SKY,BlockPos.containing(center))/15f;\n        float brightness=(.18f+.82f*Mth.clamp((float)Math.cos(sun*2*Math.PI)*2+.5f,0,1))*(1-rain*.35f)*open;\n        boolean wet=world.getFluidState(BlockPos.containing(eye)).is(FluidTags.WATER);\n        int sky=wet?0xff173c62:0xff000000|((int)(10+112*brightness)<<16)|((int)(10+160*brightness)<<8)|(int)(13+227*brightness);\n        View view=new View(eye,center,forward,right,up,new Quaternionf().rotateX((float)Math.toRadians(pitch)).rotateY((float)Math.toRadians(yaw+180)),(float)(h*.5/Math.tan(Math.toRadians(25))),w,h,sky,wet);\n        graphics.fill(x,y,x+w,y+h,sky);\n        List<Section> sections=nearby(world,view);\n        List<Actor> actors=new ArrayList<>();\n        for(Entity e:СуществаВОкне.кого()) if(e!=cat && view.visible(e.getPosition(tick),2)) actor(game,actors,e,tick,world);\n        actor(game,actors,cat,tick,world);\n        List<Tile> tiles=new ArrayList<>();\n        for(Section section:sections)for(BlockEntity e:section.tiles()){\n            Vec3 p=Vec3.atLowerCornerOf(e.getBlockPos());\n            if(!view.visible(p,1)||view.cut(p))continue;\n            var state=game.getBlockEntityRenderDispatcher().tryExtractRenderState(e,tick,null);\n            if(state!=null)tiles.add(new Tile(state,p)"
+  ],
+  [
+   9812,
+   9812,
+   "        ScreenRectangle rect=new ScreenRectangle(x,y,w,h);\n        ((GraphicsStateAccess)(Object)graphics).mcfriend$graphicsState().addPicturesInPictureState(new Frame(x,y,x+w,y+h,rect,view,sections,actors,tiles,rain,cat.tickCount+tick));\n"
+  ],
+  [
+   9838,
+   10608,
+   "void actor(Minecraft game,List<Actor> actors,Entity e,float tick,МирКопия world) {\n        var state=game.getEntityRenderDispatcher().extractEntity(e,tick);\n        state.shadowPieces.clear();\n        state.lightCoords=light(world,e.blockPosition(),9);\n        actors.add(new Actor(state,e.getPosition(tick)));\n    }\n    private static int light(МирКопия world,BlockPos pos,int min) {\n        return Math.max(min,world.getBrightness(LightLayer.BLOCK,pos))<<4 | world.getBrightness(LightLayer.SKY,pos)<<20;\n    }\n    private static List<Section> nearby(МирКопия world,View view) {\n        for(long key:world.убранные.toLongArray())meshes.remove(key);\n        world.убранные.clear();\n        long start=System.nanoTime();\n        while(!world.грязные.isEmpty()&&System.nanoTime()-start<5_000_000L){\n            long nearest=0;double distance=Double.MAX_VALUE;\n            for(var it=world.грязные.iterator();it.hasNext();){\n                long key=it.nextLong();\n                double d=sectionCenter(key).distanceToSqr(view.center);\n                if(d<distance){distance=d;nearest=key;}\n            }\n            world.грязные.remove(nearest);\n            if(world.есть(nearest))meshes.put(nearest,bake(world,nearest));\n            else meshes.remove(nearest"
+  ],
+  [
+   10621,
+   11061,
+   "        List<Section> result=new ArrayList<>();\n        for(var row:meshes.entrySet())if(view.visible(sectionCenter(row.getKey()),14))result.add(row.getValue());\n        return result"
+  ],
+  [
+   11069,
+   12945,
+   "    private static Vec3 sectionCenter(long key){return new Vec3(SectionPos.x(key)*16+8,SectionPos.y(key)*16+8,SectionPos.z(key)*16+8);}\n    private static Section bake(МирКопия world,long key){\n        var section=world.секция(key);\n        var faces=new ArrayList<Surface>();var tiles=new ArrayList<BlockEntity>();var fluids=new ArrayList<Water>();\n        if(section==null||section.hasOnlyAir())return new Section(faces,tiles,fluids);\n        Minecraft game=Minecraft.getInstance();\n        var random=RandomSource.create();\n        var parts=new ArrayList<BlockStateModelPart>();\n        int ox=SectionPos.x(key)*16,oy=SectionPos.y(key)*16,oz=SectionPos.z(key)*16;\n        for(int y=0;y<16;y++)for(int z=0;z<16;z++)for(int x=0;x<16;x++){\n            BlockState state=section.getBlockState(x,y,z);\n            if(state.isAir())continue;\n            BlockPos pos=new BlockPos(ox+x,oy+y,oz+z);\n            boolean exposed=false;\n            for(Direction d:Direction.values())if(!world.getBlockState(pos.relative(d)).isSolidRender()){exposed=true;break;}\n            if(!exposed)continue;\n            if(state.getBlock() instanceof EntityBlock eb){\n                var tile=eb.newBlockEntity(pos,state);\n                if(tile!=null){tile.setLevel(game.level);tiles.add(tile);}"
+  ],
+  [
+   12968,
+   30637,
+   "    var fluid=state.getFluidState();\n            if(!fluid.isEmpty()&&world.getFluidState(pos.above()).isEmpty())fluids.add(new Water(pos,fluid.getHeight(world,pos),fluid.is(FluidTags.LAVA),light(world,pos,3)));\n            var model=game.getModelManager().getBlockStateModelSet().get(state);\n            parts.clear();random.setSeed(state.getSeed(pos));model.collectParts(random,parts);\n            for(var part:parts)for(Direction d:SIDES){\n                if(d!=null&&world.getBlockState(pos.relative(d)).isSolidRender())continue;\n                for(var quad:part.getQuads(d)){\n                    int index=quad.materialInfo().tintIndex();\n                    var tint=index<0?null:game.getBlockColors().getTintSource(state,index);\n                    int rgb=index<0||tint==null?0xffffff:tint.colorInWorld(state,world,pos);\n                    float shade=world.getShade(quad.direction(),true);\n                    int color=0xff000000|((int)((rgb>>16&255)*shade)<<16)|((int)((rgb>>8&255)*shade)<<8)|(int)((rgb&255)*shade);\n                    faces.add(new Surface(pos,quad,quad.materialInfo().sprite().atlasLocation(),color,light(world,d==null?pos:pos.relative(d),2))"
+  ],
+  [
+   30682,
+   30682,
+   "        return new Section(faces,tiles,fluids);\n    }\n"
+  ],
+  [
+   30687,
+   31006,
+   "@Override public Class<Frame> getRenderStateClass(){return Frame.class;}\n    @Override protected String getTextureLabel(){return \"mcfriend/borya_window\";}\n    @Override protected float getTranslateY(int height,int guiScale){return height*.5f;}\n    @Override protected void renderToTexture(Frame frame,PoseStack pose,SubmitNodeCollector collector){\n        View view=frame.view();\n        Map<Identifier,List<Surface>> batches=new HashMap<>();\n        for(Section section:frame.sections())for(Surface face:section.faces()){\n            Vec3 c=Vec3.atCenterOf(face.pos());\n            if(view.visible(c,1)&&!view.cut(c))batches.computeIfAbsent(face.atlas(),k->new ArrayList<>()).add(face);\n        }\n        for(var entry:batches.entrySet()){\n            collector.submitCustomGeometry(pose,RenderTypes.entityCutout(entry.getKey()),(matrix,out)->{\n                for(Surface face:entry.getValue()){\n                    var q=face.quad(); BlockPos p=face.pos();\n                    List<Vertex> verts=new ArrayList<>(4);\n                    for(int i=0;i<4;i++){\n                        Vector3fc v=q.position(i);long uv=q.packedUV(i);\n                        verts.add(vertex(view,p.getX()+v.x(),p.getY()+v.y(),p.getZ()+v.z(),net.minecraft.client.model.geom.builders.UVPair.unpackU(uv),net.minecraft.client.model.geom.builders.UVPair.unpackV(uv)));\n                    }\n                    draw(view,matrix,out,verts,face.tint(),face.light());\n                }\n            });\n        }\n        for(boolean lava:new boolean[]{false,true})collector.submitCustomGeometry(pose,RenderTypes.entityTranslucent(lava?LAVA:WATER),(matrix,out)->{\n            for(Section section:frame.sections())for(Water f:section.fluids()){\n                if(f.lava()!=lava||!view.visible(Vec3.atCenterOf(f.pos()),1)||view.cut(Vec3.atCenterOf(f.pos())))continue;\n                double x=f.pos().getX(),y=f.pos().getY()+f.height(),z=f.pos().getZ();\n                float line=(int)(frame.tick()/4)%16/16f;\n                draw(view,matrix,out,List.of(vertex(view,x,y,z,0,line),vertex(view,x,y,z+1,0,line+1/16f),vertex(view,x+1,y,z+1,1,line+1/16f),vertex(view,x+1,y,z,1,line)),lava?0xffffffff:0xbe427aba,lava?0xf000f0:f.light());\n            }\n        });\n        weather(frame,pose,collector);\n        var camera=new CameraRenderState();\n        camera.orientation=new Quaternionf(view.rotation()).conjugate();\n        var mc=Minecraft.getInstance();\n        for(Tile tile:frame.tiles()){\n            pose.pushPose();view.place(pose,tile.pos());mc.getBlockEntityRenderDispatcher().submit(tile.state(),pose,collector,camera);pose.popPose();\n        }\n        for(Actor actor:frame.actors()){\n            if(view.depth(actor.pos())<=.1)continue;\n            pose.pushPose();view.place(pose,actor.pos());mc.getEntityRenderDispatcher().submit(actor.state(),camera,0,0,0,pose,collector);pose.popPose();\n        }\n    }\n    private static void weather(Frame f,PoseStack pose,SubmitNodeCollector collector){\n        if(f.rain()<.01f||f.view().underwater())return;\n        View view=f.view();int cx=Mth.floor(view.center.x),cz=Mth.floor(view.center.z),cy=Mth.floor(view.center.y);\n        МирКопия world=МирКопия.ОН;\n        for(boolean snow:new boolean[]{false,true})collector.submitCustomGeometry(pose,RenderTypes.entityTranslucent(snow?SNOW:RAIN),(matrix,out)->{\n            for(int x=cx-8;x<=cx+8;x++)for(int z=cz-8;z<=cz+8;z++){\n                var pos=new BlockPos(x,cy,z); var biome=world.место(x,cy,z);int surface=world.верх(x,z);\n                if(surface==Integer.MIN_VALUE||biome==null||!biome.hasPrecipitation())continue;\n                var type=biome.getPrecipitationAt(pos,world.getMinY());\n                if(type==net.minecraft.world.level.biome.Biome.Precipitation.NONE||(type==net.minecraft.world.level.biome.Biome.Precipitation.SNOW)!=snow)continue;\n                int bottom=Math.max(surface,cy-6),top=cy+8;if(bottom>=top)continue;\n                float u=((x*17+z*41)&15)/16f,scroll=-(f.tick()*(snow?.008f:.04f)+u);\n                double rx=view.right.x*.45,rz=view.right.z*.45;\n                draw(view,matrix,out,List.of(vertex(view,x+.5-rx,top,z+.5-rz,0,scroll),vertex(view,x+.5+rx,top,z+.5+rz,1,scroll),vertex(view,x+.5+rx,bottom,z+.5+rz,1,scroll+(top-bottom)*.25f),vertex(view,x+.5-rx,bottom,z+.5-rz,0,scroll+(top-bottom)*.25f)),(int)(f.rain()*120)<<24|0xffffff,0xf000f0);\n            }\n        });\n    }"
+  ],
+  [
+   31012,
+   32519,
+   "private record Vertex(double x,double y,double z,float u,float v){\n        Vertex clip(Vertex b){\n            double t=(.12-z)/(b.z-z);\n            return new Vertex(x+(b.x-x)*t,y+(b.y-y)*t,.12,(float)(u+(b.u-u)*t),(float)(v+(b.v-v)*t));\n        }\n    }\n    private static Vertex vertex(View view,double x,double y,double z,float u,float v){\n        double dx=x-view.origin.x,dy=y-view.origin.y,dz=z-view.origin.z;\n        return new Vertex(dx*view.right.x+dy*view.right.y+dz*view.right.z,dx*view.up.x+dy*view.up.y+dz*view.up.z,dx*view.forward.x+dy*view.forward.y+dz*view.forward.z,u,v);\n    }\n    private static void draw(View v,PoseStack.Pose pose,VertexConsumer out,List<Vertex> input,int tint,int light){\n        List<Vertex> polygon=input;\n        if(input.stream().anyMatch(p->p.z<=.12)){\n            polygon=new ArrayList<>(5);Vertex previous=input.getLast();\n            for(Vertex current:input){\n                if((previous.z>.12)!=(current.z>.12))polygon.add(previous.clip(current));\n                if(current.z>.12)polygon.add(current);previous=current"
+  ],
+  [
+   32545,
+   39384,
+   "        if(polygon.size()<3)return;\n        if(polygon.size()==4){for(Vertex p:polygon)emit(v,pose,out,p,tint,light);}\n        else for(int i=1;i+1<polygon.size();i++){\n            emit(v,pose,out,polygon.getFirst(),tint,light);emit(v,pose,out,polygon.get(i),tint,light);\n            emit(v,pose,out,polygon.get(i+1),tint,light);emit(v,pose,out,polygon.get(i+1),tint,light"
+  ],
+  [
+   39403,
+   41750,
+   "    private static void emit(View v,PoseStack.Pose pose,VertexConsumer out,Vertex p,int tint,int light){\n        float k=(float)(v.focal/p.z);\n        double fog=Mth.clamp((p.z-(v.underwater?4:22))/(v.underwater?18:8),0,1);\n        int r=(int)Mth.lerp(fog,(tint>>16)&255,(v.sky>>16)&255),g=(int)Mth.lerp(fog,(tint>>8)&255,(v.sky>>8)&255),b=(int)Mth.lerp(fog,tint&255,v.sky&255);\n        out.addVertex(pose,(float)p.x*k,-(float)p.y*k,(float)p.z).setColor(r,g,b,tint>>>24).setUv(p.u,p.v).setOverlay(OverlayTexture.NO_OVERLAY).setLight(light).setNormal(0,1,0);"
+  ]
+ ]
+}

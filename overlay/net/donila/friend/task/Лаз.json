@@ -1,0 +1,11 @@
+{
+ "before": "afcde7ed3984b03e865dd4161d34102d090c248c82abbcf7a6b452289b629556",
+ "after": "27326f4a55905cf74b6ee03fcf03015912607384c9ada6ceaa9ca5eecf9f9ebe",
+ "edits": [
+  [
+   9268,
+   9320,
+   "Y() && y + 2 < (this.мир.getMaxY() + 1"
+  ]
+ ]
+}

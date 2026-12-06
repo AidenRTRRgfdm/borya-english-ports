@@ -1,0 +1,11 @@
+{
+ "before": "eb672243894e1482186cdfe41c5279ac523f27d920b75e59fbd3e053b000ea7d",
+ "after": "473bd78a92876136fcadca27b6141274103491c7bd1bec8ea59227baa1ff70cb",
+ "edits": [
+  [
+   2505,
+   2531,
+   "environmentAttributes().getDimensionValue(net.minecraft.world.attribute.EnvironmentAttributes.WATER_EVAPORATES"
+  ]
+ ]
+}

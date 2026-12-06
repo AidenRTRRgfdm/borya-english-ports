@@ -1,0 +1,31 @@
+{
+ "before": "9b6775b30b159f92f9ab749c958b6e451a575a19243eb75e930edec532725f4d",
+ "after": "9e0779e194ea14ffad39e622ef1b28a2f26943db7a28702eb7d1d88dbfd64dcf",
+ "edits": [
+  [
+   1854,
+   1862,
+   ""
+  ],
+  [
+   2539,
+   2567,
+   "Y() && y < (мир.getMaxSectionY() + 1"
+  ],
+  [
+   6697,
+   6740,
+   "Y() && y < (мир.getMaxY() + 1"
+  ],
+  [
+   10148,
+   10176,
+   "Y() && y < (мир.getMaxSectionY() + 1"
+  ],
+  [
+   11488,
+   11516,
+   "Y() && y < (мир.getMaxSectionY() + 1"
+  ]
+ ]
+}

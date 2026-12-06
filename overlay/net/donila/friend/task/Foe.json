@@ -1,0 +1,46 @@
+{
+ "before": "a22d9a1ac2732dde8865a01eb63826f9d9272a35b147f3dbd3304574a9416cea",
+ "after": "8a192e2adf989e0cc59061149885d81485760c0473fa8abae17cfa54d11b76ce",
+ "edits": [
+  [
+   88269,
+   88282,
+   "sendSystem"
+  ],
+  [
+   88505,
+   88549,
+   ""
+  ],
+  [
+   97877,
+   97882,
+   "DarkOutside"
+  ],
+  [
+   121911,
+   121916,
+   "DarkOutside"
+  ],
+  [
+   122007,
+   122012,
+   "DarkOutside"
+  ],
+  [
+   122960,
+   122965,
+   "DarkOutside"
+  ],
+  [
+   126284,
+   126289,
+   "DarkOutside"
+  ],
+  [
+   127103,
+   127304,
+   "sendSystemMessage(\n                                Component.translatable(\"mcfriend.escort.lost\", new Object[]{who.getBlockX(), who.getBlockY(), who.getBlockZ()})"
+  ]
+ ]
+}

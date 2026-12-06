@@ -1,0 +1,21 @@
+{
+ "before": "666ce01b12bc9209ed8ac84fbd782abd89da9a7ad3476dfcb58f23b0c36a56a8",
+ "after": "07687cb05962a3799e91bbb0b5a9af328eedd5d109a215431f195d998ca4512d",
+ "edits": [
+  [
+   33,
+   33,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   445,
+   487,
+   ""
+  ],
+  [
+   3833,
+   3898,
+   "Gear.armor(s) && Gear.slot(s"
+  ]
+ ]
+}

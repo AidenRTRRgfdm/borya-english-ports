@@ -1,0 +1,81 @@
+{
+ "before": "280a66d0d39b8cace513d9612971d89235869eafcbf3bd2d490651ae9bc0d565",
+ "after": "bb3d2419f261f2a6bc614644b3a381e30c812f24f044903962657b9c36348ff4",
+ "edits": [
+  [
+   42265,
+   42372,
+   "sendSystemMessage(Component.literal(\"Сцена шахты: место \" + где.toShortString() + \" не годится.\")"
+  ],
+  [
+   44708,
+   44712,
+   "snap"
+  ],
+  [
+   45009,
+   45009,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   45083,
+   45087,
+   "snap"
+  ],
+  [
+   45376,
+   45376,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   45450,
+   45454,
+   "snap"
+  ],
+  [
+   46767,
+   46785,
+   "java.util.Set.of(), лицом(true), 10.0F, false"
+  ],
+  [
+   63585,
+   63643,
+   "new ServerPlayer.RespawnConfig(net.minecraft.world.level.storage.LevelData.RespawnData.of(Level.OVERWORLD, new BlockPos(4366, y, -2888), 90.0F, 0.0F), true)"
+  ],
+  [
+   63842,
+   63876,
+   "null"
+  ],
+  [
+   65203,
+   65300,
+   "sendSystemMessage(Component.literal(\"Сцена кармана: сухого поля к востоку не нашлось.\")"
+  ],
+  [
+   68455,
+   68511,
+   "lookupOrThrow(Registries.CONFIGURED_FEATURE).get"
+  ],
+  [
+   71431,
+   71431,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   71491,
+   71495,
+   "snap"
+  ],
+  [
+   72255,
+   72255,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   72338,
+   72342,
+   "snap"
+  ]
+ ]
+}

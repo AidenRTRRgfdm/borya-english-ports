@@ -1,0 +1,81 @@
+{
+ "before": "e59482f4cffd7c7906c78d9f03469d8ed234859493aba8cac6f5f37c52144a74",
+ "after": "7b860e57c083c622452514d31b8813cfcb781653c69121d66abc2f33bd9b0abb",
+ "edits": [
+  [
+   33,
+   33,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   1265,
+   1346,
+   "\nimport net.minecraft.world.item.ToolMaterial"
+  ],
+  [
+   5265,
+   5317,
+   "net.donila.friend.compat.GameData.readStack(this.реестры, this.сырые.getCompoundOrEmpty"
+  ],
+  [
+   17377,
+   17414,
+   "Gear.material(что) != null"
+  ],
+  [
+   17503,
+   17523,
+   "Gear.material(что) == ToolMaterial"
+  ],
+  [
+   17622,
+   17642,
+   "Gear.material(что) == ToolMaterial"
+  ],
+  [
+   17762,
+   17782,
+   "Gear.material(что) == ToolMaterial"
+  ],
+  [
+   17925,
+   17945,
+   "Gear.material(что) == ToolMaterial"
+  ],
+  [
+   18065,
+   18085,
+   "Gear.material(что) == ToolMaterial"
+  ],
+  [
+   19685,
+   19772,
+   "sendSystemMessage(Component.translatable(ключ).withStyle(ChatFormatting.GRAY)"
+  ],
+  [
+   22090,
+   22109,
+   "net.donila.friend.compat.GameData.writeStack(this.реестры, s"
+  ],
+  [
+   22264,
+   22283,
+   "net.donila.friend.compat.GameData.writeStack(this.реестры, s"
+  ],
+  [
+   22533,
+   22591,
+   "OrEmpty(\"Инструменты\");\n        CompoundTag когда = и.getCompoundOrEmpty"
+  ],
+  [
+   22782,
+   22788,
+   "Or(р.имя, 0L"
+  ],
+  [
+   22962,
+   22975,
+   "OrEmpty(\"Некуда\""
+  ]
+ ]
+}

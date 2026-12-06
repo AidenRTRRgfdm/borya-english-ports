@@ -1,0 +1,16 @@
+{
+ "before": "946caf67550b06a78772ee542953a10ffeacd32242aa6edde5655bcefb5d7f29",
+ "after": "af0473f81f9c3b5da88b2d22fb0b18d11e1040b7bb5750ceb2d67511e5e06154",
+ "edits": [
+  [
+   922,
+   953,
+   "net.donila.friend.compat.GameData."
+  ],
+  [
+   1875,
+   2014,
+   "Server(net.minecraft.server.level.ServerLevel serverLevel, DamageSource source, float amount) {\n        boolean больно = super.hurtServer(serverLevel, source, amount);\n        if (больно && !this.level().isClientSide()"
+  ]
+ ]
+}

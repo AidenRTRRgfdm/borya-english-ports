@@ -1,0 +1,36 @@
+{
+ "before": "1a81727b66b092635a796ab4ea8f4e29e05f315a26a565089a87e044f76aa9d7",
+ "after": "b96ae984bcd6de52e80c262b16f9cc360d20216f5821ebe327427c1022ea0580",
+ "edits": [
+  [
+   14510,
+   17104,
+   "super.renderBackground(context, mouseX, mouseY, delta);"
+  ],
+  [
+   17319,
+   17382,
+   ""
+  ],
+  [
+   56142,
+   56142,
+   "    // Render-only entities never enter the level, so the server cannot assign their IDs.\n    private static int nextPreviewId = -10000;\n\n"
+  ],
+  [
+   56326,
+   56326,
+   ",net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   56366,
+   56366,
+   "                this.боря.setId(nextPreviewId--);\n"
+  ],
+  [
+   57132,
+   60252,
+   "var entity = свойБоря();\n        if(entity == null || L.K()*рост*this.s < 0.05) return;\n        int cx=L.cx(), feet=L.footY();\n        int size=Math.max(1,(int)(16*L.K()*рост));\n        int half=(int)(16*L.K())+1;\n        int top=(int)(38*L.K())+1;\n        InventoryScreen.renderEntityInInventoryFollowsMouse(g,cx-half,feet-top,cx+half,feet+2,size,0.0F,(float)(cx+взгляд.голова()),(float)(feet-top/2.0+взгляд.наклон()),entity);"
+  ]
+ ]
+}

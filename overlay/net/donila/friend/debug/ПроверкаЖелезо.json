@@ -1,0 +1,21 @@
+{
+ "before": "e04cdf01ddbcde1cd1cedcf79704f8f50d3c235695e1baa2f14c8a6b0a934676",
+ "after": "8d7edfd29db014d0f655719001f1fbb46792f9e0e15d5badc945848f5f78bf1e",
+ "edits": [
+  [
+   19773,
+   19813,
+   "if (мир.getBlockEntity(p) instanceof Clearable clearable) clearable.clearContent("
+  ],
+  [
+   24969,
+   24977,
+   "getSelectedSlot()"
+  ],
+  [
+   25163,
+   25171,
+   "getSelectedSlot()"
+  ]
+ ]
+}

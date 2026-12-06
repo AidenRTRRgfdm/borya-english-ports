@@ -1,0 +1,11 @@
+{
+ "before": "9e1a92416308d7fb3068eea206df67fd7a001d074983902cef3e2fba4965a6ae",
+ "after": "0f82e3b4d4680187f13e2b24282d77ebf94b9b2badb1183d37100d216ea2553b",
+ "edits": [
+  [
+   2989,
+   3090,
+   "sendOverlayMessage(Component.literal(\"[срез вокруг \" + centre.toShortString() + \" — в логе]\")"
+  ]
+ ]
+}

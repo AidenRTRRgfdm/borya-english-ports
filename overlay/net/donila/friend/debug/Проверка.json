@@ -1,0 +1,96 @@
+{
+ "before": "fa8c7a3e6186429bcd6355c64a581eefc41dfb898075f1786834949f4502c4f6",
+ "after": "08382dd7438decfdfd094a7fb009d9fa18cd4c72d4ecf3842dc39eb07d036167",
+ "edits": [
+  [
+   21863,
+   22007,
+   "sendSystemMessage(Component.literal(\"Это не мир проверки. Выйди в главное меню и нажми клавишу там.\").withStyle(ChatFormatting.YELLOW)"
+  ],
+  [
+   22209,
+   22356,
+   "sendSystemMessage(Component.literal(\"Боря ушёл из этого мира навсегда: сцены его тут больше не ставят.\").withStyle(ChatFormatting.YELLOW)"
+  ],
+  [
+   22789,
+   22933,
+   "sendSystemMessage(Component.literal(\"Проверять клавишей пока нечего: в тест-листе нет сцен для неё.\").withStyle(ChatFormatting.YELLOW)"
+  ],
+  [
+   23704,
+   23717,
+   "sendSystem"
+  ],
+  [
+   23928,
+   24357,
+   ");\n                        ты.sendSystemMessage(Component.literal(\"Сделай: \" + пункт.сделать()));\n                        ты.sendSystemMessage(Component.literal(\"Должно быть: \" + пункт.должно()));\n                        ты.sendSystemMessage(Component.literal(\"Клавиша: ещё раз. Shift и клавиша: следующая.\").withStyle(ChatFormatting.GRAY)"
+  ],
+  [
+   29370,
+   29444,
+   "lookupOrThrow(Registries.CONFIGURED_FEATURE).getOrThrow(TreeFeatures.OAK).value("
+  ],
+  [
+   30344,
+   30356,
+   "java.util.Set.of(), 90.0F, 10.0F, false"
+  ],
+  [
+   31931,
+   31943,
+   "java.util.Set.of(), 90.0F, 39.0F, false"
+  ],
+  [
+   32102,
+   32110,
+   "getSelectedSlot()"
+  ],
+  [
+   33241,
+   33253,
+   "java.util.Set.of(), 90.0F, 24.0F, false"
+  ],
+  [
+   33412,
+   33420,
+   "getSelectedSlot()"
+  ],
+  [
+   33689,
+   33697,
+   "getSelectedSlot()"
+  ],
+  [
+   34517,
+   34530,
+   "java.util.Set.of(), 135.0F, 43.0F, false"
+  ],
+  [
+   36447,
+   36461,
+   "java.util.Set.of(), поворот, 10.0F, false"
+  ],
+  [
+   37311,
+   37341,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n                кадавр.snap"
+  ],
+  [
+   38072,
+   38080,
+   "getSelectedSlot()"
+  ],
+  [
+   42849,
+   42857,
+   "getSelectedSlot()"
+  ],
+  [
+   45026,
+   45034,
+   "getSelectedSlot()"
+  ]
+ ]
+}

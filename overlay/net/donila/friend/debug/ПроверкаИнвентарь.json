@@ -1,0 +1,16 @@
+{
+ "before": "5401530fe583a3ae41f3bc8f1dd8aa729583aa9f3507323d02553ae2882b1e49",
+ "after": "866a2e53ba27feae071e77a995a0cbe4b3fb390c5f229ad07cc252b4833e4086",
+ "edits": [
+  [
+   1855,
+   1863,
+   "getSelectedSlot()"
+  ],
+  [
+   4716,
+   4724,
+   "getSelectedSlot()"
+  ]
+ ]
+}

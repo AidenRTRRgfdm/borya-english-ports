@@ -1,0 +1,16 @@
+{
+ "before": "32e26914b6e6216370590dbf8334aa3bf7b45d1bc7180d7cea97cfa6eed72c6c",
+ "after": "d96162182a8b0db7ed73388ad54c8e1dd83daefe43ef6a1ec81a59a8006a159b",
+ "edits": [
+  [
+   1016,
+   1059,
+   "моб.level() instanceof ServerLevel aggressionLevel && нейтральный.isAngryAtAllPlayers(aggressionLevel"
+  ],
+  [
+   1132,
+   1280,
+   "var на = нейтральный.getPersistentAngerTarget();\n                if (на != null && моб.level() instanceof ServerLevel мир && наНас(мир.getEntity(на.getUUID()"
+  ]
+ ]
+}

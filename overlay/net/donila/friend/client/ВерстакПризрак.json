@@ -1,0 +1,46 @@
+{
+ "before": "f2f9490d4a0153571b71873e02d74259c44c3d5c706306ca4b2f159b128b8e68",
+ "after": "13bd6ba2a6743bb68a53fa29c844c2b679a5297641eefb3d7ea67212e1db99fa",
+ "edits": [
+  [
+   78,
+   122,
+   ""
+  ],
+  [
+   214,
+   263,
+   ""
+  ],
+  [
+   452,
+   553,
+   ""
+  ],
+  [
+   614,
+   670,
+   ""
+  ],
+  [
+   1660,
+   1757,
+   "\n            if (мир"
+  ],
+  [
+   2189,
+   2270,
+   ""
+  ],
+  [
+   2715,
+   3123,
+   "boolean allowed = можно(мир,клетка);\n                context.submitNodes().submitBlock(стопка,верстак,LevelRenderer.getLightColor(мир,клетка),OverlayTexture.NO_OVERLAY,0);\n                net.minecraft.gizmos.Gizmos.cuboid(new AABB(клетка).inflate(0.003),\n                    net.minecraft.gizmos.GizmoStyle.fill(allowed ? 0x5530ff50 : 0x88ff2020)"
+  ],
+  [
+   3607,
+   5237,
+   ""
+  ]
+ ]
+}

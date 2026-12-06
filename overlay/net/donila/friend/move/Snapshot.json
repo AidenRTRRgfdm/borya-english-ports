@@ -1,0 +1,16 @@
+{
+ "before": "f66c55ab7690cbe280a6eaf1a0d91386808201292ac26fc535883751b7277959",
+ "after": "64ea55ca783e568645adbaadf120dd08b972d7d3b4f93bba9b3bc85f64885bf1",
+ "edits": [
+  [
+   2712,
+   2778,
+   "Y(), level.getHeight(), level.environmentAttributes().getDimensionValue(net.minecraft.world.attribute.EnvironmentAttributes.WATER_EVAPORATES"
+  ],
+  [
+   4129,
+   4140,
+   "Y"
+  ]
+ ]
+}

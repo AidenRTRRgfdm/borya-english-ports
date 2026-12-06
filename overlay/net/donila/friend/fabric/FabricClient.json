@@ -1,0 +1,61 @@
+{
+ "before": "dc50bcd588e9c0442f4907e3cdef5a8e0a42257e6856a8d72fef19b32ba37593",
+ "after": "3a6c182c74ba25ba5dea6d1d6f19c386a22a7a75ff6a88a1afc08e381473ec4e",
+ "edits": [
+  [
+   86,
+   138,
+   ""
+  ],
+  [
+   183,
+   229,
+   ""
+  ],
+  [
+   571,
+   653,
+   ""
+  ],
+  [
+   780,
+   920,
+   "hud.HudElementRegistry;\nimport net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderContext;\nimport net.fabricmc.fabric.api.client.rendering.v1.world"
+  ],
+  [
+   2155,
+   2225,
+   "BEFORE_ENTITIES.register(context -> {\n            try (var capture = Minecraft.getInstance().levelRenderer.collectPerFrameGizmos()) {\n                callback.accept(new Frame(context));\n            }\n        }"
+  ],
+  [
+   2476,
+   2506,
+   "ElementRegistry.addLast(net.donila.friend.McFriend.id(\"bubbles\"), "
+  ],
+  [
+   3945,
+   4188,
+   "(current, key) -> callback.press(current, key.key(), key.scancode(), key.modifiers()"
+  ],
+  [
+   4369,
+   4375,
+   "ces"
+  ],
+  [
+   4460,
+   4469,
+   "Minecraft.getInstance().gameRenderer.getMainC"
+  ],
+  [
+   4623,
+   4623,
+   "        public net.minecraft.client.renderer.SubmitNodeCollector submitNodes() { return context.commandQueue(); }\n\n        @Override\n"
+  ],
+  [
+   4679,
+   4694,
+   "Minecraft.getInstance().level"
+  ]
+ ]
+}

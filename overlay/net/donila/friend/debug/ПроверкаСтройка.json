@@ -1,0 +1,41 @@
+{
+ "before": "bb15b9077c2cb665aa0a8a711599ed49b8caaee88dc15f639085855fe8017dec",
+ "after": "a87941cc20ceed2b733aa71ed0f9ffff46d17806f11f57d77170ab281191bb6a",
+ "edits": [
+  [
+   307,
+   319,
+   "EntitySpawnReason"
+  ],
+  [
+   2150,
+   2162,
+   "EntitySpawnReason"
+  ],
+  [
+   3198,
+   3210,
+   "java.util.Set.of(), 90.0F, 10.0F, false"
+  ],
+  [
+   6375,
+   6387,
+   "java.util.Set.of(), 90.0F, 10.0F, false"
+  ],
+  [
+   7081,
+   7093,
+   "java.util.Set.of(), 90.0F, 10.0F, false"
+  ],
+  [
+   9681,
+   9693,
+   "EntitySpawnReason"
+  ],
+  [
+   10359,
+   10371,
+   "java.util.Set.of(), 90.0F, 10.0F, false"
+  ]
+ ]
+}

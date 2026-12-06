@@ -1,0 +1,21 @@
+{
+ "before": "28093222698a62fe303bcb813f127ef7b6878fd3c9fccae8a9e7384384e220fd",
+ "after": "f302478690759d207c5b348735e0a6871d45420156baae50542fcbb66494f7a3",
+ "edits": [
+  [
+   30888,
+   31076,
+   "Or(\"БлокиНужда\", false);\n        this.сказалУход = tag.getBooleanOr(\"БлокиСказалУход\", false);\n        this.переехало = tag.getBooleanOr(\"БлокиПереехало\", false);\n        this.отпущен = tag.getBooleanOr(\"БлокиОтпущен\", false"
+  ],
+  [
+   31259,
+   31259,
+   ".orElseGet(() -> new int[0])"
+  ],
+  [
+   31397,
+   31462,
+   "Or(\"БлокиМесто\", 0L)), 8, 2, верх, Math.max(2, tag.getIntOr(\"БлокиРадиус\", 0"
+  ]
+ ]
+}

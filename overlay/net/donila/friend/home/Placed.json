@@ -1,0 +1,26 @@
+{
+ "before": "f732d5e725c6e2274bdd65f69196a18b2ec34f424ce0fb862549a2fb6d2fee30",
+ "after": "e57a41e3c94b8e9a7107743459d5d4e9d8816e3bcc1ebca2778687f806a79391",
+ "edits": [
+  [
+   961,
+   1032,
+   "net.minecraft.world.level.saveddata.SavedDataType<Placed> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_placed\", Placed::new, Placed::load, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   1891,
+   1910,
+   ""
+  ],
+  [
+   8233,
+   8245,
+   "OrEmpty(\"cells\""
+  ],
+  [
+   8497,
+   8497,
+   ".orElseGet(() -> new long[0])"
+  ]
+ ]
+}

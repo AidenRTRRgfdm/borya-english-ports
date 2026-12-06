@@ -1,0 +1,11 @@
+{
+ "before": "20cc083416ef50e80ef353e62fcefd4d2d43f6f8202ec042837a8fa78b4c48de",
+ "after": "75204a060e348cb3cad2fe90d0994fd6e90f040bdd0789f319eae831ffe5630d",
+ "edits": [
+  [
+   7333,
+   7454,
+   "Or(\"ДолгийБег\", 0L);\n        this.стоим = tag.getLongOr(\"ДолгийБегСтоим\", 0L);\n        this.второй = tag.getBooleanOr(\"ДолгийБегВторой\", false"
+  ]
+ ]
+}

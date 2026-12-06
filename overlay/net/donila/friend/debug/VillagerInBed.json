@@ -1,0 +1,26 @@
+{
+ "before": "d3107e0b788cdaf325e3ac27d42cc974765c893d31e6f898db143777dac9edd8",
+ "after": "12ae68ebbb7c77591c192c9e7b0aef24fcac1a63bc63ad256d6381eef97f3bba",
+ "edits": [
+  [
+   1626,
+   1645,
+   "Commands.LEVEL_GAMEMASTERS.check(кто.permissions()"
+  ],
+  [
+   1950,
+   1957,
+   "l"
+  ],
+  [
+   3003,
+   3003,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   3100,
+   3104,
+   "snap"
+  ]
+ ]
+}

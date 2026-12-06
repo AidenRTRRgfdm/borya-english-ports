@@ -1,0 +1,21 @@
+{
+ "before": "32828669dae878dcddd60d1775be7034d1d7e947ed728b6256c78cfe7ced59be",
+ "after": "d5a853c8d76b7b78c8f646edaece9f71609b5631f05b377cbea719af8727ea33",
+ "edits": [
+  [
+   19466,
+   19470,
+   "snap"
+  ],
+  [
+   22245,
+   22249,
+   "snap"
+  ],
+  [
+   26162,
+   26166,
+   "snap"
+  ]
+ ]
+}

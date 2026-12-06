@@ -1,0 +1,26 @@
+{
+ "before": "14d880c63228f77ebb002657822776e4c5f8acbe11e40362a37867641c92fcc1",
+ "after": "22cf3f9d3969e0dd2b3be971b375d96d2a20874b550c06df3c75b742f63db828",
+ "edits": [
+  [
+   1925,
+   1961,
+   "(GameRules.SPAWN_MOBS"
+  ],
+  [
+   2048,
+   2060,
+   ""
+  ],
+  [
+   3809,
+   3833,
+   "canSpawnEntitiesInChunk"
+  ],
+  [
+   4960,
+   5025,
+   "Y(), z0 * 16.0, (x1 + 1) * 16.0, (мир.getMaxY() + 1"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "before": "8110b95eeeb40dc87ae71d4246822d2863ac0ff9defbb71bc6bc522b79bdf5d6",
+ "after": "778ea15e950e956a570165b4c4899fbbdb9943036047e8fb62070f606402e183",
+ "edits": [
+  [
+   2743,
+   2751,
+   "stack.get(net.minecraft.core.component.DataComponents.CONSUMABLE).consume"
+  ]
+ ]
+}

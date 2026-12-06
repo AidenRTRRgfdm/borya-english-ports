@@ -1,0 +1,86 @@
+{
+ "before": "9e76e5df6e39de6edc6902ce8080045e327c7236e4bb5b3ad3e4a7ba1034dc72",
+ "after": "53b51a721f0b00171acfc79d418d467441e776ee96aebfc1f281dd983ac60609",
+ "edits": [
+  [
+   788,
+   800,
+   "EntitySpawnReason"
+  ],
+  [
+   4724,
+   4725,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   4892,
+   4893,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   12303,
+   12315,
+   "EntitySpawnReason"
+  ],
+  [
+   13383,
+   13488,
+   "sendSystemMessage(Component.literal(\"Случай: \" + кто.getDescription().getString() + \", \" + где)"
+  ],
+  [
+   15082,
+   15150,
+   "sendSystemMessage(Component.literal(\"Случай: \" + имена[к])"
+  ],
+  [
+   16083,
+   16209,
+   "sendSystemMessage(Component.literal(\"Случай: обижен \" + (к == 0 ? \"за удары\" : (к == 1 ? \"за стену\" : \"за добычу\")))"
+  ],
+  [
+   20247,
+   20248,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   20415,
+   20416,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   31055,
+   31136,
+   "sendSystemMessage(Component.literal(что).withStyle(ChatFormatting.GOLD)"
+  ],
+  [
+   32852,
+   32915,
+   "sendSystemMessage(Component.literal(\"Случай: \" + имя)"
+  ],
+  [
+   33791,
+   33803,
+   "EntitySpawnReason"
+  ],
+  [
+   34771,
+   34783,
+   "EntitySpawnReason"
+  ],
+  [
+   36547,
+   36559,
+   "EntitySpawnReason"
+  ],
+  [
+   36690,
+   36707,
+   "SLOWNESS"
+  ],
+  [
+   40895,
+   40903,
+   "getSelectedSlot()"
+  ]
+ ]
+}

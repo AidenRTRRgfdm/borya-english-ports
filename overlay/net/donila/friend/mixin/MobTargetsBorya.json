@@ -1,0 +1,16 @@
+{
+ "before": "fac6a49bd0bc90cd10c740e8f5def433222d5e7f516ff16278fb40364062daea",
+ "after": "26ee4f8114d07ee8ce27aace84313a603a2cb418afb52fee4edb6d0e78d7b771",
+ "edits": [
+  [
+   1541,
+   1541,
+   "()"
+  ],
+  [
+   1982,
+   1997,
+   "((net.minecraft.server.level.ServerLevel)this.mob.level()"
+  ]
+ ]
+}

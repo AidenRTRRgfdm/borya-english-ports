@@ -1,0 +1,61 @@
+{
+ "before": "5a68101147d42ef5595081de22ec8bdf64a13a464a00bd7c100a7f46828bd088",
+ "after": "c9aea66ff766591521fcc394d4b1ac616d666483a982db9ac06a25d4e5ab9ccc",
+ "edits": [
+  [
+   860,
+   872,
+   "EntitySpawnReason"
+  ],
+  [
+   16200,
+   16343,
+   "sendSystemMessage(Component.literal(\"Очков ветки Бори: \" + BoryaProgress.очки() + \", брать нечего: \" + !BoryaProgress.естьЧтоВзять())"
+  ],
+  [
+   17369,
+   17510,
+   "sendSystemMessage(Component.literal(\"Очков ветки Бори: \" + BoryaProgress.очки() + \", взять можно: \" + BoryaProgress.естьЧтоВзять())"
+  ],
+  [
+   19440,
+   19451,
+   "java.util.Set.of(), 90.0F, 0.0F, false"
+  ],
+  [
+   20210,
+   20222,
+   "EntitySpawnReason"
+  ],
+  [
+   23073,
+   23073,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   23187,
+   23191,
+   "snap"
+  ],
+  [
+   23709,
+   23721,
+   "EntitySpawnReason"
+  ],
+  [
+   24119,
+   24127,
+   "getSelectedSlot()"
+  ],
+  [
+   26635,
+   26635,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   26693,
+   26697,
+   "snap"
+  ]
+ ]
+}

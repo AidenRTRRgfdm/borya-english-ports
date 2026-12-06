@@ -1,0 +1,36 @@
+{
+ "before": "b9876f559b9bc071f1daee0e5d617c1d9a218b54f39bf3b67afc6a2e3519dc6e",
+ "after": "0b11b8d1b1c4bf0083112941812097a48025908acdd8288dde8157313d2cdc37",
+ "edits": [
+  [
+   2106,
+   2168,
+   ""
+  ],
+  [
+   25482,
+   25485,
+   "entity"
+  ],
+  [
+   29726,
+   29809,
+   "var что : net.donila.friend.compat.GameData.foodEffects(s).toList()) {\n                if (!((MobEffect)что"
+  ],
+  [
+   51279,
+   51279,
+   "OrSimulate"
+  ],
+  [
+   62988,
+   62999,
+   "Y"
+  ],
+  [
+   75478,
+   75553,
+   "s.copyWithCount(1).finishUsingItem(мир, who"
+  ]
+ ]
+}

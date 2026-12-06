@@ -1,0 +1,41 @@
+{
+ "before": "1b53806dda99325986839eeadcc4c8b123722feac077567176325f52c3b7fc7e",
+ "after": "5f0caee97f1c06f0699392a742b1fe8824172025f75f10d8e12b2b63a60a40a7",
+ "edits": [
+  [
+   985,
+   997,
+   "EntitySpawnReason"
+  ],
+  [
+   3407,
+   3408,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   3575,
+   3576,
+   "((ServerLevel)б.level())"
+  ],
+  [
+   4973,
+   4985,
+   "EntitySpawnReason"
+  ],
+  [
+   7441,
+   7485,
+   "lookupOrThrow(Registries.STRUCTURE).get"
+  ],
+  [
+   14651,
+   14755,
+   "sendSystemMessage(Component.literal(\"Деревни у поля проверки не нашлось, сцену не поставить.\")"
+  ],
+  [
+   15490,
+   15502,
+   "EntitySpawnReason"
+  ]
+ ]
+}

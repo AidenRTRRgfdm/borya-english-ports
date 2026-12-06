@@ -1,0 +1,31 @@
+{
+ "before": "9f6498edf9d3dfc69adf8d33cc7393b93187c7f09bc1a40bf6ea74e2ea249b0e",
+ "after": "f5560a8c4c4c1915ba48a4a2f9456e17e0f80b5fdb04ee2c887ad7aa9af44821",
+ "edits": [
+  [
+   4796,
+   4815,
+   "Commands.LEVEL_GAMEMASTERS.check(кто.permissions()"
+  ],
+  [
+   7235,
+   7242,
+   "l"
+  ],
+  [
+   8062,
+   8069,
+   "l"
+  ],
+  [
+   9106,
+   9113,
+   "l"
+  ],
+  [
+   10269,
+   10276,
+   "l"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "before": "76fdaf0e2af31be0fa7a174e55a6547c46e037a8fdaaba0f996fbf2e1c0b2b0b",
+ "after": "6bd9c5becda153341d31fffdac4900b8d61b0020abbaeccf85991c25fa4e86f5",
+ "edits": [
+  [
+   21187,
+   21327,
+   "sendSystemMessage(Component.translatable(\"mcfriend.follow.tired\", new Object[]{who.getBlockX(), who.getBlockY(), who.getBlockZ()})"
+  ]
+ ]
+}

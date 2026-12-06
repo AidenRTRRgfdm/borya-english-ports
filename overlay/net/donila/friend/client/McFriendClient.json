@@ -1,0 +1,11 @@
+{
+ "before": "4a40e348ef54a62f7accf044479ad9fc028a5ef5989264dc38defc60ff24624b",
+ "after": "f995c0c486fbf3c08185dd102b424a51ffd8221d7d0c43f171e65d014e4b6e21",
+ "edits": [
+  [
+   1659,
+   1659,
+   "        Platform.get().client().registerEntityRenderer(net.donila.friend.extra.FunBorya.TYPE, FunBoryaRenderer::new);\n"
+  ]
+ ]
+}

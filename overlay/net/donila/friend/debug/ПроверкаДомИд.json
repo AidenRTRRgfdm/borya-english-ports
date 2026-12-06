@@ -1,0 +1,76 @@
+{
+ "before": "a2eeffe85d46327715e91085de9e98661eab195067bca3b294ee775dbf1a37fe",
+ "after": "bae6af2c8cf256de5ce33fefcb208dfc321ea9d96919c5cef7193a9cbbd2d83d",
+ "edits": [
+  [
+   12232,
+   12244,
+   "java.util.Set.of(), -90.0F, 0.0F, false"
+  ],
+  [
+   15069,
+   15080,
+   "Y"
+  ],
+  [
+   21152,
+   21152,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   21236,
+   21240,
+   "snap"
+  ],
+  [
+   22157,
+   22157,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   22733,
+   22750,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);\n        м.snap"
+  ],
+  [
+   23780,
+   23794,
+   "java.util.Set.of(), поворот, 25.0F, false"
+  ],
+  [
+   24245,
+   24245,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   24330,
+   24334,
+   "snap"
+  ],
+  [
+   26428,
+   26441,
+   "java.util.Set.of(), поворот, 0.0F, false"
+  ],
+  [
+   27726,
+   27726,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   27805,
+   27809,
+   "snap"
+  ],
+  [
+   29149,
+   29149,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   29223,
+   29227,
+   "snap"
+  ]
+ ]
+}

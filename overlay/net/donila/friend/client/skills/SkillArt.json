@@ -1,0 +1,51 @@
+{
+ "before": "8ef5cc5ce708b4b0f5ce9cd39f1af6f84be786de0862b6c510497a95b7cf6cbb",
+ "after": "369456313ae0da5563593b231e8e5261c321acbc58f6ae69b81b6bc0a7aa494e",
+ "edits": [
+  [
+   1217,
+   1256,
+   "static long nextId;\n    private final Map<ResourceLocation, net.minecraft.client.renderer.texture.DynamicTexture> мои = new HashMap"
+  ],
+  [
+   2319,
+   2417,
+   "(x, y);\n                            p[y * w + x] = c"
+  ],
+  [
+   3550,
+   3860,
+   "w = к.w()*крупно+2*поле, h = к.h()*крупно+2*поле;\n        ResourceLocation id = net.donila.friend.McFriend.id(\"dynamic/skill_\"+(++nextId));\n        var texture = new net.minecraft.client.renderer.texture.DynamicTexture(() -> id.toString(),w,h,true);\n        мои.put(id,texture);\n        Minecraft.getInstance().getTextureManager().register(id,texture);\n        залить(id,к,крупно,поле,гладко);\n        return new "
+  ],
+  [
+   4165,
+   4201,
+   ""
+  ],
+  [
+   4287,
+   5574,
+   "ResourceLocation id, SkillArt.Картинка к, int крупно, int поле, boolean гладко) {\n        var texture = мои.get(id);\n        NativeImage image = texture.getPixels();\n        for (int y=0; y<к.h(); y++) for (int x=0; x<к.w(); x++) {\n            int color = к.p()[y*к.w()+x];\n            for(int j=0;j<крупно;j++) for(int i=0;i<крупно;i++) image.setPixel(поле+x*крупно+i, поле+y*крупно+j, color)"
+  ],
+  [
+   5586,
+   5679,
+   "        texture.upload();"
+  ],
+  [
+   6247,
+   7443,
+   "px=(x1-x0)*т.поле(), py=(y1-y0)*т.поле();\n        GuiCanvas.texture(м,т.id(),x0-px,y0-py,x1+px,y1+py,0,0,1,1,GuiCanvas.argb(r,g,b,a)"
+  ],
+  [
+   8353,
+   8501,
+   "var id : мои.keySet()) Minecraft.getInstance().getTextureManager().release(id);\n        мои.clear(); текстуры.clear(); "
+  ],
+  [
+   13818,
+   13821,
+   "ResourceLocation"
+  ]
+ ]
+}

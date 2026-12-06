@@ -1,0 +1,36 @@
+{
+ "before": "d482aeb3a583f6c379f591b9bccf5a34443f8b7c8977460efdfe7c53014fde93",
+ "after": "4ea1905854d5cda06d7d956aa0b21acc93415743c5acaed0f1413a9f260510df",
+ "edits": [
+  [
+   2576,
+   2587,
+   "Or(\"lit_time_remaining\", (short)0"
+  ],
+  [
+   2757,
+   2821,
+   "мир.fuelValues().burnDuration(s"
+  ],
+  [
+   4124,
+   4124,
+   "Y"
+  ],
+  [
+   6374,
+   6394,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   6886,
+   6886,
+   "Approximate"
+  ],
+  [
+   7883,
+   7903,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ]
+ ]
+}

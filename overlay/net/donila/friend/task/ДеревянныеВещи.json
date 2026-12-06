@@ -1,0 +1,46 @@
+{
+ "before": "143f276c8ff639f32b2266bea2065a44de1b084893fa9ef40b85ff3d16c5b032",
+ "after": "13e2c44bff1126d33ac471d8a80be1bdd29173664251969fd344af7ec5743005",
+ "edits": [
+  [
+   1007,
+   1050,
+   ""
+  ],
+  [
+   20616,
+   20616,
+   "Y"
+  ],
+  [
+   25610,
+   25630,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   25912,
+   25928,
+   "recipeAccess"
+  ],
+  [
+   26936,
+   26956,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   28234,
+   28254,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   30286,
+   30306,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   33031,
+   33061,
+   "is(net.minecraft.tags.ItemTags.SWORDS)"
+  ]
+ ]
+}

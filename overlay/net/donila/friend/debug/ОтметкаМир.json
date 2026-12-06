@@ -1,0 +1,66 @@
+{
+ "before": "716d994a41e1934d3adced548e52ef28e5841b15fb406499e00d52a6a7c6a61a",
+ "after": "0f1a4345726ea9569d078811d8ed8389a474d9789189fa3d69430d378cc65198",
+ "edits": [
+  [
+   958,
+   973,
+   "SerializableChunkData"
+  ],
+  [
+   2475,
+   2589,
+   "level(), игрок.chunkPosition());\n                NbtIo.writeCompressed(DebugStorage.save(игрок"
+  ],
+  [
+   2793,
+   2827,
+   "level().dimension().identifier"
+  ],
+  [
+   3193,
+   3229,
+   "DebugStorage.save(боря"
+  ],
+  [
+   3793,
+   3801,
+   "identifier"
+  ],
+  [
+   4350,
+   4382,
+   "SerializableChunkData.copyOf(мир, кусок).write("
+  ],
+  [
+   4533,
+   4541,
+   "identifier"
+  ],
+  [
+   4826,
+   4834,
+   "identifier"
+  ],
+  [
+   4932,
+   4932,
+   "AndJoin"
+  ],
+  [
+   5215,
+   5219,
+   "walk"
+  ],
+  [
+   5328,
+   5459,
+   "Files.isRegularFile(ф) && ф.getFileName().toString().startsWith(\"mcfriend_\")) {\n                            Path target = данныеКуда.resolve(данные.relativize(ф));\n                            Files.createDirectories(target.getParent());\n                            Files.copy(ф, target"
+  ],
+  [
+   6734,
+   6742,
+   "identifier"
+  ]
+ ]
+}

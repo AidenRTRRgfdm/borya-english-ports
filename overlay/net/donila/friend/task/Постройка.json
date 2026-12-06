@@ -1,0 +1,11 @@
+{
+ "before": "b4d6554dabbb7129f4439e445cc4ec67bda9c7968e6ed1c24ec74c695a210046",
+ "after": "cb847251083820b07db302264a657d2ff7f78846f35bca275b0e1cc371c880a9",
+ "edits": [
+  [
+   1377,
+   1377,
+   ".orElseGet(() -> new long[0])"
+  ]
+ ]
+}

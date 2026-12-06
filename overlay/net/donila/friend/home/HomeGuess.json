@@ -1,0 +1,16 @@
+{
+ "before": "e638cdeb5bc34db8d6c5e5b8747ce194cfd5f8e116de467d61564e8b26ca5823",
+ "after": "e6b15431a49520a26bfecb5fcd2bb9e53d3068c0e6f42a942c800c5897c007bc",
+ "edits": [
+  [
+   14998,
+   15023,
+   "net.donila.friend.compat.GameData.respawnPos(игрок"
+  ],
+  [
+   15077,
+   15103,
+   "net.donila.friend.compat.GameData.respawnDimension(игрок"
+  ]
+ ]
+}

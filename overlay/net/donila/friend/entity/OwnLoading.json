@@ -1,0 +1,56 @@
+{
+ "before": "c4660b7060ff0eb9bbd4db1d6c454f1cebedaf252821fcdabb2f878032493c50",
+ "after": "eaa1b9f570814ee2548efcba057f9e16891e1ec592e6e29c717132491d96fdc3",
+ "edits": [
+  [
+   850,
+   1066,
+   "net.minecraft.world.level.saveddata.SavedDataType<OwnLoading> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_own_loading\", OwnLoading::new, OwnLoading::load, value -> value.save(new CompoundTag(), null));\n    public static final TicketType БИЛЕТ = Platform.get().registry().register(net.minecraft.core.registries.BuiltInRegistries.TICKET_TYPE, McFriend.id(\"mcfriend_borya\"), new TicketType(0L, TicketType.FLAG_LOADING | TicketType.FLAG_SIMULATION"
+  ],
+  [
+   1148,
+   1260,
+   " БУДИЛЬНИК = Platform.get().registry().register(net.minecraft.core.registries.BuiltInRegistries.TICKET_TYPE, McFriend.id(\"mcfriend_borya_wake\"), new TicketType(1200L, TicketType.FLAG_LOADING | TicketType.FLAG_SIMULATION)"
+  ],
+  [
+   1447,
+   1471,
+   ""
+  ],
+  [
+   1933,
+   2121,
+   "TicketWithRadius(БУДИЛЬНИК, кусок, радиус);\n                McFriend.LOGGER.info(\"Своя прогрузка: бужу место Бори {} в {}, кусок {}\", new Object[]{е.getKey(), level.dimension().identifier"
+  ],
+  [
+   2517,
+   2557,
+   "TicketWithRadius(БИЛЕТ, здесь, радиус"
+  ],
+  [
+   2629,
+   2695,
+   "TicketWithRadius(БИЛЕТ, боря.билетГде, боря.билетРадиус"
+  ],
+  [
+   3139,
+   3205,
+   "TicketWithRadius(БИЛЕТ, боря.билетГде, боря.билетРадиус"
+  ],
+  [
+   3996,
+   3996,
+   "OrEmpty"
+  ],
+  [
+   4039,
+   4049,
+   "keySet"
+  ],
+  [
+   4138,
+   4143,
+   "Or(ключ, 0L"
+  ]
+ ]
+}

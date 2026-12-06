@@ -1,0 +1,26 @@
+{
+ "before": "d8351ce922f6de730831b14d6b18d2cc502bb00ea2967b045fd7959ba098105d",
+ "after": "ad00d1104367ace8b3ad67d87989dc1a7327e88b012b4b1ad3532127a75854b6",
+ "edits": [
+  [
+   216,
+   322,
+   ""
+  ],
+  [
+   410,
+   453,
+   ""
+  ],
+  [
+   1559,
+   1645,
+   "var chance : net.donila.friend.compat.GameData.foodEffects(stack).toList()) {\n            if (!((MobEffect)chance"
+  ],
+  [
+   1840,
+   1911,
+   "has(net.minecraft.core.component.DataComponents.TOOL) || stack.is(net.minecraft.tags.ItemTags.SWORDS)"
+  ]
+ ]
+}

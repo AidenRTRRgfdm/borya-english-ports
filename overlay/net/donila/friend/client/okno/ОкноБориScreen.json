@@ -1,0 +1,71 @@
+{
+ "before": "6f6cd7557f7a0d2ac3bf39058db79dd80a81311ec97cb9dfeee5a9119fc6c6db",
+ "after": "e301bf2369c0431892db454f937927fdf247b1703c046319f746b48614f15e05",
+ "edits": [
+  [
+   4005,
+   4038,
+   ""
+  ],
+  [
+   6220,
+   6220,
+   "                кукла.setId(ф.боря());\n"
+  ],
+  [
+   7415,
+   7506,
+   ""
+  ],
+  [
+   13145,
+   13443,
+   "pose.translate(185.0, тy + 13.0, 0.0);\n                pose.scale((float)м, (float)м, 1.0F);\n                g.blit(ТАБЛИЧКА, -42, -13, 0.0F, 0.0F, 84, 26, 84, 26);\n                // Restore the plaque face under its baked lettering with its own unlabelled stone texture.\n                for (int x = -26; x < 26; x += 12) {\n                    int tileWidth = Math.min(12, 26 - x);\n                    g.blit(ТАБЛИЧКА, x, -10, 4.0F, 3.0F, tileWidth, 20"
+  ],
+  [
+   13472,
+   13472,
+   "                pose.scale(1.5F, 1.5F, 1.0F);\n                g.drawCenteredString(this.font, \"Borya\", 0, -4, 0xFFFFFFFF);\n"
+  ],
+  [
+   13540,
+   15809,
+   "@Override public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float доля) {\n        double аф = плавно(зажать(this.миг() / 150.0, 0.0, 1.0));\n        if (аф >= 1.0) super.renderBackground(g, mouseX, mouseY, доля);\n        else g.fill(0, 0, this.width, this.height, ((int)(аф * 120)) << 24);"
+  ],
+  [
+   18086,
+   18099,
+   "right beside you"
+  ],
+  [
+   18121,
+   18240,
+   "return n + (n == 1 ? \" block away\" : \" blocks away\")"
+  ],
+  [
+   19449,
+   19569,
+   "Sprite(СИЛУЭТ[i], x + 4, y + 4, 24, 24"
+  ],
+  [
+   20529,
+   20851,
+   "var icon = МешокБори.контур(МешокБори.В_ОКНЕ[i]);\n                    if (icon.getNamespace().equals(\"mcfriend\")) {\n                        g.blit(McFriend.id(\"textures/\" + icon.getPath() + \".png\"),x + 3,y + 3,0f,0f,16,16,16,16);\n                    } else {\n                        String item=icon.getPath().replace(\"item/empty_armor_slot_\", \"\").replace(\"item/empty_slot_\", \"\");\n                        g.blitSprite(ResourceLocation.withDefaultNamespace(\"container/slot/\" + item),x + 3,y + 3,16,16);\n                    }"
+  ],
+  [
+   27753,
+   27756,
+   "DeltaTrack"
+  ],
+  [
+   29223,
+   29236,
+   "setTooltipForNextFrame"
+  ],
+  [
+   31916,
+   32034,
+   ""
+  ]
+ ]
+}

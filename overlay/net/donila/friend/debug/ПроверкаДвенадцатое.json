@@ -1,0 +1,36 @@
+{
+ "before": "fe1bd602d2119ae947307b4bc2ca838796943d5fedf3b4361044ff9dd562dc73",
+ "after": "4b9cca1683e922930fe5a26de972641ac417c9ef748d99aa78e8a01fc10ce652",
+ "edits": [
+  [
+   7176,
+   7229,
+   "Y(), z - 12, x + 12, (мир.getMaxY() + 1"
+  ],
+  [
+   9083,
+   9159,
+   "TicketWithRadius(OwnLoading.БУДИЛЬНИК, кусок, Settings.get().ownLoading()"
+  ],
+  [
+   10762,
+   10777,
+   "OAK_BOAT.create(мир, net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   10835,
+   10839,
+   "snap"
+  ],
+  [
+   11012,
+   11012,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   11078,
+   11082,
+   "snap"
+  ]
+ ]
+}

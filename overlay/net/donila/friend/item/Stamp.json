@@ -1,0 +1,46 @@
+{
+ "before": "c3af541ca18e6cdb338338edb9def27eace63d76ddae6ff576a9c626aabb4b71",
+ "after": "b79f32001ece2a33a6519a6d021191e435f147a33212c560825c38ff950297bf",
+ "edits": [
+  [
+   936,
+   942,
+   ""
+  ],
+  [
+   1794,
+   1794,
+   "()"
+  ],
+  [
+   2389,
+   2406,
+   ""
+  ],
+  [
+   2542,
+   2602,
+   "()) {\n            return InteractionResult.SUCCESS"
+  ],
+  [
+   2725,
+   2745,
+   ".SUCCESS"
+  ],
+  [
+   3204,
+   3224,
+   ".SUCCESS"
+  ],
+  [
+   5775,
+   5786,
+   ""
+  ],
+  [
+   8305,
+   8374,
+   "sendSystemMessage(Component.literal(what).withStyle(colour)"
+  ]
+ ]
+}

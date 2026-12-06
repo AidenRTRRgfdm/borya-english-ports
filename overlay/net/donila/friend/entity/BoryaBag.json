@@ -1,0 +1,16 @@
+{
+ "before": "5866dc4f65d7b30519003b4ecd28c4c79ca08fb19e410afc585e26df4c539c98",
+ "after": "7fabef0fa10b1cc7baf50c0893d0d69a2002456134a9d8fbb6fcdb0e9090e414",
+ "edits": [
+  [
+   2251,
+   2251,
+   "()"
+  ],
+  [
+   7846,
+   8000,
+   "ResourceLocation getNoItemIcon() {\n            return this.контур"
+  ]
+ ]
+}

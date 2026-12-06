@@ -1,0 +1,41 @@
+{
+ "before": "db01277ab143ef9b1d947de980363369251b494cfd8d0f843fa7d9902121e683",
+ "after": "d21a48dded8b12dd79aca565fd9a80ef7d1eb90f8acfcbf0b0fde2201cc4139e",
+ "edits": [
+  [
+   9781,
+   9844,
+   ""
+  ],
+  [
+   14150,
+   14217,
+   "GuiGraphics кисть = g"
+  ],
+  [
+   18744,
+   18758,
+   "GuiGraphics"
+  ],
+  [
+   19083,
+   19352,
+   "GuiCanvas.solid(м,new float[]{x0+nx,y0+ny,x0-nx,y0-ny,x1-nx,y1-ny,x1+nx,y1+ny},new int[]{цвет,цвет,цвет,цвет}"
+  ],
+  [
+   19401,
+   19415,
+   "GuiGraphics"
+  ],
+  [
+   20130,
+   20144,
+   "GuiGraphics"
+  ],
+  [
+   20500,
+   20837,
+   "GuiCanvas.solid(м,new float[]{cx,cy,cx+r*(float)Math.cos(а),cy+r*(float)Math.sin(а),cx+r*(float)Math.cos(б),cy+r*(float)Math.sin(б),cx,cy},new int[]{середина,край,край,середина}"
+  ]
+ ]
+}

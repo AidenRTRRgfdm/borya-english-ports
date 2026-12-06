@@ -1,0 +1,41 @@
+{
+ "before": "e7238630788e48ecd41f7d3a4ca70d1306a15c45ee0a633641540058b593138b",
+ "after": "5cf9686b4d45ae590d95c95595b234e2711c66b01dbbc9d61f2a4a1f89fe979a",
+ "edits": [
+  [
+   655,
+   693,
+   "net.minecraft.world.level.saveddata.SavedDataType<Book> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_places\", "
+  ],
+  [
+   807,
+   839,
+   "value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   1201,
+   1219,
+   ""
+  ],
+  [
+   5885,
+   5897,
+   "OrEmpty(\"Места\""
+  ],
+  [
+   5996,
+   5996,
+   "OrEmpty"
+  ],
+  [
+   6107,
+   6112,
+   "Or(\"чьё\", \""
+  ],
+  [
+   6259,
+   6299,
+   "Or(\"х\", 0), note.getIntOr(\"у\", 0), note.getIntOr(\"з\", 0"
+  ]
+ ]
+}

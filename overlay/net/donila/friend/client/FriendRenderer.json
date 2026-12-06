@@ -1,0 +1,41 @@
+{
+ "before": "fc4f0eed5f7cf632be48b6332e254d01775997b4d462834ba19a60d357904fb7",
+ "after": "89bf6144616a5db449da6c12cd6aea79aa204224ebc53bd8e91aec31eb2c8e7a",
+ "edits": [
+  [
+   35,
+   82,
+   ""
+  ],
+  [
+   162,
+   162,
+   "player."
+  ],
+  [
+   389,
+   415,
+   "client.renderer.entity.state.AvatarRenderState;\nimport net.minecraft.resources.Identifier"
+  ],
+  [
+   418,
+   661,
+   "public class FriendRenderer extends HumanoidMobRenderer<FriendEntity, AvatarRenderState, PlayerModel> {\n    private static final Identifier SKIN = Identifier.withDefaultNamespace(\"textures/entity/player/wide/steve.png\");"
+  ],
+  [
+   800,
+   800,
+   "        \n"
+  ],
+  [
+   806,
+   899,
+   "    @Override public AvatarRenderState createRenderState() { return new CompanionRenderState(); }\n    @Override public void extractRenderState(FriendEntity entity, AvatarRenderState state, float partial) {\n        super.extractRenderState(entity, state, partial);\n        ((CompanionRenderState)state).capture(entity, partial)"
+  ],
+  [
+   907,
+   907,
+   "    @Override public Identifier getTextureLocation(AvatarRenderState state) { return SKIN; }\n"
+  ]
+ ]
+}

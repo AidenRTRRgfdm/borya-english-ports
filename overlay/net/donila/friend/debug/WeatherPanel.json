@@ -1,0 +1,26 @@
+{
+ "before": "4681bf568cb4d1065c8680d8d35c75c71a31dd100dc5a374df21eb0025704a0d",
+ "after": "02764be680d669450dae9ff5310a1f21de01daaada67d914c0167861b6a57388",
+ "edits": [
+  [
+   7253,
+   7253,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   7309,
+   7313,
+   "snap"
+  ],
+  [
+   8366,
+   8366,
+   "()"
+  ],
+  [
+   8734,
+   8742,
+   "identifier"
+  ]
+ ]
+}

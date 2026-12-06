@@ -1,0 +1,31 @@
+{
+ "before": "7abb1e5a025f858c2938da829add4b14919adbf76e1c9e01bf01c96c9fc0b8b2",
+ "after": "e7496496239a661ae8cd0a2462e6e5be3fb9b026e9f67326572a3d8e4de86a27",
+ "edits": [
+  [
+   6634,
+   6656,
+   "(мир.getMaxY() + 1"
+  ],
+  [
+   7490,
+   7512,
+   "(мир.getMaxY() + 1"
+  ],
+  [
+   9898,
+   9903,
+   ""
+  ],
+  [
+   11384,
+   11476,
+   "Y(), centre.getY() - height);\n        int maxY = Math.min((level.getMaxY() + 1"
+  ],
+  [
+   15412,
+   15504,
+   "Y(), centre.getY() - height);\n        int maxY = Math.min((level.getMaxY() + 1"
+  ]
+ ]
+}

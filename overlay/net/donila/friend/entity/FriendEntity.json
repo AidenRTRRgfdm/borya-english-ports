@@ -1,0 +1,46 @@
+{
+ "before": "b12c3e74d8865c1b57d1b7f73142ef6924d0256797bca3b055fca34ac391a885",
+ "after": "52023c4f4a51952166abc0143324957497f3850a159b7b8de7d745783672f6c6",
+ "edits": [
+  [
+   4545,
+   4566,
+   "if (this.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) this.spawnAtLocation(dropLevel, "
+  ],
+  [
+   5025,
+   5066,
+   "SUCCESS"
+  ],
+  [
+   8931,
+   8968,
+   "net.minecraft.server.level.ServerLevel serverLevel) {\n        super.customServerAiStep(serverLevel"
+  ],
+  [
+   10519,
+   10548,
+   "@Override\n    public boolean wantsToPickUp(net.minecraft.server.level.ServerLevel level, "
+  ],
+  [
+   10668,
+   10684,
+   "if (this.level() instanceof net.minecraft.server.level.ServerLevel serverLevel) this.pickUpItem(serverLevel, "
+  ],
+  [
+   10702,
+   10728,
+   "@Override\n    protected void pickUpItem(net.minecraft.server.level.ServerLevel level, "
+  ],
+  [
+   11326,
+   11451,
+   "net.minecraft.world.level.storage.ValueOutput output) {\n        super.addAdditionalSaveData(output);\n        CompoundTag nbt = new CompoundTag();\n        nbt.put(\"Bag\", net.donila.friend.compat.GameData.saveBag(this.bag, this.registryAccess()));\n        output.store(net.donila.friend.compat.LegacyTags.ROOT, nbt"
+  ],
+  [
+   11500,
+   11608,
+   "net.minecraft.world.level.storage.ValueInput input) {\n        super.readAdditionalSaveData(input);\n        CompoundTag nbt = input.read(net.donila.friend.compat.LegacyTags.ROOT).orElseGet(CompoundTag::new);\n        net.donila.friend.compat.GameData.loadBag(this.bag, nbt.getListOrEmpty(\"Bag\""
+  ]
+ ]
+}

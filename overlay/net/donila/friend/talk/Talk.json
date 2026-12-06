@@ -1,0 +1,21 @@
+{
+ "before": "27996eb8716947ce8f3f4276c7ed6624e50fb8f1f1182b6dbfec4b38d3e66c28",
+ "after": "3484e8e0c272d237df1c26ba88d36d2b889e1b16799751f84bb3943cb3f6a0da",
+ "edits": [
+  [
+   1731,
+   1737,
+   "level().getServer()"
+  ],
+  [
+   3486,
+   3506,
+   ".RunCommand("
+  ],
+  [
+   3623,
+   3679,
+   ".ShowText("
+  ]
+ ]
+}

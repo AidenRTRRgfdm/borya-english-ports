@@ -1,0 +1,46 @@
+{
+ "before": "6d8af6325a5f696e9b2c516bbc52b4da6ffffbc3c4c767d380f86b18be4ea8b3",
+ "after": "b9dc37f7c7faba6b75ea101fb9d25ecc0adbf0cbcff2953e6c574a5189ee3a16",
+ "edits": [
+  [
+   1713,
+   1757,
+   ""
+  ],
+  [
+   13679,
+   13711,
+   "is(net.minecraft.tags.ItemTags.PICKAXES)"
+  ],
+  [
+   45940,
+   45963,
+   ".getDefaultInstance().is(net.minecraft.tags.ItemTags.PICKAXES)"
+  ],
+  [
+   50403,
+   50423,
+   "OrEmpty(\"КиркаСвояРуда\""
+  ],
+  [
+   50543,
+   50727,
+   "Or(\"id\", \"\"));\n            if (id != null && BuiltInRegistries.ITEM.containsKey(id) && к.getIntOr(\"n\", 0) > 0) {\n                this.своя.merge((Item)BuiltInRegistries.ITEM.getValue(id), к.getIntOr(\"n\", 0"
+  ],
+  [
+   50833,
+   50852,
+   "OrEmpty(\"КиркаПоказал\""
+  ],
+  [
+   50995,
+   51067,
+   "Or(\"где\", 0L)), ПодЗемлёй.Руда.valueOf(к.getStringOr(\"руда\", \"\")), к.getLongOr(\"когда\", 0L"
+  ],
+  [
+   51189,
+   51757,
+   "Or(\"КиркаОкноЖдёт\", false);\n        this.трещалаСказал = tag.getBooleanOr(\"КиркаТрещала\", false);\n        this.сломаласьВ = tag.contains(\"КиркаСломалась\") ? tag.getLongOr(\"КиркаСломалась\", 0L) : -1L;\n        this.просилЗаСпуск = tag.getBooleanOr(\"КиркаПросил\", false);\n        this.кроватьПослеСна = tag.contains(\"КиркаКроватьСна\") ? BlockPos.of(tag.getLongOr(\"КиркаКроватьСна\", 0L)) : null;\n        this.тыБылТут = tag.getBooleanOr(\"КиркаТыБылТут\", false);\n        this.проснулсяВ = tag.contains(\"КиркаПроснулся\") ? tag.getLongOr(\"КиркаПроснулся\", 0L) : -1L;\n        this.несётКровать = tag.getBooleanOr(\"КиркаНесётКровать\", false"
+  ]
+ ]
+}

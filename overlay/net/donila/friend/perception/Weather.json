@@ -1,0 +1,21 @@
+{
+ "before": "7f60ccf357929810c72c3c973f87ba63d5aa85b340ab1acaaa496f3d8e44640c",
+ "after": "5b3b44e05f3b47c61540b924871eb639c0b11873aef6f97e516bc92dd3bbf79f",
+ "edits": [
+  [
+   3053,
+   3053,
+   ", мир.getSeaLevel()"
+  ],
+  [
+   4137,
+   4137,
+   ", мир.getSeaLevel()"
+  ],
+  [
+   6389,
+   6389,
+   ", мир.getSeaLevel()"
+  ]
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "before": "0001734b9e15dfb209ecf15bfaf9bd269f26801e29eac4661ca9554cfd23cd54",
+ "after": "f017dfe308bb348bfad88fcaaf8ad7cda11a29ee11b1524344a712497f2bf85c",
+ "edits": [
+  [
+   2770,
+   2775,
+   "getNonEquipmentItems()"
+  ],
+  [
+   3254,
+   3317,
+   "level()).рубка(кто.getUUID(), new Chops.Рубка(кто.l"
+  ],
+  [
+   3555,
+   3644,
+   "net.minecraft.world.level.saveddata.SavedDataType<Chops.Помнит> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_chops\", Chops.Помнит::new, Chops.Помнит::load, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   4171,
+   4189,
+   ""
+  ],
+  [
+   7531,
+   7531,
+   "OrEmpty"
+  ],
+  [
+   7579,
+   7589,
+   "keySet"
+  ],
+  [
+   7729,
+   7737,
+   "OrEmpty(кто"
+  ],
+  [
+   7888,
+   7896,
+   "Or(\"порода\", \""
+  ],
+  [
+   8137,
+   8209,
+   "Or(\"когда\", 0L), BlockPos.of(одна.getLongOr(\"где\", 0L)), порода, одна.getIntOr(\"топор\", 0"
+  ],
+  [
+   8462,
+   8462,
+   "OrEmpty"
+  ],
+  [
+   8510,
+   8520,
+   "keySet"
+  ],
+  [
+   8615,
+   8619,
+   "Or(кто, 0L"
+  ],
+  [
+   8749,
+   8759,
+   "keySet"
+  ],
+  [
+   8902,
+   9001,
+   "OrEmpty(кто)) {\n                        ResourceLocation имя = ResourceLocation.tryParse(т.asString().orElse(\"\""
+  ]
+ ]
+}

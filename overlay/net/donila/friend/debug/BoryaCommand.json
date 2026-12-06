@@ -1,0 +1,36 @@
+{
+ "before": "8b7effdf0bb89e9373828fd5b545bcfe30989340d2de366061bde24d93415752",
+ "after": "0e8a14475ee1b43c9bcae851e942f6c2677f7a21375eacf5df8c1574e1af98dc",
+ "edits": [
+  [
+   1550,
+   1604,
+   ""
+  ],
+  [
+   1973,
+   2103,
+   ""
+  ],
+  [
+   2470,
+   2502,
+   "net.donila.friend.compat.HostAccess.canManage(кто"
+  ],
+  [
+   2750,
+   2769,
+   "net.donila.friend.compat.HostAccess.canManage(кто"
+  ],
+  [
+   3213,
+   3252,
+   "(context, builder) -> SuggestionProviders.SUMMONABLE_ENTITIES.getSuggestions((com.mojang.brigadier.context.CommandContext)(Object)context, builder)"
+  ],
+  [
+   7016,
+   7076,
+   "DebugStorage.unbreakable(каска"
+  ]
+ ]
+}

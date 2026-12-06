@@ -1,0 +1,56 @@
+{
+ "before": "20831f07b9944c5efaa476207cdec95f7afa6ce6a4a146347e7feb727b96effc",
+ "after": "8908f16bbad0cc6fc030bceae7a948b5c145ee5a845acd4843cb2929ebbb77fb",
+ "edits": [
+  [
+   1788,
+   1788,
+   "arrow."
+  ],
+  [
+   9081,
+   9687,
+   "sendOverlayMessage(Component.translatable(\"mcfriend.fight.level\", new Object[]{уровень}));\n                    net.donila.friend.compat.GameData.notifySound(игрок, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1.0F, 1.0F);\n                    net.donila.friend.compat.GameData.notifySound(игрок, (SoundEvent)SoundEvents.NOTE_BLOCK_BELL.value(), SoundSource.PLAYERS, 0.8F, 1.0F);\n                    игрок.sendSystemMessage(\n                        Component.translatable(\"mcfriend.fight.level_chat\", new Object[]{уровень, Component.keybind(\"key.mcfriend.skills\")}).withStyle(ChatFormatting.GREEN)"
+  ],
+  [
+   10865,
+   10868,
+   "entity"
+  ],
+  [
+   12654,
+   12657,
+   "entity"
+  ],
+  [
+   46531,
+   46535,
+   "snap"
+  ],
+  [
+   53288,
+   53288,
+   "OrSimulate"
+  ],
+  [
+   53775,
+   53784,
+   "sendToTrackingPlayers"
+  ],
+  [
+   55357,
+   55357,
+   "OrSimulate"
+  ],
+  [
+   57167,
+   57167,
+   "(ServerLevel)who.level(), "
+  ],
+  [
+   57906,
+   57920,
+   "net.minecraft.world.entity.EntityReference.of(былНа"
+  ]
+ ]
+}

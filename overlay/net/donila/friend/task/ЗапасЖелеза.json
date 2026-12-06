@@ -1,0 +1,61 @@
+{
+ "before": "5a1808a8dba5e00cb3a7041bf0387c47ac3f1f40cb15c787ba2b6556c5a26618",
+ "after": "f708e4288d886c7729013aeacf0c8a641921ef21310396b6ef2e67d70c804631",
+ "edits": [
+  [
+   7051,
+   7197,
+   "net.minecraft.world.level.Level level, ItemStack s) {\n        return this.долгЧто != ЗапасЖелеза.Что.ТОПЛИВО ? ЖелезныеВещи.железо(s) : s.is(this.долгВещь) || level.fuelValues()"
+  ],
+  [
+   13235,
+   13255,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   13437,
+   13512,
+   "sendSystemMessage(Component.translatable(\"mcfriend.furnace.jerk\")"
+  ],
+  [
+   13760,
+   13760,
+   "who.level(), "
+  ],
+  [
+   14369,
+   14369,
+   "мир, "
+  ],
+  [
+   19809,
+   19878,
+   "мир.fuelValues().burnDuration(this.былоТопливо.getDefaultInstance()"
+  ],
+  [
+   22445,
+   22468,
+   "store(\"ЖелезоДолгКто\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   23038,
+   23063,
+   "store(\"ЖелезоСломалКто\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   23190,
+   23789,
+   "Or(\"ЖелезоПросил\", false);\n        this.просилНужно = t.getIntOr(\"ЖелезоПросилНужно\", 0);\n        this.просилКамень = t.getBooleanOr(\"ЖелезоПросилКамень\", false);\n        this.печка = t.contains(\"ЖелезоПечка\") ? BlockPos.of(t.getLongOr(\"ЖелезоПечка\", 0L)) : null;\n        this.уличная = t.getBooleanOr(\"ЖелезоПечкаНаУлице\", false);\n        this.плавит = t.contains(\"ЖелезоПлавит\") ? BlockPos.of(t.getLongOr(\"ЖелезоПлавит\", 0L)) : null;\n        this.положил = t.getIntOr(\"ЖелезоПоложил\", 0);\n        this.забрал = t.getIntOr(\"ЖелезоЗабрал\", 0);\n        this.чужого = t.getIntOr(\"ЖелезоЧужого\", 0);\n        this.сказалУПечки = t.getBooleanOr(\"ЖелезоСказалУПечки\", false"
+  ],
+  [
+   23842,
+   24588,
+   "read(\"ЖелезоДолгКто\", net.minecraft.core.UUIDUtil.CODEC).isPresent() ? t.getIntOr(\"ЖелезоДолг\", 0) : 0;\n        this.долгЧто = ЗапасЖелеза.Что.values()[Math.floorMod(t.getIntOr(\"ЖелезоДолгЧто\", 0), ЗапасЖелеза.Что.values().length)];\n        this.долгКто = t.read(\"ЖелезоДолгКто\", net.minecraft.core.UUIDUtil.CODEC).isPresent() ? t.read(\"ЖелезоДолгКто\", net.minecraft.core.UUIDUtil.CODEC).orElse(null) : null;\n        this.долгВещь = вещь(t.getStringOr(\"ЖелезоДолгВещь\", \"\"));\n        this.сломана = t.contains(\"ЖелезоСломана\") ? BlockPos.of(t.getLongOr(\"ЖелезоСломана\", 0L)) : null;\n        this.сломанаСвоя = t.getBooleanOr(\"ЖелезоСломанаСвоя\", false);\n        this.сЗемли = t.getIntOr(\"ЖелезоСЗемли\", 0);\n        this.сЗемлиТоплива = t.getIntOr(\"ЖелезоСЗемлиТоплива\", 0);\n        this.былоТопливо = вещь(t.getStringOr(\"ЖелезоТопливо\", \"\"));\n        this.сломалКто = t.read(\"ЖелезоСломалКто\", net.minecraft.core.UUIDUtil.CODEC).isPresent() ? t.read(\"ЖелезоСломалКто\", net.minecraft.core.UUIDUtil.CODEC).orElse(null"
+  ],
+  [
+   24833,
+   24833,
+   "Value"
+  ]
+ ]
+}

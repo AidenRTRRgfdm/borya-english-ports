@@ -1,0 +1,21 @@
+{
+ "before": "5f836d0f1b1f9b277c97946b734b3f3c3d188ff8b150bf1277b41157c6fb978f",
+ "after": "9e5f038e6e23240646bbbc28c01a7848ea3d7516c45b3456d82fee87b8432ea4",
+ "edits": [
+  [
+   5014,
+   5018,
+   "snap"
+  ],
+  [
+   5555,
+   5559,
+   "snap"
+  ],
+  [
+   15359,
+   15422,
+   "sendOverlayMessage(Component.literal(\"[замер] \" + text)"
+  ]
+ ]
+}

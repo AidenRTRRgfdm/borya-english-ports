@@ -1,0 +1,56 @@
+{
+ "before": "e52cf4617c983969350822f4776b5b144243b8b8dcee4075d9da14fe04ae937a",
+ "after": "c1202069dcf10d368b01fcfd1aeb756495a885e4d37e939171465995e1cf744a",
+ "edits": [
+  [
+   34,
+   81,
+   ""
+  ],
+  [
+   161,
+   207,
+   ""
+  ],
+  [
+   256,
+   303,
+   ""
+  ],
+  [
+   392,
+   409,
+   "SubmitNodeCollector;\nimport net.minecraft.client.renderer.entity.ArmorModelSet"
+  ],
+  [
+   579,
+   605,
+   "client.renderer.entity.state.AvatarRenderState;\nimport net.minecraft.client.renderer.state.level.CameraRenderState"
+  ],
+  [
+   646,
+   658,
+   ""
+  ],
+  [
+   710,
+   803,
+   ""
+  ],
+  [
+   870,
+   1308,
+   "McFriend.id(\"textures/entity/borya2.png\"), new BoryaModel(context.bakeLayer(ModelLayers.PLAYER_SLIM)));\n        addLayer(new FaceLayer(this));\n        addLayer(new HumanoidArmorLayer<>(this, ArmorModelSet.bake(ModelLayers.PLAYER_SLIM_ARMOR, context.getModelSet(), HumanoidModel<AvatarRenderState>::new), context.getEquipmentRenderer())"
+  ],
+  [
+   1317,
+   1487,
+   "    @Override public Vec3 getRenderOffset(AvatarRenderState state) {\n        return state.isCrouching ? new Vec3(0,-0.125,0) : super.getRenderOffset(state"
+  ],
+  [
+   1496,
+   1859,
+   "    @Override public void submit(AvatarRenderState state, PoseStack pose, SubmitNodeCollector nodes, CameraRenderState camera) {\n        super.submit(state, pose, nodes, camera);\n        if (BubbleHud.надГоловой()) Bubbles.draw((CompanionRenderState)state, pose, nodes, camera);"
+  ]
+ ]
+}

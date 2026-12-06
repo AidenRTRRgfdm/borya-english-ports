@@ -1,0 +1,11 @@
+{
+ "before": "9e0b2de68ebd05341599f0a548912567efa8e152f23755c5923afdf40e8447ce",
+ "after": "269d715a0a9f5b1631beefed85892c865e081db25e9c82e3e5a435dac5587151",
+ "edits": [
+  [
+   1623,
+   1649,
+   "Or(\"mcfriend_kirka_hozyaiki\", false"
+  ]
+ ]
+}

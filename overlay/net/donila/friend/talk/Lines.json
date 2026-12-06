@@ -1,0 +1,21 @@
+{
+ "before": "2633d74c7534b385a6f3b9f314687abfd7744104f48000d512930623c8ce7d9b",
+ "after": "0ab10ff71a703ab5af848128e7fd436b1d6cebdcb349c970bdf97980633209bd",
+ "edits": [
+  [
+   81753,
+   81778,
+   "net.donila.friend.compat.WorldTime.moon(кто.level()"
+  ],
+  [
+   83517,
+   83517,
+   ", кто.level().getSeaLevel()"
+  ],
+  [
+   83605,
+   83633,
+   "net.donila.friend.compat.WorldTime.sunAngle(кто.level()"
+  ]
+ ]
+}

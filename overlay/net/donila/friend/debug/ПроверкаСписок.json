@@ -1,0 +1,26 @@
+{
+ "before": "5c9beef88d67132c07b969396fca28bf73d51401e6510592c1a0839e4b821ffe",
+ "after": "baf6b9fa3d05c7842a5433d23e6e0e38bfaa31641d57171ff19e5309828a3082",
+ "edits": [
+  [
+   16140,
+   16140,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   16445,
+   16449,
+   "snap"
+  ],
+  [
+   17497,
+   17501,
+   "snap"
+  ],
+  [
+   18123,
+   18126,
+   "entity"
+  ]
+ ]
+}

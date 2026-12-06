@@ -1,0 +1,46 @@
+{
+ "before": "18c3bcbd70bcc3acd95069ffd832acd96b482bddc32816a04319eda8952b7089",
+ "after": "ba686951fb7bf92609aec2d7830d1d8149a34d236dbfc488c9d9e83a42cc4dbb",
+ "edits": [
+  [
+   33,
+   33,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   243,
+   324,
+   "\nimport net.minecraft.world.item.ToolMaterial"
+  ],
+  [
+   543,
+   580,
+   "Gear.material(чем) != null"
+  ],
+  [
+   626,
+   646,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   696,
+   746,
+   "Gear.material(чем) == ToolMaterial.STONE || Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   796,
+   816,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   883,
+   903,
+   "Gear.material(чем) == ToolMaterial"
+  ],
+  [
+   1666,
+   1729,
+   "Gear.material(топор) != null && Gear.material(топор) == ToolMaterial"
+  ]
+ ]
+}

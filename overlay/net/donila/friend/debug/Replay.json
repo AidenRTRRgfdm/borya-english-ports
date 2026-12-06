@@ -1,0 +1,81 @@
+{
+ "before": "18a1a11b8ac33a098ee7913ed5c4126ff9450072d8be0da70593cc53e674e974",
+ "after": "1807b92076acf06df9948b3cf9dd1b63d62abdfdd95f113fcd6cabdf83f05b2e",
+ "edits": [
+  [
+   3048,
+   3059,
+   ""
+  ],
+  [
+   11443,
+   11456,
+   "java.util.Set.of(), -90.0F, 25.0F, false"
+  ],
+  [
+   12311,
+   12322,
+   ""
+  ],
+  [
+   15751,
+   15751,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   15996,
+   16000,
+   "snap"
+  ],
+  [
+   18196,
+   18196,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   18446,
+   18450,
+   "snap"
+  ],
+  [
+   18995,
+   18995,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND"
+  ],
+  [
+   19371,
+   19431,
+   "Value(ResourceLocation.parse(з.рука()))));\n            кукла.snap"
+  ],
+  [
+   21298,
+   21298,
+   "Value"
+  ],
+  [
+   23191,
+   23204,
+   "sendOverlay"
+  ],
+  [
+   23727,
+   23770,
+   ""
+  ],
+  [
+   25039,
+   25105,
+   "0x994CFF, 2.0F),\n                        true, fals"
+  ],
+  [
+   27648,
+   27667,
+   "Commands.LEVEL_GAMEMASTERS.check(кто.permissions()"
+  ],
+  [
+   31740,
+   31743,
+   "entity"
+  ]
+ ]
+}

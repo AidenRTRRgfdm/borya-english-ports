@@ -1,0 +1,11 @@
+{
+ "before": "0838be7b5ab4ab655da923010d7b194f4456b3689d832faf9d7241c5aceb47fd",
+ "after": "bb7b99057a42136d5f793f6ac08e48bb5fc48381e3d5ead13e64cf3ed3f045fa",
+ "edits": [
+  [
+   860,
+   879,
+   "Commands.LEVEL_GAMEMASTERS.check(кто.permissions()"
+  ]
+ ]
+}

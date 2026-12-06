@@ -1,0 +1,46 @@
+{
+ "before": "0e1ebfeb6ed3ff02201c36b82d8a57bd8f3ab066e9c8b78534f38ba58488bbbd",
+ "after": "fbe588457ea83656e95de8d0ce0ddc4ceb58a46ea921a7ef87c602d03f532d23",
+ "edits": [
+  [
+   938,
+   989,
+   ""
+  ],
+  [
+   2854,
+   2861,
+   "l"
+  ],
+  [
+   3180,
+   3180,
+   "()"
+  ],
+  [
+   3546,
+   3553,
+   "l"
+  ],
+  [
+   4170,
+   4291,
+   "() && игрок instanceof ServerPlayer кто) {\n                строка(кто, String.format(Locale.ROOT, \"жмёт %d %s\", кто.l"
+  ],
+  [
+   4402,
+   4440,
+   ".PASS"
+  ],
+  [
+   5381,
+   5415,
+   "level().dimension().identifier"
+  ],
+  [
+   6385,
+   6392,
+   "l"
+  ]
+ ]
+}

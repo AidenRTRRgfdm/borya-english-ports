@@ -1,0 +1,21 @@
+{
+ "before": "b194651407c153705d9c4ac2a838481f7c3c0232341a8924c05ca34b9292d0ef",
+ "after": "98cf1b68fecb5d07be91e27148b7750ec1f078dcc07cc329a881b948c02e447d",
+ "edits": [
+  [
+   1809,
+   1871,
+   "sendOverlayMessage(Component.literal(\"[\" + text + \"]\")"
+  ],
+  [
+   2120,
+   2120,
+   "()"
+  ],
+  [
+   2340,
+   2340,
+   "()"
+  ]
+ ]
+}

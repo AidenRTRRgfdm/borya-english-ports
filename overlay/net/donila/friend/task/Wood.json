@@ -1,0 +1,56 @@
+{
+ "before": "fdb5eb0ddd48d088dea1c83b36dc601635df2d66fd774f6b1facf186d19237aa",
+ "after": "b9efe85a4fcf62f2947790ee5f10efa96e0329e22f3aadd246cd67673b66406b",
+ "edits": [
+  [
+   138,
+   138,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   2116,
+   2159,
+   ""
+  ],
+  [
+   23870,
+   23870,
+   ", мир.getSeaLevel()"
+  ],
+  [
+   27829,
+   27862,
+   "Gear.material(s) != null"
+  ],
+  [
+   43758,
+   43778,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   45761,
+   45866,
+   "sendSystemMessage(Component.translatable(\"mcfriend.gear.no_axe\").withStyle(ChatFormatting.GRAY)"
+  ],
+  [
+   58916,
+   58927,
+   "Y"
+  ],
+  [
+   82972,
+   82976,
+   "snap"
+  ],
+  [
+   83462,
+   83466,
+   "snap"
+  ],
+  [
+   84349,
+   84353,
+   "snap"
+  ]
+ ]
+}

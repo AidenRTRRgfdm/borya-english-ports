@@ -1,0 +1,16 @@
+{
+ "before": "75bd5ecda9696bd8ed111ba1f505f6c6121b2c14f8c052072247bbf80d0edba0",
+ "after": "aeadf8fb1c331f230ba6756f0c8b6a420ce7305e73095a0c6b752534d6e64cd9",
+ "edits": [
+  [
+   811,
+   856,
+   ""
+  ],
+  [
+   23093,
+   23125,
+   "is(net.minecraft.tags.ItemTags.PICKAXES)"
+  ]
+ ]
+}

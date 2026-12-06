@@ -1,0 +1,31 @@
+{
+ "before": "34a42ee3359ec6bc81ddcb51a9b5ab6e9107d1fda17c35cd51f8f022ac3bb700",
+ "after": "18504d6d58182e9c1f931fb0e760c0e3311722ce6eaef038f042a332d0ec7a82",
+ "edits": [
+  [
+   818,
+   830,
+   "EntitySpawnReason"
+  ],
+  [
+   36667,
+   36754,
+   "sendSystemMessage(Component.literal(\"Сцена «\" + что + \"»: места не нашлось.\")"
+  ],
+  [
+   38697,
+   38708,
+   "java.util.Set.of(), 0.0F, 10.0F, false"
+  ],
+  [
+   41833,
+   41845,
+   "java.util.Set.of(), 180.0F, 0.0F, false"
+  ],
+  [
+   42025,
+   42037,
+   "EntitySpawnReason"
+  ]
+ ]
+}

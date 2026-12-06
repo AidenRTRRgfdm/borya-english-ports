@@ -1,0 +1,31 @@
+{
+ "before": "75a74a924f83b79563fb25a597171f4a847c809b4ff9e8e4081b0bcde858f920",
+ "after": "fa20109d7b25a31cbbef71878c5bf9bd31279c677c561e2a592faafd6e59b05c",
+ "edits": [
+  [
+   1150,
+   1215,
+   "net.minecraft.world.level.saveddata.SavedDataType<Уход> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_borya_left\", Уход::new, Уход::load, value -> value.save(new CompoundTag(), null)"
+  ],
+  [
+   1399,
+   1406,
+   "Or(\"ушёл\", false"
+  ],
+  [
+   1709,
+   1732,
+   ""
+  ],
+  [
+   3575,
+   3575,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   3635,
+   3639,
+   "snap"
+  ]
+ ]
+}

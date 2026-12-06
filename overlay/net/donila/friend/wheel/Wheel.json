@@ -1,0 +1,46 @@
+{
+ "before": "d2146a6923efb8ac4ec46d8a1ba7d716bbea2dbdba16e6755d22d567e93e77b1",
+ "after": "3c7190a0668b8ea0d0f9289e9aa21dc37abc0c37f05d59023a2919d99f966a9b",
+ "edits": [
+  [
+   4425,
+   4432,
+   "l"
+  ],
+  [
+   4883,
+   4890,
+   "l"
+  ],
+  [
+   9620,
+   9625,
+   "DarkOutside"
+  ],
+  [
+   18099,
+   18106,
+   "l"
+  ],
+  [
+   24379,
+   24386,
+   "l"
+  ],
+  [
+   25362,
+   25365,
+   "BrightOutside"
+  ],
+  [
+   26473,
+   26480,
+   "l"
+  ],
+  [
+   27592,
+   27654,
+   "sendOverlayMessage(Component.literal(\"Бори рядом нет\")"
+  ]
+ ]
+}

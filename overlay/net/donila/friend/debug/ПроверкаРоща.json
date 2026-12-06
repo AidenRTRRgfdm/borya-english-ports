@@ -1,0 +1,21 @@
+{
+ "before": "61b99d5406edffa29d572d772f990efd4fc0338223ca64804f772cbf20b00c91",
+ "after": "d6c241ff2fea9f066a4912316b18d96ddb3b981afedd92ad5aab8bf3918b0d74",
+ "edits": [
+  [
+   24396,
+   24457,
+   "lookupOrThrow(Registries.CONFIGURED_FEATURE).getOrThrow(что).value("
+  ],
+  [
+   24639,
+   24647,
+   "identifier"
+  ],
+  [
+   26678,
+   26686,
+   "getSelectedSlot()"
+  ]
+ ]
+}

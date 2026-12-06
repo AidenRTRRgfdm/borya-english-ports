@@ -1,0 +1,26 @@
+{
+ "before": "56a79bac468d28f1b53effea7e5ec15954db10e3ea225285ec2d33ce232c9c2d",
+ "after": "354e3548d14257ff8531622f5c0afa34a6c267a4a5b16fedb8a06dc651959d6c",
+ "edits": [
+  [
+   33,
+   33,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   715,
+   757,
+   ""
+  ],
+  [
+   5580,
+   5583,
+   "entity"
+  ],
+  [
+   6427,
+   6459,
+   "Gear.armor(s)"
+  ]
+ ]
+}

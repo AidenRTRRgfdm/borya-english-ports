@@ -1,0 +1,41 @@
+{
+ "before": "946c365f8c7495e5cbf323a3903364c86e9cd296230d431fcfa7a5cd6ff36a0d",
+ "after": "3296ccce6c1747649cf54e13011cd486f43a4285a863fcf107f45321d47679aa",
+ "edits": [
+  [
+   35,
+   35,
+   "import net.donila.friend.compat.Gear;\n"
+  ],
+  [
+   580,
+   661,
+   "\nimport net.minecraft.world.item.ToolMaterial"
+  ],
+  [
+   15682,
+   15741,
+   "Gear.material(s) != null && Gear.material(s) == ToolMaterial"
+  ],
+  [
+   16122,
+   16197,
+   "Gear.material(s) != null) {\n            if (Gear.material(s) == ToolMaterial"
+  ],
+  [
+   16255,
+   16305,
+   "Gear.material(s) == ToolMaterial.STONE || Gear.material(s) == ToolMaterial"
+  ],
+  [
+   16363,
+   16383,
+   "Gear.material(s) == ToolMaterial"
+  ],
+  [
+   16462,
+   16482,
+   "Gear.material(s) == ToolMaterial"
+  ]
+ ]
+}

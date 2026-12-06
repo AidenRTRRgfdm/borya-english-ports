@@ -1,0 +1,46 @@
+{
+ "before": "1b3f10fe71d3f3f5a3f39d7eabcdd9dad5c657eb6936e20bb420f8cdda2bb045",
+ "after": "cd887a275ff785fb898deb52590266fb8bf633104d4897f96259840e6f5c6067",
+ "edits": [
+  [
+   386,
+   392,
+   ""
+  ],
+  [
+   750,
+   767,
+   ""
+  ],
+  [
+   903,
+   963,
+   "()) {\n            return InteractionResult.SUCCESS"
+  ],
+  [
+   1231,
+   1248,
+   ".FAIL"
+  ],
+  [
+   1633,
+   1650,
+   ".FAIL"
+  ],
+  [
+   1901,
+   1921,
+   ".SUCCESS"
+  ],
+  [
+   2637,
+   2657,
+   ".SUCCESS"
+  ],
+  [
+   3116,
+   3179,
+   "sendOverlayMessage(Component.literal(\"[выход] \" + text)"
+  ]
+ ]
+}

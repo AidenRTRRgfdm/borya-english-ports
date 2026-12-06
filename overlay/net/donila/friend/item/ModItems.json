@@ -1,0 +1,66 @@
+{
+ "before": "3ff05b334571fb0a09e3785adebdc38eddead7fc0295eaef8582fbadbf90aa66",
+ "after": "4de2334b82c9aa3bea115fe0470652799449a6ecb1f4001b138f4f853e91939f",
+ "edits": [
+  [
+   1125,
+   1131,
+   ""
+  ],
+  [
+   1736,
+   1736,
+   "etId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"wand\"))).s"
+  ],
+  [
+   2079,
+   3244,
+   "etId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"marker\"))).stacksTo(1)));\n    public static final Item GAUGE = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"gauge\"), new Gauge(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"gauge\"))).stacksTo(1)));\n    public static final Item CHISEL = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"chisel\"), new Chisel(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"chisel\"))).stacksTo(1)));\n    public static final Item FRAME = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"frame\"), new Frame(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"frame\"))).stacksTo(1)));\n    public static final Item STAMP = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"stamp\"), new Stamp(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"stamp\"))).stacksTo(1)));\n    public static final Item CALL = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"call\"), new Call(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"call\"))).stacksTo(1)));\n    public static final Item EXIT = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"exit\"), new Exit(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"exit\"))).stacksTo(1)));\n    public static final Item RECORDER = (Item)Platform.get().registry().register(BuiltInRegistries.ITEM, McFriend.id(\"recorder\"), new Recorder(new Properties().setId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"recorder\"))"
+  ],
+  [
+   5385,
+   5398,
+   "sendOverlay"
+  ],
+  [
+   5795,
+   5830,
+   ""
+  ],
+  [
+   6884,
+   6884,
+   "()"
+  ],
+  [
+   7294,
+   7311,
+   ""
+  ],
+  [
+   7455,
+   7519,
+   "()) {\n                return InteractionResult.SUCCESS"
+  ],
+  [
+   7610,
+   7627,
+   ".PASS"
+  ],
+  [
+   7845,
+   7981,
+   "sendOverlayMessage(Component.literal(\"[ходок] Ходока рядом нет\"));\n                    return InteractionResult.FAIL"
+  ],
+  [
+   8190,
+   8337,
+   "sendOverlayMessage(Component.literal(\"[ходок] Поиск: \" + became.label()));\n                    return InteractionResult.SUCCESS"
+  ],
+  [
+   16244,
+   16307,
+   "sendOverlayMessage(Component.literal(\"[ходок] \" + text)"
+  ]
+ ]
+}

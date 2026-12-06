@@ -1,0 +1,136 @@
+{
+ "before": "b1ee093c563d489865ad99f1a99343b1c70e2eaf2ffcaca78f2358a6e38343c4",
+ "after": "1424adccf7bc3b2b444321137d2fba5a832e1bddf2e1245d72249dd57f775149",
+ "edits": [
+  [
+   593,
+   659,
+   "SubmitNodeCollector;\nimport net.minecraft.client.renderer.entity.state.AvatarRenderState;\nimport net.minecraft.client.model.player.PlayerModel;\nimport it.unimi.dsi.fastutil.floats.FloatArrayList;\nimport net.minecraft.client.renderer.rendertype.RenderTypes"
+  ],
+  [
+   880,
+   896,
+   "Identifier"
+  ],
+  [
+   1092,
+   1311,
+   " extends RenderLayer<AvatarRenderState, PlayerModel> {\n    private static final Identifier EYES = McFriend.id(\"textures/entity/peeper_eyes.png\");\n    private static final Identifier"
+  ],
+  [
+   2769,
+   2773,
+   "AvatarRenderState, PlayerModel"
+  ],
+  [
+   2819,
+   3104,
+   "@Override public void submit(PoseStack pose, SubmitNodeCollector nodes, int packedLight, AvatarRenderState state, float headYaw, float headPitch) {\n        CompanionRenderState companion = (CompanionRenderState)state;\n        LivingEntity who = companion.subject;\n        float partialTick = companion.partial;"
+  ],
+  [
+   3443,
+   3520,
+   "EyeMesh buffer = new EyeMesh("
+  ],
+  [
+   3572,
+   3609,
+   "getParentModel().setupAnim(state);\n                getParentModel("
+  ],
+  [
+   12665,
+   12665,
+   "                nodes.submitCustomGeometry(pose, RenderTypes.entityCutout(EYES), buffer::draw);\n"
+  ],
+  [
+   12823,
+   12952,
+   "int i = e;\n                            nodes.submitCustomGeometry(pose, RenderTypes.lines(), (p, b) -> laser(p, b, гдеГлаз[i], гдеЗрачок[i], scale, face.lift(), -4.0F - face.ahead() - face.thick(), face.sweep(), i == 0)"
+  ],
+  [
+   13187,
+   13213,
+   "nodes.submitCustomGeometry(pose, RenderTypes.entityCutout(VEIN), (p, b) -> вена(p, b, м)"
+  ],
+  [
+   13353,
+   13484,
+   "VertexConsumer buffer, float масштаб) {"
+  ],
+  [
+   15983,
+   15997,
+   "EyeMesh"
+  ],
+  [
+   16902,
+   16916,
+   "EyeMesh"
+  ],
+  [
+   17607,
+   17608,
+   "LivingEntity"
+  ],
+  [
+   18765,
+   18789,
+   "VertexConsumer line"
+  ],
+  [
+   19420,
+   19490,
+   ""
+  ],
+  [
+   19672,
+   19837,
+   ".setLineWidth(1.0F);\n        lines.addVertex(spot, (x0 + dx * 640.0F) / 16.0F, (y0 + dy * 640.0F) / 16.0F, (z + dz * 640.0F) / 16.0F).setColor(r, g, 64, 255).setNormal(spot, dx, dy, dz).setLineWidth(1.0F"
+  ],
+  [
+   19900,
+   19914,
+   "EyeMesh"
+  ],
+  [
+   20503,
+   20517,
+   "EyeMesh"
+  ],
+  [
+   20815,
+   20829,
+   "EyeMesh"
+  ],
+  [
+   21401,
+   21415,
+   "EyeMesh"
+  ],
+  [
+   23812,
+   23826,
+   "EyeMesh"
+  ],
+  [
+   26001,
+   26015,
+   "EyeMesh"
+  ],
+  [
+   27120,
+   27134,
+   "EyeMesh"
+  ],
+  [
+   27516,
+   27530,
+   "EyeMesh"
+  ],
+  [
+   28255,
+   28408,
+   "(x / 16F, y / 16F, z / 16F, u, v, nx, ny, nz);\n    }\n\n    private static final class EyeMesh {\n        private final FloatArrayList data = new FloatArrayList();\n        void add(float x, float y, float z, float u, float v, float nx, float ny, float nz) {\n            data.add(x); data.add(y); data.add(z); data.add(u); data.add(v);\n            data.add(nx); data.add(ny); data.add(nz);\n        }\n        void draw(Pose pose, VertexConsumer out) {\n            float[] a = data.elements();\n            for (int i = 0; i < data.size(); i += 8) {\n                out.addVertex(pose, a[i], a[i+1], a[i+2]).setColor(-1).setUv(a[i+3], a[i+4])\n                    .setOverlay(OverlayTexture.NO_OVERLAY).setLight(15728880).setNormal(pose, a[i+5], a[i+6], a[i+7]);\n            }\n        }"
+  ]
+ ]
+}

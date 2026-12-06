@@ -1,0 +1,51 @@
+{
+ "before": "f0239bf18cfb6407cc9c7030b75682e45b472ae003c81a17c91d0a5c58a814b1",
+ "after": "8f087d85b1a598a3d6d186a02e75a1a59eb122196cac0095cddf2478f373b3de",
+ "edits": [
+  [
+   8308,
+   8312,
+   "snap"
+  ],
+  [
+   30195,
+   30199,
+   "snap"
+  ],
+  [
+   30651,
+   30668,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n        м.snap"
+  ],
+  [
+   32026,
+   32030,
+   "snap"
+  ],
+  [
+   32558,
+   32642,
+   "sendSystemMessage(Component.literal(строка).withStyle(ChatFormatting.AQUA)"
+  ],
+  [
+   32966,
+   32974,
+   "getSelectedSlot()"
+  ],
+  [
+   34437,
+   34437,
+   "Value"
+  ],
+  [
+   35312,
+   35403,
+   "sendSystemMessage(Component.literal(строка.вЧат()).withStyle(ChatFormatting.AQUA)"
+  ],
+  [
+   36082,
+   36102,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n        злой.snap"
+  ]
+ ]
+}

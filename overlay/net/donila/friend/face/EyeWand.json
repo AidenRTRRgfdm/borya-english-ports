@@ -1,0 +1,36 @@
+{
+ "before": "fbd4c8ba849a6d2136385b49b66f46e456dacabafb3314e4538b4a51b00def4b",
+ "after": "a91b6d95a840cf549974d0515c05ae87898588eac33d922b1de0f3f6c2b8219f",
+ "edits": [
+  [
+   293,
+   299,
+   ""
+  ],
+  [
+   1735,
+   1735,
+   "()"
+  ],
+  [
+   2261,
+   2261,
+   "()"
+  ],
+  [
+   2612,
+   2715,
+   " use(Level world, Player user, InteractionHand hand) {\n        if (!world.isClientSide()"
+  ],
+  [
+   2858,
+   2923,
+   ".SUCCESS"
+  ],
+  [
+   3036,
+   3116,
+   "sendOverlayMessage(Component.literal(что).withStyle(ChatFormatting.GRAY)"
+  ]
+ ]
+}

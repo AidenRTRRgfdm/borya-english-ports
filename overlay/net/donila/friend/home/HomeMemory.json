@@ -1,0 +1,61 @@
+{
+ "before": "b991a1ef4e1c653f52647e351e0d408cca1bd7e9d77b3f31df0a89806a0d2864",
+ "after": "a9bd62d9d2b99f53de2776be489b118da1fb7f944a2abc2f5bfcacc4f9396241",
+ "edits": [
+  [
+   2365,
+   2372,
+   "l"
+  ],
+  [
+   4006,
+   4096,
+   "net.donila.friend.compat.GameData.respawnDimension(игрок) == игрок.level().dimension() ? net.donila.friend.compat.GameData.respawnPos(игрок"
+  ],
+  [
+   5644,
+   5651,
+   "l"
+  ],
+  [
+   6940,
+   6947,
+   "l"
+  ],
+  [
+   8918,
+   8925,
+   "l"
+  ],
+  [
+   11724,
+   11737,
+   "store(\"чей\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   11941,
+   12126,
+   "Or(\"ДомНочей\", 0);\n        this.другойX = tag.getDoubleOr(\"ДомДругойX\", 0d);\n        this.другойZ = tag.getDoubleOr(\"ДомДругойZ\", 0d);\n        this.день = tag.contains(\"ДомДень\") ? tag.getLongOr(\"ДомДень\", 0L"
+  ],
+  [
+   12213,
+   12213,
+   "OrEmpty"
+  ],
+  [
+   12343,
+   12352,
+   "Or(\"ступень\", \""
+  ],
+  [
+   12551,
+   12749,
+   "Or(\"x\", 0d),\n                д.getDoubleOr(\"z\", 0d),\n                д.getIntOr(\"низ\", 0),\n                д.getIntOr(\"верх\", 0),\n                числа(д.getIntArray(\"углыX\").orElseGet(() -> new int[0])),\n                числа(д.getIntArray(\"углыZ\").orElseGet(() -> new int[0]"
+  ],
+  [
+   12805,
+   12944,
+   "Or(\"вероятность\", 0d),\n                д.getBooleanOr(\"ночует\", false),\n                д.getLongOr(\"с\", 0L),\n                д.read(\"чей\", net.minecraft.core.UUIDUtil.CODEC).isPresent() ? д.read(\"чей\", net.minecraft.core.UUIDUtil.CODEC).orElse(null"
+  ]
+ ]
+}

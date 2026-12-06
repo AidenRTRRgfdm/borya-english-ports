@@ -1,0 +1,41 @@
+{
+ "before": "dd231e073d49f08fb918c4a5c922b2f3c96e6ea1ad84c51ebab3896a4a83fbb7",
+ "after": "0ac1346a9758917db43a97b59807b81cbc967978f2e46de7ea2b6d940301ef85",
+ "edits": [
+  [
+   477,
+   483,
+   ""
+  ],
+  [
+   887,
+   904,
+   ""
+  ],
+  [
+   1040,
+   1100,
+   "()) {\n            return InteractionResult.SUCCESS"
+  ],
+  [
+   1384,
+   1401,
+   ".FAIL"
+  ],
+  [
+   1802,
+   1822,
+   ".SUCCESS"
+  ],
+  [
+   2143,
+   2177,
+   "java.util.Set.of(), server.getYRot(), server.getXRot(), true"
+  ],
+  [
+   2971,
+   3032,
+   "sendOverlayMessage(Component.literal(\"[зов] \" + text)"
+  ]
+ ]
+}

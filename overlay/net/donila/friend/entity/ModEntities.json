@@ -1,0 +1,21 @@
+{
+ "before": "7451c8516b5448717686acc49a472eb121c4912c48b9489d861f2ffb8d354ea0",
+ "after": "952ff218e1809568cb808ef9237db0bcaa19f958c0ce213420802571d3d34cef",
+ "edits": [
+  [
+   604,
+   612,
+   "net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, McFriend.id(\"friend\"))"
+  ],
+  [
+   879,
+   887,
+   "net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, McFriend.id(\"walker\"))"
+  ],
+  [
+   1189,
+   1196,
+   "net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, McFriend.id(\"borya\"))"
+  ]
+ ]
+}

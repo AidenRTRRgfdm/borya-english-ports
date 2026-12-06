@@ -1,0 +1,41 @@
+{
+ "before": "b87974111aecd024cfec4f4bab988718ce0f08150cb484d038d5b90fb4f12a2d",
+ "after": "f0afd6ef0a4f8cea45afb0f592328fad7f0810d1fc4f5e0c8148cbe102700af4",
+ "edits": [
+  [
+   1290,
+   1302,
+   "EntitySpawnReason"
+  ],
+  [
+   1629,
+   1683,
+   ""
+  ],
+  [
+   52898,
+   52908,
+   "java.util.Set.of(), 0.0F, 0.0F, false"
+  ],
+  [
+   86935,
+   87109,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);\n        скелет.snapTo(x + 0.5, земля(мир, x, z), z + 0.5, -90.0F, 0.0F);\n        скелет.finalizeSpawn(мир, мир.getCurrentDifficultyAt(скелет.blockPosition()), EntitySpawnReason"
+  ],
+  [
+   87275,
+   87335,
+   "DebugStorage.unbreakable(каска"
+  ],
+  [
+   95324,
+   95345,
+   ", net.minecraft.world.entity.EntitySpawnReason.COMMAND);\n        зомби.snap"
+  ],
+  [
+   111295,
+   111305,
+   "java.util.Set.of(), 0.0F, 0.0F, false"
+  ]
+ ]
+}

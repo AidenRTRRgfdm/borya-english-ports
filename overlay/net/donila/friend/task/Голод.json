@@ -1,0 +1,36 @@
+{
+ "before": "48598e68c998dc8d9843fd4ad582fae4cc6518ccc499bf57f21e6d196f954555",
+ "after": "fb0cdbd34627b2ee873eb0c5bbed101236487a4aa8c6e9266a53b0b311933bdc",
+ "edits": [
+  [
+   2934,
+   2937,
+   "entity"
+  ],
+  [
+   3952,
+   4051,
+   "sendSystemMessage(Component.translatable(\"mcfriend.hungry\").withStyle(ChatFormatting.RED)"
+  ],
+  [
+   4248,
+   4248,
+   "OrSimulate"
+  ],
+  [
+   8213,
+   8216,
+   "entity"
+  ],
+  [
+   9182,
+   9185,
+   "entity"
+  ],
+  [
+   10987,
+   11277,
+   "Or(\"ГолодПросилВ\", 0L), сейчас) : -1L;\n        this.сообщил = tag.getBooleanOr(\"ГолодСообщил\", false);\n        this.безТебяС = tag.contains(\"ГолодБезТебяС\") && tag.getLongOr(\"ГолодБезТебяС\", 0L) >= 0L ? Math.min(tag.getLongOr(\"ГолодБезТебяС\", 0L), сейчас) : -1L;\n        this.ждалТебя = tag.getBooleanOr(\"ГолодЖдалТебя\", false"
+  ]
+ ]
+}

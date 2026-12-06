@@ -1,0 +1,16 @@
+{
+ "before": "3a55fe0c7a7392e9457defe234d5a0468c967b31ee5a4e268e7c4e4c48da93f5",
+ "after": "738362ad3dd6d115ed846d35f67e183fe883c325355d0606facaa87945b7af4c",
+ "edits": [
+  [
+   2158,
+   2312,
+   "sendSystemMessage(Component.translatable(this.оповещение, new Object[]{Component.keybind(\"key.mcfriend.wheel\")}).withStyle(ChatFormatting.GREEN)"
+  ],
+  [
+   11881,
+   12397,
+   "Or(\"СамДеньЖребия\", 0L) : -1L;\n        this.хочетВШахту = tag.getBooleanOr(\"СамХочетВШахту\", false);\n        this.деньВШахте = tag.contains(\"СамДеньВШахте\") ? tag.getLongOr(\"СамДеньВШахте\", 0L) : -1L;\n        this.ночьЖребия = tag.contains(\"СамНочьЖребия\") ? tag.getLongOr(\"СамНочьЖребия\", 0L) : -1L;\n        this.хочетДраться = tag.getBooleanOr(\"СамХочетДраться\", false);\n        this.ночьПросьбы = tag.contains(\"СамНочьПросьбы\") ? tag.getLongOr(\"СамНочьПросьбы\", 0L) : -1L;\n        this.ночьДраки = tag.contains(\"СамНочьДраки\") ? tag.getLongOr(\"СамНочьДраки\", 0L"
+  ]
+ ]
+}

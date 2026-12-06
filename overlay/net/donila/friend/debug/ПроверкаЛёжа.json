@@ -1,0 +1,21 @@
+{
+ "before": "930b8590251b560f0a0f5c339bf8410d3e77dd7848b3598a004bdbf58cbd3026",
+ "after": "d15e12ebf5a42025bc83823e47c2bd1df48655d490c175a88d5373a9618c1dfa",
+ "edits": [
+  [
+   1872,
+   1880,
+   "getSelectedSlot()"
+  ],
+  [
+   2358,
+   2358,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   2455,
+   2459,
+   "snap"
+  ]
+ ]
+}

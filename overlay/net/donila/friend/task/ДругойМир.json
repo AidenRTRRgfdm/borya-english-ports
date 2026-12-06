@@ -1,0 +1,31 @@
+{
+ "before": "f6d0e03a1d0939444849ef591d754ed277d1cbe926a61eccd71409c242698086",
+ "after": "a31a43285ec9050142e358b12dd644867f6b7a51173670f63e95f7730b01ebef",
+ "edits": [
+  [
+   1630,
+   1636,
+   "level().getServer()"
+  ],
+  [
+   5675,
+   5687,
+   "RespawnData().p"
+  ],
+  [
+   8915,
+   8919,
+   "DataStorage().computeIfAbsent(net.minecraft.world.level.TicketStorage.TYPE).getForceLoad"
+  ],
+  [
+   10304,
+   10596,
+   "OrEmpty(\"mcfriend_другой_мир\");\n            this.домойПешком = моё.getBooleanOr(\"домойПешком\", false);\n            this.тыВернулся = моё.getBooleanOr(\"тыВернулся\", false);\n            this.драконПобеждён = моё.getBooleanOr(\"драконПобеждён\", false);\n            this.куда = моё.contains(\"куда\") ? BlockPos.of(моё.getLongOr(\"куда\", 0L"
+  ],
+  [
+   10691,
+   10691,
+   ".orElseGet(() -> new long[0])"
+  ]
+ ]
+}

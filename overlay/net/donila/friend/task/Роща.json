@@ -1,0 +1,36 @@
+{
+ "before": "bfa27d94e82266fcbc67db752dbf2fafedc98c3a1042ad7ee2769a01a6b3e908",
+ "after": "ec4a5ffb0a843443e05f26f374cea829a43ba901a8d862ee0c211bb4ed4bad2f",
+ "edits": [
+  [
+   29853,
+   29853,
+   ".orElseGet(() -> new int[0])"
+  ],
+  [
+   29941,
+   29952,
+   "Or(\"РощаУгол\", 0L"
+  ],
+  [
+   30047,
+   30115,
+   "Or(\"РощаСажал\", false);\n        this.досадить = tag.getBooleanOr(\"РощаДосадить\", false"
+  ],
+  [
+   30187,
+   30208,
+   "OrEmpty(\"РощаСрубленные\""
+  ],
+  [
+   30308,
+   30454,
+   "OrEmpty(i);\n            AABB р = new AABB(t.getDoubleOr(\"X0\", 0d), t.getDoubleOr(\"Y0\", 0d), t.getDoubleOr(\"Z0\", 0d), t.getDoubleOr(\"X1\", 0d), t.getDoubleOr(\"Y1\", 0d), t.getDoubleOr(\"Z1\", 0d"
+  ],
+  [
+   30594,
+   30686,
+   "Or(\"Низ\", 0L)), р, Math.min(t.getLongOr(\"Когда\", 0L), сейчас), t.getBooleanOr(\"ВРоще\", false), t.getIntOr(\"Заходов\", 0"
+  ]
+ ]
+}

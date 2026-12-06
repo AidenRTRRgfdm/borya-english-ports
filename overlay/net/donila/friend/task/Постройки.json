@@ -1,0 +1,61 @@
+{
+ "before": "57d5e833c2620c7001d0f8986991c3a41c5ff21674f6f17acdd4336510727fed",
+ "after": "1df3ded2fda86ba0f3caad5f15539ce1014c0b8c708fac4b821ba683f649bd6a",
+ "edits": [
+  [
+   32998,
+   33009,
+   "Y"
+  ],
+  [
+   40947,
+   41085,
+   "var data = net.minecraft.world.level.storage.TagValueOutput.createWithoutContext(net.minecraft.util.ProblemReporter.DISCARDING);\n        с.getSpawner().save(data);\n        CompoundTag т = data.buildResult();\n        String id = т.getCompoundOrEmpty(\"SpawnData\").getCompoundOrEmpty(\"entity\").getStringOr(\"id\", \""
+  ],
+  [
+   53964,
+   53964,
+   "()"
+  ],
+  [
+   54908,
+   54908,
+   "()"
+  ],
+  [
+   55182,
+   55182,
+   "()"
+  ],
+  [
+   57824,
+   57824,
+   "OrEmpty"
+  ],
+  [
+   57919,
+   57984,
+   "OrEmpty(\"сказано\")) {\n                this.сказано.add(с.asString().orElse(\"\""
+  ],
+  [
+   58075,
+   58090,
+   "OrEmpty(\"спавнеры\""
+  ],
+  [
+   58186,
+   58211,
+   "Or(\"где\", 0L), с.getStringOr(\"чей\", \""
+  ],
+  [
+   58319,
+   58319,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   58419,
+   58432,
+   "Or(\"жеодуВидел\", false"
+  ]
+ ]
+}

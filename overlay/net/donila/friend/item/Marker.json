@@ -1,0 +1,16 @@
+{
+ "before": "abdd6d4dc6a6d29743b22919b6c6b4db0b26e34a9d1c4008dc3c21ebc3d17c36",
+ "after": "51e894c3b63ec7437061f3fa8650f0c5b187789067d6fbe99e116e90af2f1ba3",
+ "edits": [
+  [
+   1172,
+   1172,
+   "()"
+  ],
+  [
+   4803,
+   4869,
+   "sendOverlayMessage(Component.literal(\"[разметка] \" + text)"
+  ]
+ ]
+}

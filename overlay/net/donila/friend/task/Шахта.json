@@ -1,0 +1,21 @@
+{
+ "before": "484e0b4b754b741a190de39c2e5ad4099975c814da9f3138a789a89f4e8bf1e5",
+ "after": "9fe1c02d78a078b589b90b44a9f134d8c5ad3d5660fcba41110ab1e6fa330d7b",
+ "edits": [
+  [
+   15114,
+   15250,
+   "sendSystemMessage(Component.translatable(Wood.отдастКогдаВылезешь(who) ? \"mcfriend.follow.mine.wood\" : \"mcfriend.follow.mine\")"
+  ],
+  [
+   17473,
+   18236,
+   "Or(\"ШахтаВнизу\", false);\n        this.спустилсяВ = tag.getLongOr(\"ШахтаСпустилсяВ\", 0L);\n        this.ждатьДо = tag.contains(\"ШахтаЖдатьДо\") ? tag.getLongOr(\"ШахтаЖдатьДо\", 0L) : -1L;\n        this.рядомПриСпуске = tag.getBooleanOr(\"ШахтаРядомПриСпуске\", false);\n        this.занятПриСпуске = tag.getBooleanOr(\"ШахтаЗанятПриСпуске\", false);\n        this.прыгнутьДо = tag.contains(\"ШахтаПрыгнутьДо\") ? tag.getLongOr(\"ШахтаПрыгнутьДо\", 0L) : -1L;\n        this.встретитьДо = tag.contains(\"ШахтаВстретитьДо\") ? tag.getLongOr(\"ШахтаВстретитьДо\", 0L) : -1L;\n        this.вместе = tag.getBooleanOr(\"ШахтаВместе\", false);\n        this.просится = tag.getBooleanOr(\"ШахтаПросится\", false);\n        this.ждётОтвета = tag.getBooleanOr(\"ШахтаЖдётОтвета\", false);\n        this.непроситьДо = tag.contains(\"ШахтаНеПроситьДо\") ? tag.getLongOr(\"ШахтаНеПроситьДо\", 0L"
+  ],
+  [
+   18344,
+   18356,
+   "Or(\"ШахтаВход\", 0L"
+  ]
+ ]
+}

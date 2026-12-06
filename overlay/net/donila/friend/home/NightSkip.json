@@ -1,0 +1,11 @@
+{
+ "before": "ffb67065278def6fbcdf9247e8460451122322a879b1f18ac1ac912ccd9f21d4",
+ "after": "b07d3900cdb2cbc4dc41ce48ecc855b05911ec3568bf87bed34b4bd1b146b8c7",
+ "edits": [
+  [
+   2506,
+   2538,
+   "sendOverlayMessage(текст"
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "before": "a87989f1d83ef8f40517e9c6d4e1e8f6ef3262b3b2511a7fde3f6dd863fa6b5e",
+ "after": "8ee69415719fad4f8b4201a5f0cf34ff86ad4bbe9a456893e3a20edb9c3f8e1f",
+ "edits": [
+  [
+   2766,
+   2779,
+   "store(\"who\", net.minecraft.core.UUIDUtil.CODEC"
+  ],
+  [
+   5216,
+   5340,
+   "read(\"who\", net.minecraft.core.UUIDUtil.CODEC).orElse(null), BlockPos.of(t.getLongOr(\"from\", 0L)));\n        р.сколько = t.getIntOr(\"want\", 0);\n        р.нарублено = t.getIntOr(\"have\", 0"
+  ],
+  [
+   5409,
+   5415,
+   "Or(\"step\", \""
+  ],
+  [
+   5542,
+   5895,
+   "getLong(\"tree\").isPresent() ? BlockPos.of(t.getLongOr(\"tree\", 0L)) : null;\n        р.можноТвоё = t.getBooleanOr(\"yours\", false);\n        р.руками = t.getBooleanOr(\"hands\", false);\n        р.просилТопор = t.getBooleanOr(\"asked\", false);\n        р.ждётДо = t.getLongOr(\"until\", 0L);\n        р.заМной = t.getBooleanOr(\"follow\", false);\n        р.далеко = t.getBooleanOr(\"far\", false);\n        р.бросил = t.getStringOr(\"quit\", \""
+  ],
+  [
+   5942,
+   5942,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   6032,
+   6032,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   6133,
+   6133,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   6234,
+   6234,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   6303,
+   6426,
+   "getLong(\"chest\").isPresent()) {\n            р.сундук = BlockPos.of(t.getLongOr(\"chest\", 0L));\n            р.вСундуке = t.getIntOr(\"inChest\", 0"
+  ],
+  [
+   6475,
+   6691,
+   "Or(\"already\", false);\n        р.выбрано = t.getIntOr(\"chosen\", 0);\n        р.вопрос = t.getStringOr(\"question\", \"\");\n        р.ответ = t.getStringOr(\"answer\", \"\");\n        р.спал = t.getBooleanOr(\"slept\", false);\n        р.помощь = t.getBooleanOr(\"help\", false"
+  ],
+  [
+   6743,
+   6743,
+   ".orElseGet(() -> new long[0])"
+  ],
+  [
+   6830,
+   7718,
+   "Or(\"treeGiant\", false);\n        р.деревоТвоё = t.getBooleanOr(\"treeYours\", false);\n        р.взялсяРядом = t.getBooleanOr(\"helpStarted\", false);\n        р.далекоСказал = t.getBooleanOr(\"helpFarSaid\", false);\n        р.ушёл = t.getBooleanOr(\"helpYouLeft\", false);\n        р.убежал = t.getBooleanOr(\"helpYouRan\", false);\n        р.ждуСпускаДо = t.contains(\"waitDown\") ? t.getLongOr(\"waitDown\", 0L) : -1L;\n        р.ждалСпуска = t.getBooleanOr(\"waitedDown\", false);\n        р.неРаньше = t.contains(\"notBefore\") ? t.getLongOr(\"notBefore\", 0L) : -1L;\n        р.столбКТебе = t.getBooleanOr(\"pillarToYou\", false);\n        р.мимоТебя = t.getBooleanOr(\"pastYou\", false);\n        р.себе = t.getBooleanOr(\"self\", false);\n        р.кубик = t.getIntOr(\"die\", 0);\n        р.делаетТопор = t.getBooleanOr(\"makeAxe\", false);\n        р.тебе = t.contains(\"yourShare\") ? t.getIntOr(\"yourShare\", 0) : -1;\n        р.себеНадо = t.getIntOr(\"selfNeed\", 0);\n        р.своих = t.getIntOr(\"ownLogs\", 0);\n        р.своихПалок = t.getIntOr(\"ownSticks\", 0"
+  ]
+ ]
+}

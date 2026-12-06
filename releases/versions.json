@@ -1,0 +1,32 @@
+{
+  "1.21.11": {
+    "filename": "Borya-English-Fabric-1.21.11.jar",
+    "size": 5542311,
+    "sha256": "31dc3da3824f7538836ea1310a422adc437e950953d2c9ad32628580b515d51b",
+    "patch_sha256": "d2944d84563abbf8d364282b431fbb0b96c25d65716642e414b53c71b7e5caf6"
+  },
+  "26.1": {
+    "filename": "Borya-English-Fabric-26.1.jar",
+    "size": 5975518,
+    "sha256": "80174b5007035e264d0375023a2d018a28cf525b8cd58f26fde174047d9ab7f3",
+    "patch_sha256": "3f5bee63d50a4d2e43bba7adbb9a297e7ee200ad10e682d25bcf0adbac708655"
+  },
+  "26.1.2": {
+    "filename": "Borya-English-Fabric-26.1.2.jar",
+    "size": 5975520,
+    "sha256": "3173f814a2c789566cc58986212b81887e52a7fac9612b0e355f3e9c6a42b250",
+    "patch_sha256": "bf6a25f3f081c84e1619771f225155dfcdc14b1ead0047a88f36c676f2fc28d0"
+  },
+  "26.2": {
+    "filename": "Borya-English-Fabric-26.2.jar",
+    "size": 6300736,
+    "sha256": "436223280652e075e378f3ee4177d1921add08f4c6b81455032c8df456a26bdc",
+    "patch_sha256": "affc6afdfd3ff858437abb191406d8f9e3bee5476d971ac6a547de18736e9b80"
+  },
+  "26.3": {
+    "filename": "Borya-English-Fabric-26.3.jar",
+    "size": 6742669,
+    "sha256": "fa264bb3da9f9a1f26f2a895f895ddd24107356521e805caafdc4353e3fa6b1f",
+    "patch_sha256": "7c035ccf8b818c15113e11e4037b03334efababa079c48941c0dd4b8ec3dd0c5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "before": "b5c91cc28fe36f203f4054cc3c276ba8490d068548ffae8118933879d663ad55",
+ "after": "3d8712d6cf6c5a96ddfc1b98cf47611635fda4105b62626651ea3109136adc00",
+ "edits": [
+  [
+   655,
+   710,
+   "In hand\";\n    private static final String БРОНЯ = \"Armor"
+  ],
+  [
+   2590,
+   2777,
+   "ПОДПИСЬ);\n        context.drawString(this.font, ПОДПИСЬ, -22 - ширина / 2, 7, -12566464, false);\n        ширина = this.font.width(БРОНЯ);\n        context.drawString(this.font, БРОНЯ"
+  ]
+ ]
+}

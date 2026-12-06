@@ -1,0 +1,31 @@
+{
+ "before": "2f436ad5cf6182c15aa2e0048e5b06955175a4be8df6baca8adac47a051ed7f3",
+ "after": "9291fde8363176ef144506dcf86382e28d56d13b5226968f6597cb31e68c9514",
+ "edits": [
+  [
+   4051,
+   4141,
+   "lookupOrThrow(Registries.STRUCTURE);\n        Structure постройка = (Structure)реестр.getValue"
+  ],
+  [
+   4353,
+   4353,
+   "реестр.wrapAsHolder(постройка), мир.dimension(), "
+  ],
+  [
+   5328,
+   5409,
+   "Y(), кусок.getMinBlockZ(), кусок.getMaxBlockX(), (мир.getMaxY() + 1"
+  ],
+  [
+   6617,
+   6625,
+   "lookup"
+  ],
+  [
+   7677,
+   7685,
+   "lookup"
+  ]
+ ]
+}

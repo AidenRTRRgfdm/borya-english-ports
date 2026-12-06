@@ -1,0 +1,36 @@
+{
+ "before": "32f51d5c9a80aca618516cafdc32128f0516568a4b95a7725a944600d01d9f16",
+ "after": "2537c71b3b70022a95a152be22850ef322d3c77a645c9b81b6b4472aba954bb3",
+ "edits": [
+  [
+   230,
+   230,
+   "player."
+  ],
+  [
+   507,
+   521,
+   ""
+  ],
+  [
+   664,
+   1263,
+   "setupAnim(net.minecraft.client.renderer.entity.state.AvatarRenderState who) {\n        super.setupAnim(who"
+  ],
+  [
+   1532,
+   1741,
+   "\n\n"
+  ],
+  [
+   1771,
+   2111,
+   "if (((CompanionRenderState)who).pointing"
+  ],
+  [
+   2242,
+   2297,
+   ""
+  ]
+ ]
+}

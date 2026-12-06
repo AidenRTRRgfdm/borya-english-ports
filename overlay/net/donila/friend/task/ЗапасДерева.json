@@ -1,0 +1,11 @@
+{
+ "before": "64a4ab2c3ed8799fda91f93966a153db21c60ff51af5083598303892c2e742c9",
+ "after": "03b34e186ffc75114a2f2ee18cc57d40b50e78baa31e916cdc53e38098e4c455",
+ "edits": [
+  [
+   13172,
+   13808,
+   "Or(\"ДеревоНетДо\", 0L), сейчас + 12000L) : -1L;\n        this.просилДерево = t.getBooleanOr(\"ДеревоПросил\", false);\n        this.уличныйВерстак = t.contains(\"ДеревоУличныйВерстак\") ? BlockPos.of(t.getLongOr(\"ДеревоУличныйВерстак\", 0L)) : null;\n        this.камняНетДо = t.contains(\"КаменьНетДо\") ? Math.min(t.getLongOr(\"КаменьНетДо\", 0L), сейчас + 12000L) : -1L;\n        this.камняПросил = t.getBooleanOr(\"КаменьПросил\", false);\n        this.лесенка = t.contains(\"КаменьЛесенка\") ? BlockPos.of(t.getLongOr(\"КаменьЛесенка\", 0L)) : null;\n        this.лесенкаКуда = Direction.from2DDataValue(t.getIntOr(\"КаменьЛесенкаКуда\", 0));\n        this.лесенкаГлубже = t.getIntOr(\"КаменьЛесенкаГлубже\", 0"
+  ]
+ ]
+}

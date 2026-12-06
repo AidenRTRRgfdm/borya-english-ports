@@ -1,0 +1,41 @@
+{
+ "before": "62ce404ce174ab97d1d0585800287fb656afd3385dd832734070891441bb2e07",
+ "after": "c4bfe391df356b70515400e00c3394f4f0807d2d2b59e2f84777d8534329f198",
+ "edits": [
+  [
+   13402,
+   13539,
+   "net.donila.friend.compat.GameData.respawnPos(игрок) != null && net.donila.friend.compat.GameData.respawnDimension(игрок) == мир.dimension()) {\n                все.add(net.donila.friend.compat.GameData.respawnPos(игрок"
+  ],
+  [
+   19605,
+   19625,
+   "if (who.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) who.spawnAtLocation(dropLevel, "
+  ],
+  [
+   20078,
+   20081,
+   "BrightOutside"
+  ],
+  [
+   23978,
+   24125,
+   "OrEmpty(\"Кровать\");\n            this.где = к.contains(\"где\") ? BlockPos.of(к.getLongOr(\"где\", 0L)) : null;\n            this.назначена = к.getBooleanOr(\"назначена\", false"
+  ],
+  [
+   24230,
+   24271,
+   "Value(ResourceLocation.parse(к.getStringOr(\"несу\", \""
+  ],
+  [
+   24435,
+   24444,
+   "Or(\"откуда\", 0L"
+  ],
+  [
+   24551,
+   24645,
+   "Or(\"куда\", 0L));\n                    this.несуСмотрит = Direction.from2DDataValue(к.getIntOr(\"смотрит\", 0"
+  ]
+ ]
+}

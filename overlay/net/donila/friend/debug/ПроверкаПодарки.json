@@ -1,0 +1,31 @@
+{
+ "before": "f02d7184e5458c4e7df24d1b94cd80efcda722153c163c42afc31e9c2f8a4ef1",
+ "after": "2f382cabc3004dfe310da14a40292557e54f6135ba7be91cfa956270a523f749",
+ "edits": [
+  [
+   3512,
+   3561,
+   "lookupOrThrow(Registries.ENCHANTMENT).get"
+  ],
+  [
+   5418,
+   5491,
+   "getSelectedSlot(), ItemStack.EMPTY);\n                    инв.setItem((инв.getSelectedSlot()"
+  ],
+  [
+   15790,
+   15798,
+   "getSelectedSlot()"
+  ],
+  [
+   17678,
+   17678,
+   ", net.minecraft.world.entity.EntitySpawnReason.TRIGGERED"
+  ],
+  [
+   17730,
+   17734,
+   "snap"
+  ]
+ ]
+}

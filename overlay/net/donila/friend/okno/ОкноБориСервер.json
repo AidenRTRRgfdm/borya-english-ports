@@ -1,0 +1,21 @@
+{
+ "before": "f4e4fbb025d848689878a58432d129bc102699f003c907144532b93267616781",
+ "after": "7f2b17dd3f766799dfb58dc917b9ae2ca72a55cbfcd3e3d3b74fcdc11252434b",
+ "edits": [
+  [
+   1644,
+   1651,
+   "l"
+  ],
+  [
+   1888,
+   1953,
+   "level())) {\n            for (ServerLevel мир : игрок.level().getServer()"
+  ],
+  [
+   2361,
+   2429,
+   "sendOverlayMessage(Component.literal(\"Бори в этом мире нет\")"
+  ]
+ ]
+}

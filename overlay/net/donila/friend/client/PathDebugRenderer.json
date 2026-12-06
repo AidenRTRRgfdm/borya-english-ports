@@ -1,0 +1,116 @@
+{
+ "before": "39a54cd57829e50929331354ac53387a0b0e8d153eb1cb9ecc1e1d33ad243a7d",
+ "after": "a1176ffbe4804cf65d3cc1494bb7c44bf9e642d680ae2aa973eb543ce1138efa",
+ "edits": [
+  [
+   78,
+   122,
+   ""
+  ],
+  [
+   170,
+   263,
+   ""
+  ],
+  [
+   472,
+   704,
+   ""
+  ],
+  [
+   910,
+   986,
+   ""
+  ],
+  [
+   1622,
+   1720,
+   "\n            if (client.level"
+  ],
+  [
+   1794,
+   1860,
+   ""
+  ],
+  [
+   2120,
+   2376,
+   "\n                        labels(report);\n\n\n"
+  ],
+  [
+   2481,
+   2676,
+   "report);\n                        route(report, from);\n                        attempt(report, from);\n"
+  ],
+  [
+   2779,
+   2825,
+   ""
+  ],
+  [
+   2906,
+   2954,
+   "OverlayGeometry.box("
+  ],
+  [
+   3081,
+   3129,
+   "OverlayGeometry.box("
+  ],
+  [
+   3246,
+   3294,
+   "OverlayGeometry.box("
+  ],
+  [
+   3410,
+   3456,
+   ""
+  ],
+  [
+   3632,
+   3650,
+   ""
+  ],
+  [
+   3940,
+   3958,
+   ""
+  ],
+  [
+   4111,
+   4159,
+   "OverlayGeometry.box("
+  ],
+  [
+   4287,
+   4333,
+   ""
+  ],
+  [
+   4637,
+   4742,
+   "line, 1.0F, 0.45F, 0.05F);\n            OverlayGeometry.box("
+  ],
+  [
+   5188,
+   5452,
+   "List<Vec3> points, float r, float g, float b) {\n        OverlayGeometry.path(points,r,g,b,0.9f);\n    }"
+  ],
+  [
+   5458,
+   6005,
+   "private static void labels(PathReport report) {\n        if (report.target() != null) {\n            text(\"ЦЕЛЬ\", report.target(), -13369515);\n"
+  ],
+  [
+   6024,
+   6129,
+   "for (BlockPos pos : report.rejected()) {\n            text(\"НЕТ ПУТИ\", pos, -48060);\n        }\n\n        for (BlockPos pos : report.queued()) {\n            text(\"в очереди\", pos, -8909);"
+  ],
+  [
+   6171,
+   6788,
+   "text(String label, BlockPos pos, int color) {\n        OverlayGeometry.label("
+  ]
+ ]
+}

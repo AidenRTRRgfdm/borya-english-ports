@@ -1,0 +1,11 @@
+{
+ "before": "37ba4f61559071188084a1279adccb422b3557cd5c02bf671277005ef00a434e",
+ "after": "d5868dc3be372fb8839cec7588d8c078b9c110f2204fdc9c5cacfd5938f89a8a",
+ "edits": [
+  [
+   4289,
+   4417,
+   "Or(\"отнялГолод\", 0d));\n        this.отдыхает = tag.getBooleanOr(\"отдыхает\", false);\n        this.отказалЗаМной = tag.getBooleanOr(\"отказалЗаМной\", false"
+  ]
+ ]
+}

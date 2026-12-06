@@ -1,0 +1,2716 @@
+{
+ "net/donila/friend/client/McFriendClient": {
+  "5b3006e531bd6d591d72712f4cceddd4dcc0e406ec2702347edc06a79bcf2cc0": [
+   "net/donila/friend/client/McFriendClient",
+   831
+  ],
+  "f4149a134d5cae12c76c7a705f138be1c9928d2a02e9537645364673cea78783": [
+   "net/donila/friend/client/McFriendClient",
+   832
+  ],
+  "0361bd6f76010338d45f5ec28daf579793a489773d8591cc81f8ae9bb685b11d": [
+   "net/donila/friend/client/McFriendClient",
+   833
+  ],
+  "dade3e2c99d69bb9d77d07b815a7e298fd29be0d2e23011e727fea0409f96cf7": [
+   "net/donila/friend/client/McFriendClient",
+   834
+  ],
+  "f1d5e8709dc868de6ecdef4448e8b05932ab985e4a17cb804b234e924e170e43": [
+   "net/donila/friend/client/McFriendClient",
+   835
+  ],
+  "7ee782d1c2d03bf1a90cca125002d0e64ba651bbac63c1628700c303ccab2efc": [
+   "net/donila/friend/client/McFriendClient",
+   836
+  ],
+  "f2104f7c36b83a1cab3a24de58f3b64bc9d82982d954b8c02d28d4f5c46843ae": [
+   "net/donila/friend/client/McFriendClient",
+   837
+  ],
+  "88685de35cb099029696cfddeb76baf861cb3d5abf0512d224cc78ca682d340b": [
+   "net/donila/friend/client/McFriendClient",
+   838
+  ],
+  "6dfd14ed91d7966e83dfa1ac196c0af5f1ec3e7ae885cc14b936a551b5a8c6a3": [
+   "net/donila/friend/client/McFriendClient",
+   839
+  ],
+  "424fe128f4972f2cafe2047faf3968ed87bb21accee5f74daf83a8a7c1324db0": [
+   "net/donila/friend/client/McFriendClient",
+   840
+  ]
+ },
+ "net/donila/friend/client/PathDebugRenderer": {
+  "5e6edee208126e7b9a14beecdad547ca15f236c547784db3e052d81ee807d3ee": [
+   "net/donila/friend/client/PathDebugRenderer",
+   428
+  ]
+ },
+ "net/donila/friend/client/PlacedRenderer": {
+  "9a7ab8f00bbe5012bfb102f5b1e8c0f87bfc3476771b61d4e20874ba1ae7a54a": [
+   "net/donila/friend/client/PlacedRenderer",
+   612
+  ],
+  "e21e9438f0d60cb1de13353666d9e42fb54d45afae0a11c75a9700fe965fe6ae": [
+   "net/donila/friend/client/PlacedRenderer",
+   613
+  ],
+  "6ff47b055f05fbefb43664d14329185978355fa2d2eaecaa6bf5b010410be3a8": [
+   "net/donila/friend/client/PlacedRenderer",
+   614
+  ],
+  "ec11a31c2d41b8e117f9be4e2e4fe87f53f00689250089bb4f79fbbef1e38e84": [
+   "net/donila/friend/client/PlacedRenderer",
+   615
+  ],
+  "44fdd0131faba9c8e9dc5cafdec164d0eed61bbb485ade808613bd7130a57f55": [
+   "net/donila/friend/client/PlacedRenderer",
+   616
+  ]
+ },
+ "net/donila/friend/client/RouteDebugRenderer": {
+  "87e8dd712851757b55d7f5d859535499281b7bd71a87a1350681ff33d5dc2a99": [
+   "net/donila/friend/client/RouteDebugRenderer",
+   787
+  ],
+  "6a1f4763eaac6cf32b4ebf1dd0db6ab873fed06b1adcf57602f350431d0cad4a": [
+   "net/donila/friend/client/RouteDebugRenderer",
+   789
+  ],
+  "7b04b18ab30c2bc79d4b5a44b0d685e94490aad561d08cdfac012b08791c4cca": [
+   "net/donila/friend/client/RouteDebugRenderer",
+   790
+  ],
+  "5e6edee208126e7b9a14beecdad547ca15f236c547784db3e052d81ee807d3ee": [
+   "net/donila/friend/client/RouteDebugRenderer",
+   788
+  ]
+ },
+ "net/donila/friend/client/okno/ОкноБориScreen": {
+  "3cd6e3184ed36d879c0bfcf394ba1d4d88da548cdefe6708522530b1501a5280": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   872
+  ],
+  "8b7e403a0c3300620a6b730d7a73304d4b8bc58a9be4765352783df409f06916": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   880
+  ],
+  "0bb92ec2530068dd13a02fe9107c8ede3d0ac2cf0ab3d349e3b287d100115e13": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   882
+  ],
+  "834540f72d91ef3171e25a7709bfad59027399fdea496c29f345925522c73bd1": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   884
+  ],
+  "c1baffea67d191911aa77a933da39de4b2bd0230f9e75790a221dc50df2bbadd": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   998
+  ],
+  "356632443d489206b8836d065928aa52d12d02644ff5f00adfca754e35a8cb3c": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   1000
+  ],
+  "5fdf6a6552d0780a4eb123e8a9dd5b9b5aabe64af3ebb2c17e1c3f80569b3472": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   1002
+  ],
+  "9706cd6fbfb158f58fa6f0721848a7e8cb900386e06b52666dc89246202663e3": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   1015
+  ],
+  "8687a7fb8d29a27edf63f779c0d0febcf6a78f9c0cee282b459e307825cf70a1": [
+   "net/donila/friend/client/okno/ОкноБориScreen",
+   1100
+  ]
+ },
+ "net/donila/friend/client/skills/BranchScreen": {
+  "ed5172fd30b320638aeabc2b38a62bdfc70b2ef4e1bdb2ec44f35358282d9a5e": [
+   "net/donila/friend/client/skills/BranchScreen",
+   716
+  ],
+  "c8169ebe500a08415df46aac39e8e1683a6e4f21048851dea551dcab14b4ffe4": [
+   "net/donila/friend/client/skills/BranchScreen",
+   766
+  ],
+  "b919eeb78afe8ee6c5291c31ba8f5d329f82b1bc7b6588f702a8d80bf725c615": [
+   "net/donila/friend/client/skills/BranchScreen",
+   775
+  ],
+  "d3ea4d0b957bb3122087d443e93458ff7df603b1c3df321a73ccdfa92703b75e": [
+   "net/donila/friend/client/skills/BranchScreen",
+   782
+  ],
+  "cd620240143520ea3bdaecf4790ae1415152416e30aba82f705bdffbdbee14a7": [
+   "net/donila/friend/client/skills/BranchScreen",
+   790
+  ],
+  "513713f58e4fd0ece5e86ed9c872133af282a67a5ff550293c1be17654e23576": [
+   "net/donila/friend/client/skills/BranchScreen",
+   796
+  ],
+  "a675d37cef30516d008b1ee7157aa0e87e646df6671718b6b9ffc624e82ab988": [
+   "net/donila/friend/client/skills/BranchScreen",
+   956
+  ],
+  "ccbbfcbd85f1c6c824cd6af46e0b7c9f03b4de435e0da6af1ef458522c3c80b2": [
+   "net/donila/friend/client/skills/BranchScreen",
+   957
+  ],
+  "2cc30e9e7db3ec767a44e1dfd252e0b10ff74beaaf32455ac6e52fc94023cd2d": [
+   "net/donila/friend/client/skills/BranchScreen",
+   815
+  ],
+  "e5ef9cb9099eb3b4d81572a9838931cbb42915f59114810567c83785118eb3c7": [
+   "net/donila/friend/client/skills/BranchScreen",
+   824
+  ]
+ },
+ "net/donila/friend/client/skills/Branches": {
+  "2cc30e9e7db3ec767a44e1dfd252e0b10ff74beaaf32455ac6e52fc94023cd2d": [
+   "net/donila/friend/client/skills/Branches",
+   31
+  ],
+  "84cc3c50be47057e2183cbd02faa95abd3ac03327634fd72220262849d636545": [
+   "net/donila/friend/client/skills/Branches",
+   64
+  ],
+  "f0f0a02702054666c6ac1cdda9067c5a0400e478e18873197aa1ad02ac2633b9": [
+   "net/donila/friend/client/skills/Branches",
+   66
+  ],
+  "d0f616f615baea9e0050d85a8b1dbf7e096e730ca0b43f679d81763699631fe9": [
+   "net/donila/friend/client/skills/Branches",
+   68
+  ],
+  "bd05168fad99deb554fb78c17973566f3494c4ec3cf07056f9535429f763d412": [
+   "net/donila/friend/client/skills/Branches",
+   70
+  ],
+  "3c062c68dc437c288dcd1fc71243118bc8d7c31833d42bf82e6e5b58fbfc7e7f": [
+   "net/donila/friend/client/skills/Branches",
+   72
+  ],
+  "f7478d0f891bff5a2022bec234dbd011e01c2a21a5a19f823ac255e28b5fdf4e": [
+   "net/donila/friend/client/skills/Branches",
+   76
+  ],
+  "d989e521a8c915167e4dcb5824a8fb7627e965975833fdc5f6ad864ca5702454": [
+   "net/donila/friend/client/skills/Branches",
+   78
+  ],
+  "bf620e60ba8f4feb4b3e7093317a3732821ff90907ea410ed011888ec0c07e88": [
+   "net/donila/friend/client/skills/Branches",
+   80
+  ],
+  "7ff1dbf38d6eb2b1120c5c2e43677dff520ca2329e8d2942ac4a4cfbc04ed6bd": [
+   "net/donila/friend/client/skills/Branches",
+   82
+  ],
+  "7b01943be2b80a11cafccfec754749cf14e53438cd8fe8d61f84efd8d652650d": [
+   "net/donila/friend/client/skills/Branches",
+   84
+  ],
+  "a9d29619f0ac755b8ec5b68dba52229e8b9669122878a3c3382dad9ef92e6e8e": [
+   "net/donila/friend/client/skills/Branches",
+   184
+  ],
+  "874cbc35094aad107306d68497ffbe47c5d50728ea6b2206cff5ac99f4052f29": [
+   "net/donila/friend/client/skills/Branches",
+   189
+  ],
+  "8294ea49c710e7f35c167c8444f8584eb10c370e5d2d7d15dc0573770d41f119": [
+   "net/donila/friend/client/skills/Branches",
+   207
+  ],
+  "e0a417b34194746a0d90e6e07058525247cec454635a83ed1ea5130ef0bb9ac2": [
+   "net/donila/friend/client/skills/Branches",
+   209
+  ],
+  "4e58e2cc6a9d6cf7ba15b99613ff72d973ec9ef1d478ca87fcc1a239a6cce28e": [
+   "net/donila/friend/client/skills/Branches",
+   214
+  ],
+  "d6c367ca7cbf9298891344278630e28c6f9ba2c4a4aa3350d33ac0dca29ad34a": [
+   "net/donila/friend/client/skills/Branches",
+   216
+  ],
+  "903cc320ec619bff626985fee076991aecb30dea7794baf796bcea0ef099843a": [
+   "net/donila/friend/client/skills/Branches",
+   221
+  ],
+  "58c1aa8ad2a02611079b1fe0e95d1695953035923fdfa1ad4e292d9a56a6daca": [
+   "net/donila/friend/client/skills/Branches",
+   223
+  ],
+  "72f5b2374f9f8b1b6d52374fbef7c164564bf1363c347ae2c964449e80662183": [
+   "net/donila/friend/client/skills/Branches",
+   245
+  ],
+  "4e90074f740b0f43094ea1cef4c4885cda516b231f9c48379c197f38a75995b3": [
+   "net/donila/friend/client/skills/Branches",
+   259
+  ],
+  "609fc60c741ed84892e4b2a3384f5a5ce8546160d1e0ae44f11418d2869bd0ac": [
+   "net/donila/friend/client/skills/Branches",
+   261
+  ],
+  "ae6095289e2772ef9eaa939698c068d1b5fa53de8ff461c409bfa09ef5c5414f": [
+   "net/donila/friend/client/skills/Branches",
+   263
+  ],
+  "2e5ec5e26830df7ae1d676a9fa914de26046aa22b4af66e1ae5bfae5a2cc4755": [
+   "net/donila/friend/client/skills/Branches",
+   265
+  ]
+ },
+ "net/donila/friend/client/skills/FightScreen": {
+  "a675d37cef30516d008b1ee7157aa0e87e646df6671718b6b9ffc624e82ab988": [
+   "net/donila/friend/client/skills/FightScreen",
+   2433
+  ],
+  "ccbbfcbd85f1c6c824cd6af46e0b7c9f03b4de435e0da6af1ef458522c3c80b2": [
+   "net/donila/friend/client/skills/FightScreen",
+   2434
+  ],
+  "8294ea49c710e7f35c167c8444f8584eb10c370e5d2d7d15dc0573770d41f119": [
+   "net/donila/friend/client/skills/FightScreen",
+   670
+  ],
+  "ed5172fd30b320638aeabc2b38a62bdfc70b2ef4e1bdb2ec44f35358282d9a5e": [
+   "net/donila/friend/client/skills/FightScreen",
+   1767
+  ],
+  "d3ea4d0b957bb3122087d443e93458ff7df603b1c3df321a73ccdfa92703b75e": [
+   "net/donila/friend/client/skills/FightScreen",
+   2080
+  ],
+  "513713f58e4fd0ece5e86ed9c872133af282a67a5ff550293c1be17654e23576": [
+   "net/donila/friend/client/skills/FightScreen",
+   2083
+  ],
+  "dbddccded07e168804a5cc00b09a7dafd65dcba6096c480dda783fef27a81367": [
+   "net/donila/friend/client/skills/FightScreen",
+   2092
+  ],
+  "39daf9c22402767461a38234b9e56406a8e0a29e3cf8fb3a55ef6a16e8a791ac": [
+   "net/donila/friend/client/skills/FightScreen",
+   2095
+  ],
+  "eca5190dd60bf388ad0eaed06917a0d3be3e2199d8da0a59c1ac54de92175a3f": [
+   "net/donila/friend/client/skills/FightScreen",
+   2234
+  ],
+  "173b5d059dc8fc44fe3832f6f23dd988ce43c54a8b2b1da3347ee1af445fe7b0": [
+   "net/donila/friend/client/skills/FightScreen",
+   2236
+  ],
+  "15b442a038aaec0a03656e483bf9ac6e0983a09634c0474e198b74766c84830c": [
+   "net/donila/friend/client/skills/FightScreen",
+   2238
+  ],
+  "0520332680d03f6ba589e688d990920979ac8509e4747a3c36735ce442516787": [
+   "net/donila/friend/client/skills/FightScreen",
+   2246
+  ],
+  "8692079a67e3b45daa77e461aee7b3034e2b941663083d51eb35015d5948e531": [
+   "net/donila/friend/client/skills/FightScreen",
+   2248
+  ],
+  "fca2fcb800b20f5209ad91c1630f36b111eaba93006757c4b5f02e37c7af2bf5": [
+   "net/donila/friend/client/skills/FightScreen",
+   2250
+  ],
+  "f446d77d3ec617c88bb0a3a1f6236dfcfa9fa228dcd1bcbc52d92b4313cc90cb": [
+   "net/donila/friend/client/skills/FightScreen",
+   2265
+  ],
+  "3d7073ed9c25dbbbe0a734b91f1c41de7d775116f2023731d118dd3b8b258293": [
+   "net/donila/friend/client/skills/FightScreen",
+   2267
+  ],
+  "536f2388583eed591d75e5a9d93832370484c374ff3aff8d83c0b8ed5b2818fb": [
+   "net/donila/friend/client/skills/FightScreen",
+   2269
+  ],
+  "4261155cd39d7d6d32a49e54b4b06817d6e8da4a357087d04c9cdf3624774366": [
+   "net/donila/friend/client/skills/FightScreen",
+   2275
+  ],
+  "93ed7167523386f777febb65991381e1ed32deca1a9d8bbca034f9f0cd587f22": [
+   "net/donila/friend/client/skills/FightScreen",
+   2277
+  ],
+  "990f87a0509447a29b53686f9f270eab1ff50c3b1f6188a6fb57213305fc508a": [
+   "net/donila/friend/client/skills/FightScreen",
+   2279
+  ],
+  "591ef7598071f44155dd0a4c2bad4107d689f761f119809d5133f8cec986c382": [
+   "net/donila/friend/client/skills/FightScreen",
+   2285
+  ],
+  "dcd46d1f039871a13f7f65d7e5559385ac89250695764ee3bbcaa2784def5f39": [
+   "net/donila/friend/client/skills/FightScreen",
+   2287
+  ],
+  "dc3f5f049a471cbc14b45e99cb3f9904b276a93f7051fe9e3a64f4268a5c853c": [
+   "net/donila/friend/client/skills/FightScreen",
+   2289
+  ],
+  "596dfcd89d0fa23ad17a2b918552a4d49f134ea97dc8c1fef1222d82db181cfa": [
+   "net/donila/friend/client/skills/FightScreen",
+   2298
+  ],
+  "db89412aa7d9b513cd716151be5745b4b157d3410e285fa5a95526c547314d3e": [
+   "net/donila/friend/client/skills/FightScreen",
+   2300
+  ],
+  "f8442c26e7a978c3c52878f2f01d679d76ff0d0eb3579acadd0f19a9f277d54c": [
+   "net/donila/friend/client/skills/FightScreen",
+   2302
+  ],
+  "49963e0db77c25b46eae3abe60d1c6b59f569b43a77555d2945a8781895aba2a": [
+   "net/donila/friend/client/skills/FightScreen",
+   2312
+  ],
+  "a03081f15b624437f95b517909edb7781c7955fca849899c625fd7dfc29bdb92": [
+   "net/donila/friend/client/skills/FightScreen",
+   2314
+  ],
+  "6607930e62cd01d995d62f46f540469876a06516947ffc620b74508522c1144a": [
+   "net/donila/friend/client/skills/FightScreen",
+   2316
+  ],
+  "731a5764309e8bb822c022adc3c77966abcde9665bd6f49e99dbdf473e29e9d7": [
+   "net/donila/friend/client/skills/FightScreen",
+   2322
+  ],
+  "b2bf0b10805765c9319334b1ec80c0b9c8774fedb495a68353db228bb6459e60": [
+   "net/donila/friend/client/skills/FightScreen",
+   2324
+  ],
+  "d44f18ebd0adb3872e4bf7c38da7cccfbc336a9da44a51531f577cb6f8c176cf": [
+   "net/donila/friend/client/skills/FightScreen",
+   2326
+  ],
+  "5f60ab24cebd8b5e8ae596496d1efe6c5cffe40b53d26e23447bee9c0c07c0ca": [
+   "net/donila/friend/client/skills/FightScreen",
+   2332
+  ],
+  "457748dc9feec660eaf51591adedfae4b0e7b8c56b55e50af27c72742e5e8559": [
+   "net/donila/friend/client/skills/FightScreen",
+   2334
+  ],
+  "21de94c1708f2eaf2678f6f4af1ad2122fba87edd69484aef947b99826df1d75": [
+   "net/donila/friend/client/skills/FightScreen",
+   2336
+  ],
+  "08089a6cfbc731820d422b0fa74a2efa6d80e09c9841216f7bcfb9b35c435443": [
+   "net/donila/friend/client/skills/FightScreen",
+   2342
+  ],
+  "5f2043033f8dabedae35299693f09d11164eefe9c2928d01669f022e7e8ba566": [
+   "net/donila/friend/client/skills/FightScreen",
+   2344
+  ],
+  "fe3b28f8a61866514310016395e3f4497fd3a29c4557aee8b450922076bb3eb8": [
+   "net/donila/friend/client/skills/FightScreen",
+   2346
+  ],
+  "78245836bb2c3a6c21be45cce9fcbc94a960d64c6af4acb94192fdb78931c6e7": [
+   "net/donila/friend/client/skills/FightScreen",
+   2352
+  ],
+  "a2fef7530d0853fe813e9ae354a439bca093a62349ffc52d75e0cf13d0985673": [
+   "net/donila/friend/client/skills/FightScreen",
+   2354
+  ],
+  "13928cce0678462e1c6b1a1b5d94e7fd7c0dc57b0e4c06021cb4393e08d9beef": [
+   "net/donila/friend/client/skills/FightScreen",
+   2356
+  ],
+  "c406516b2b76f181de3f0c91e3bed95b72b627d1dba457a106daba3d068ccf6d": [
+   "net/donila/friend/client/skills/FightScreen",
+   2362
+  ],
+  "abe09b348122714a90011921f31b78b0eab11a0b522fa43f2f4d1276a0beb3de": [
+   "net/donila/friend/client/skills/FightScreen",
+   2364
+  ],
+  "dc4fd41bc3ff0b30df9a784ad90454ccf434b56170376db852e8cd0103eff094": [
+   "net/donila/friend/client/skills/FightScreen",
+   2366
+  ],
+  "8bb2f4452b0a8b3ddffb7991017353189dd12bc649110e63d8bebf9a86dcdabb": [
+   "net/donila/friend/client/skills/FightScreen",
+   2372
+  ],
+  "1b2af660702034e3831c5253f80caea5b3812d4e5da9953787c8a767a66a7e87": [
+   "net/donila/friend/client/skills/FightScreen",
+   2374
+  ],
+  "0d878fb476982d8d61b664977ea567cd32e4c48cca01d2bdb990e0181f1e80bf": [
+   "net/donila/friend/client/skills/FightScreen",
+   2376
+  ],
+  "f2518d913d22f38786dd9ee92cb6bef202af1fb4d6d654803490ba660cba67fb": [
+   "net/donila/friend/client/skills/FightScreen",
+   2382
+  ],
+  "042c2f80ac1d83bcc69b5dc9e2461d2649805ae533d3263d94ab6b0693835790": [
+   "net/donila/friend/client/skills/FightScreen",
+   2384
+  ],
+  "cf24433f7699b0a8aaccd9275c6161e7d2a2f72f0b2e3ec4cc8f9e8407eb70d2": [
+   "net/donila/friend/client/skills/FightScreen",
+   2386
+  ],
+  "8396557d5da8e96fd148d6b90635781feb4602528f8fabd1b83d3d8d27849aad": [
+   "net/donila/friend/client/skills/FightScreen",
+   2390
+  ],
+  "4c1958373ef1e013a7c1daf94ba23d1d12111a2843deeab724cb707e1d65dc3c": [
+   "net/donila/friend/client/skills/FightScreen",
+   2392
+  ],
+  "e80cee8f817e680e0af025b10515034333726a2938e8edbc830d38b1769f7edc": [
+   "net/donila/friend/client/skills/FightScreen",
+   2394
+  ]
+ },
+ "net/donila/friend/client/skills/MineScreen": {
+  "4e58e2cc6a9d6cf7ba15b99613ff72d973ec9ef1d478ca87fcc1a239a6cce28e": [
+   "net/donila/friend/client/skills/MineScreen",
+   749
+  ],
+  "ed5172fd30b320638aeabc2b38a62bdfc70b2ef4e1bdb2ec44f35358282d9a5e": [
+   "net/donila/friend/client/skills/MineScreen",
+   1934
+  ],
+  "2cc30e9e7db3ec767a44e1dfd252e0b10ff74beaaf32455ac6e52fc94023cd2d": [
+   "net/donila/friend/client/skills/MineScreen",
+   2401
+  ],
+  "d3ea4d0b957bb3122087d443e93458ff7df603b1c3df321a73ccdfa92703b75e": [
+   "net/donila/friend/client/skills/MineScreen",
+   2404
+  ],
+  "e75314330a4f90d562c224c4388a4746a64f45cd9e43a4581cfde38150dd4aca": [
+   "net/donila/friend/client/skills/MineScreen",
+   2407
+  ],
+  "72c299e0d65e3df736cf64c814455589fbb6026c41d9c91c6d3127f3a88fac10": [
+   "net/donila/friend/client/skills/MineScreen",
+   2413
+  ],
+  "513713f58e4fd0ece5e86ed9c872133af282a67a5ff550293c1be17654e23576": [
+   "net/donila/friend/client/skills/MineScreen",
+   2415
+  ],
+  "a675d37cef30516d008b1ee7157aa0e87e646df6671718b6b9ffc624e82ab988": [
+   "net/donila/friend/client/skills/MineScreen",
+   2752
+  ],
+  "ccbbfcbd85f1c6c824cd6af46e0b7c9f03b4de435e0da6af1ef458522c3c80b2": [
+   "net/donila/friend/client/skills/MineScreen",
+   2753
+  ],
+  "dbddccded07e168804a5cc00b09a7dafd65dcba6096c480dda783fef27a81367": [
+   "net/donila/friend/client/skills/MineScreen",
+   2427
+  ],
+  "39daf9c22402767461a38234b9e56406a8e0a29e3cf8fb3a55ef6a16e8a791ac": [
+   "net/donila/friend/client/skills/MineScreen",
+   2429
+  ],
+  "53ebed725b81bd15a21883a82ab955bb3624e3f487dbd52daf0e61e10458f245": [
+   "net/donila/friend/client/skills/MineScreen",
+   2615
+  ],
+  "481ab93a7600c607f1e5524606597959daba774131b3ea6b127af4f23dde9ddc": [
+   "net/donila/friend/client/skills/MineScreen",
+   2617
+  ],
+  "988bcca2af740d212b0ec138747cb40157b2e8b0f78d1efa1d5f41fad8c9adf0": [
+   "net/donila/friend/client/skills/MineScreen",
+   2619
+  ],
+  "674fb2219da0283fd465246afda2ecd6d285dcd3d780524565bc961d3a5518ab": [
+   "net/donila/friend/client/skills/MineScreen",
+   2636
+  ],
+  "b31c861becc31ddb53abf35167db2239e36221eebe8b0a2d7824f532013595db": [
+   "net/donila/friend/client/skills/MineScreen",
+   2638
+  ],
+  "ae67596999372c94309a330e6befa968102509167abced248be3ed0415190b6c": [
+   "net/donila/friend/client/skills/MineScreen",
+   2640
+  ],
+  "40c4aca15d24b863ab4bd85d46f55758174cb4d4de2e3d78a2cf9f0ea9385fd6": [
+   "net/donila/friend/client/skills/MineScreen",
+   2646
+  ],
+  "9ccdd6162904d0bc9c3ab3079eda2388e7e2ec96ec6059350516f2f0830a93a8": [
+   "net/donila/friend/client/skills/MineScreen",
+   2648
+  ],
+  "2809a2496af2d5cbd244699c4ec094e499ca981b8f40241d0eb3cdab22e6d7ef": [
+   "net/donila/friend/client/skills/MineScreen",
+   2650
+  ],
+  "779fff1b4244741421a4e54a8bb3f5fc69e0f831a183120b59b69e7d06a2047e": [
+   "net/donila/friend/client/skills/MineScreen",
+   2656
+  ],
+  "3482b2e7d0248f53a412f0466317aac8db6c97bf746ba7dc053a6f62e59e05a3": [
+   "net/donila/friend/client/skills/MineScreen",
+   2658
+  ],
+  "14bec497be2b73d552a92927999094b40a1f30c0689b4e7f21b39c3c253fb5bc": [
+   "net/donila/friend/client/skills/MineScreen",
+   2660
+  ],
+  "5d4fe07dc72b801cdd5ed217151510fbb784eab3edb71314e611376a2e68d319": [
+   "net/donila/friend/client/skills/MineScreen",
+   2666
+  ],
+  "cc2bc7eba6a60558be72957ff63b0a3499802c928969429689ded6ffe82669c7": [
+   "net/donila/friend/client/skills/MineScreen",
+   2668
+  ],
+  "c296e2014bdb56d4f9a44b72cfa308672360d238114b7d1960ca93b350daa719": [
+   "net/donila/friend/client/skills/MineScreen",
+   2670
+  ],
+  "0e2ffc4f28509f8cc9a3744832bb764491e35b178ce95ce45e9929b12aded0a5": [
+   "net/donila/friend/client/skills/MineScreen",
+   2672
+  ],
+  "827733ef2f67308cdc05dad62e96bafaa0cce580989a5af58e74d85d663f5b03": [
+   "net/donila/friend/client/skills/MineScreen",
+   2674
+  ],
+  "a2caf487bf6e470cfc47cc68b9c9e810d094425cb10003cf7c42d7b0a6bd9885": [
+   "net/donila/friend/client/skills/MineScreen",
+   2676
+  ],
+  "e99436c2c0f4bc14bb6ba9dfbc29b333f4ef3fb80bf74c8771d931190c3764c5": [
+   "net/donila/friend/client/skills/MineScreen",
+   2682
+  ],
+  "68e9a379ad32c49daecf5ac798db6eac2e65e0da409791c2523a3d6dad6871a6": [
+   "net/donila/friend/client/skills/MineScreen",
+   2684
+  ],
+  "76149a049d454bf828a5175942f63b6c47ace0dae1086bd49cc403abc3116a09": [
+   "net/donila/friend/client/skills/MineScreen",
+   2686
+  ],
+  "983b3653509e5c57243de3880faa899f61d06dc264df42335a7167852c97ef50": [
+   "net/donila/friend/client/skills/MineScreen",
+   2692
+  ],
+  "9746cf619141f0a6ba8868a58242c43decdd6543819f32c0c32cc85698e0373a": [
+   "net/donila/friend/client/skills/MineScreen",
+   2694
+  ],
+  "71ceb2eb4b449a334f0c8334c56d785905931af8425e98140e30f2970261b4ea": [
+   "net/donila/friend/client/skills/MineScreen",
+   2696
+  ],
+  "f7408057ea5da96af31da2254109358ec345dd8ce4d60a04699034aac5e2c229": [
+   "net/donila/friend/client/skills/MineScreen",
+   2700
+  ],
+  "953e2028319059fb5c9c382ff8abe6d19cacc4056f84ae9617e8dfbcddeba7ef": [
+   "net/donila/friend/client/skills/MineScreen",
+   2702
+  ],
+  "86130151236265fa506173034cd9a050454fb5ff549ffba264e8d564cd187044": [
+   "net/donila/friend/client/skills/MineScreen",
+   2704
+  ],
+  "2507d4c98e552a8ecf58d6a01471174c609c2a1d40e66efffc52cc7f9fe685a3": [
+   "net/donila/friend/client/skills/MineScreen",
+   2710
+  ],
+  "30fc7c100d9a9803a428e180da2cfba7b5cb11a5bc10d90d57f6887f4c6dec98": [
+   "net/donila/friend/client/skills/MineScreen",
+   2712
+  ],
+  "5b2f17f9986953de3a78e74621428f9e60e684e6f61c849a109c3cc10f27aedd": [
+   "net/donila/friend/client/skills/MineScreen",
+   2714
+  ]
+ },
+ "net/donila/friend/client/skills/SkillBranches": {
+  "72f5b2374f9f8b1b6d52374fbef7c164564bf1363c347ae2c964449e80662183": [
+   "net/donila/friend/client/skills/SkillBranches",
+   150
+  ],
+  "4e58e2cc6a9d6cf7ba15b99613ff72d973ec9ef1d478ca87fcc1a239a6cce28e": [
+   "net/donila/friend/client/skills/SkillBranches",
+   176
+  ],
+  "e733d81e2359813d36a3d9324283d96eb8b51917a0f83dc72927a0970277e979": [
+   "net/donila/friend/client/skills/SkillBranches",
+   224
+  ],
+  "b6c93e9e904fe831ff0f0c76b2a46ead25b59f72e0a353931325b4cec535b133": [
+   "net/donila/friend/client/skills/SkillBranches",
+   265
+  ],
+  "8294ea49c710e7f35c167c8444f8584eb10c370e5d2d7d15dc0573770d41f119": [
+   "net/donila/friend/client/skills/SkillBranches",
+   289
+  ],
+  "ac5484b9a8dcbb622fe11b7070050235914c430945ad8deace532d1648569416": [
+   "net/donila/friend/client/skills/SkillBranches",
+   311
+  ]
+ },
+ "net/donila/friend/client/skills/SkillsScreen": {
+  "dbddccded07e168804a5cc00b09a7dafd65dcba6096c480dda783fef27a81367": [
+   "net/donila/friend/client/skills/SkillsScreen",
+   1407
+  ]
+ },
+ "net/donila/friend/client/wheel/WheelScreen": {
+  "ce93a00dd229d317ef4f12d7684e26061aa3ba4b4ba9e3e0db3f4a94e506376e": [
+   "net/donila/friend/client/wheel/WheelScreen",
+   82
+  ],
+  "ede2375687228ea1f0e12d74bb150c2d3df9681370234720fb87d9ca764a71b3": [
+   "net/donila/friend/client/wheel/WheelScreen",
+   859
+  ]
+ },
+ "net/donila/friend/client/КамераПовтора": {
+  "8dee0108e85cfb42a6cd862cdb049a5b7a0592d744787997166d57822d4370b3": [
+   "net/donila/friend/client/КамераПовтора",
+   299
+  ],
+  "1b4a0fb2fc7b87bd629e4860d8297786909662be4c977ba2d2931de4b3920b7a": [
+   "net/donila/friend/client/КамераПовтора",
+   300
+  ],
+  "1cf178e5387a52011dff65640b194002932fdc0a61c3c6ce03cf339a6a708129": [
+   "net/donila/friend/client/КамераПовтора",
+   301
+  ]
+ },
+ "net/donila/friend/debug/BoryaCommand": {
+  "af8698204c2666fa8b979eb11afe574fa0955720a15b7f7f22e1219d9dc23505": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   96
+  ],
+  "808eb7fab1f6c56e43a99d579eaac05b7202b97b56af3e145036b8e13be57a8e": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   97
+  ],
+  "1b0dbfa35f76aea4d60acf2497cd0b5e78df3d926ecefc84d956e0e32b7a15fd": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   98
+  ],
+  "9f82612b7ce174ce4b4d1f131004e58fadc9777062811125f4d56451781269a7": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   99
+  ],
+  "3cd6e3184ed36d879c0bfcf394ba1d4d88da548cdefe6708522530b1501a5280": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   100
+  ],
+  "feabf7b68a53b0a6fa2d6208f70076286538100a5a3eaadb14e74a272139261f": [
+   "net/donila/friend/debug/BoryaCommand$Где",
+   101
+  ],
+  "2f0bee99987d206460a4f7bcfc1892d8a2a5e63495993d17bbd7353465813228": [
+   "net/donila/friend/debug/BoryaCommand",
+   764
+  ],
+  "72537ca9f012742a7d3fc2d2ff0d75dcfda5b7289f1c8d56ddea12ba9303af28": [
+   "net/donila/friend/debug/BoryaCommand",
+   768
+  ],
+  "5f201355756a6245a44cea754351a41ce7ea7a727ee76be9d8f93a7aa7576275": [
+   "net/donila/friend/debug/BoryaCommand",
+   769
+  ],
+  "dc375564246cb0267614eabdef4dc83a31b64310c6afb088e41d53505609e95d": [
+   "net/donila/friend/debug/BoryaCommand",
+   770
+  ],
+  "64c3fbb2489524c1231797f43ea96476e9b9a5ed90d166e4e4913342d3034e45": [
+   "net/donila/friend/debug/BoryaCommand",
+   771
+  ],
+  "7cd783cffc42b6a9f5c1becfa32e5fd8c3668ff4faa1c0e78d6d8f6ce3298941": [
+   "net/donila/friend/debug/BoryaCommand",
+   772
+  ],
+  "beee80c256b458da481e27298893e41760a978aa0fd3eccf277eba4998540106": [
+   "net/donila/friend/debug/BoryaCommand",
+   773
+  ],
+  "bd49f3885cd9f4fef448198cb5f4fbed1c88b37fe9c9de7e89b81754e082edc9": [
+   "net/donila/friend/debug/BoryaCommand",
+   774
+  ],
+  "d94d13ffd98e933eef39c777cee892367390639e29f9231dbf53fbb247d62d4c": [
+   "net/donila/friend/debug/BoryaCommand",
+   775
+  ],
+  "8a94f91718a6e5e6a33fed56b5f70201e41921595be0202b051416cf00ee4670": [
+   "net/donila/friend/debug/BoryaCommand",
+   304
+  ],
+  "9032bd3442224aea9fe9701990f41884e31d968775f89c113c816d706060b806": [
+   "net/donila/friend/debug/BoryaCommand",
+   326
+  ],
+  "1c7963a55e6fa2698c41eaa0d41822a11dbfeee19270d709d0b6c941869bf9c4": [
+   "net/donila/friend/debug/BoryaCommand",
+   359
+  ],
+  "a32b4c13c79b6a43a680fadf04a3f3e5a66a089c057838d748ad4789d8fce321": [
+   "net/donila/friend/debug/BoryaCommand",
+   361
+  ],
+  "80a32a9331d15486edc704525276a866b29eefc70c45404867f31d6c0d836450": [
+   "net/donila/friend/debug/BoryaCommand",
+   453
+  ],
+  "f464e062d4b1017794f94893c5ecfabdce28709f0b776426eaa1369f7ba1f8ae": [
+   "net/donila/friend/debug/BoryaCommand",
+   468
+  ],
+  "9d24801f6c4ab49521ef8331799b5f2193e69a795bf516552a7c527eb548f331": [
+   "net/donila/friend/debug/BoryaCommand",
+   632
+  ],
+  "6215835ae6844b09b770ac1d4c2d98e8fc4f283125a7bf213d5192093720da23": [
+   "net/donila/friend/debug/BoryaCommand",
+   647
+  ],
+  "a5c054498294dfd4dcfff243a47cdbaa17f920418d979134dac8619bb8c79297": [
+   "net/donila/friend/debug/BoryaCommand",
+   649
+  ],
+  "182b3b67b4a13fed72cafea31bad70ae23a6ccc9a67bc5ca2390c74a4185c59e": [
+   "net/donila/friend/debug/BoryaCommand",
+   765
+  ],
+  "5695100cf707d4addf52f656f21bd7c4a7dd03e7a573729904e31fbe36f7c9d7": [
+   "net/donila/friend/debug/BoryaCommand",
+   766
+  ],
+  "818e3dc188924061ee71421ec398c0a9865ff5ac8ab4ca14a32c6b0dbe6780d9": [
+   "net/donila/friend/debug/BoryaCommand",
+   767
+  ],
+  "172631f0373163104aed7cfec9b4da6f0b145e771a0f5fbe1c6834c847554a95": [
+   "net/donila/friend/debug/BoryaCommand",
+   776
+  ]
+ },
+ "net/donila/friend/debug/HomePlots": {
+  "d02056020efd315fdd24211d0dbea67d46bbc69765be88b8248ded0486330521": [
+   "net/donila/friend/debug/HomePlots",
+   1835
+  ],
+  "265a15a16f5d0ba98a37dc7748e8391f54289f6180af5bb18e7158b0bf614005": [
+   "net/donila/friend/debug/HomePlots",
+   1836
+  ],
+  "c7bf43fbb839eb4a17ead7367938f0a15dc5e42d28309cb3eae20982391b9a5a": [
+   "net/donila/friend/debug/HomePlots",
+   1837
+  ],
+  "ff39e631104759903c563cdf19d66058780bb4b9db947c004d4dd4b10e680794": [
+   "net/donila/friend/debug/HomePlots",
+   1838
+  ],
+  "cf1bb11978eccef84be839d4ae6ba340421d28c9bdf63059be5eb64399000de7": [
+   "net/donila/friend/debug/HomePlots",
+   1839
+  ],
+  "5b3af6cacdcd0da0c325ddb9dc43ac70e1cf70c10bf0e96a47827ffc3c20689d": [
+   "net/donila/friend/debug/HomePlots",
+   1840
+  ],
+  "25c634266fb59a04e7c992c223565936b1c657634d91f63e4f39ae11d78ef0fc": [
+   "net/donila/friend/debug/HomePlots",
+   1841
+  ],
+  "f3f6ece1d5895c4d837651b8837a5d5b5fa49e71d9e49fa3543061521b70bb9c": [
+   "net/donila/friend/debug/HomePlots",
+   1842
+  ],
+  "2adbd199339459568eab110f7b2d0041e0795dc6fe7de171d24b8ecbe2d522ff": [
+   "net/donila/friend/debug/HomePlots",
+   1843
+  ],
+  "d92519533227380f9347a418032fa02f6e3b5ef9fc96692ab80ce7fdce9ec178": [
+   "net/donila/friend/debug/HomePlots",
+   1844
+  ],
+  "172631f0373163104aed7cfec9b4da6f0b145e771a0f5fbe1c6834c847554a95": [
+   "net/donila/friend/debug/HomePlots",
+   1845
+  ],
+  "6449423f882eda3ffb99c73a565c6f7ca2101815d0f9322549bcc9f9c6d5139b": [
+   "net/donila/friend/debug/HomePlots",
+   1846
+  ],
+  "0622cd0e6b897cf832ed510984ebdf1acce4c4acd68c0bd7b2fa36f4f7a775dc": [
+   "net/donila/friend/debug/HomePlots",
+   1847
+  ],
+  "1570e8b8d03fce003a0e455aae65b86854ea59477202d0c2aa2174bcac71726f": [
+   "net/donila/friend/debug/HomePlots",
+   1848
+  ],
+  "4dbaa4b47b8d9ad26e5fec13596e55604191ecc73e817318042b3924f4fd3976": [
+   "net/donila/friend/debug/HomePlots",
+   1849
+  ],
+  "c3b5dbae8e8f02c6e76b5c45f839f1e77a1602cf9b8d4586d954d5a18759a4d9": [
+   "net/donila/friend/debug/HomePlots",
+   1850
+  ],
+  "a16f2397dfe981cc0baa798ab56d680b556f3f24cb29891efc749168c8d7ee89": [
+   "net/donila/friend/debug/HomePlots",
+   1851
+  ],
+  "417e7c90bccb90038a1c456e5d2411040c57251455ae126d039cf55855a6683e": [
+   "net/donila/friend/debug/HomePlots",
+   1852
+  ],
+  "da06a5fcdf82aa01ef033594335d7bd5e2fe5f1b03db2348d28dce5e9790a445": [
+   "net/donila/friend/debug/HomePlots",
+   1853
+  ],
+  "8d91204f84a31582a32673a2691866f4f71a1d4dbd1537f0b1cab2b12a54fe7b": [
+   "net/donila/friend/debug/HomePlots",
+   1854
+  ],
+  "0e8077d38bda0e9039a58abd1e543c5ea385d13c38897e9b4c54c82d65c75426": [
+   "net/donila/friend/debug/HomePlots",
+   1855
+  ],
+  "5dd4357854a4564135503f9161b25a55e413526393bb8d2a3adda829805bdb63": [
+   "net/donila/friend/debug/HomePlots",
+   1856
+  ],
+  "63565d7f1dcb5d15e258ae47924a1b6a0c2cadb5ee861bb6aef19dfddcf00da5": [
+   "net/donila/friend/debug/HomePlots",
+   1857
+  ]
+ },
+ "net/donila/friend/debug/PlayerTrace": {
+  "a2fea9708690e0ac2018e90d64a84dd1a49100fc73c36b9b1f2d0029c2a710af": [
+   "net/donila/friend/debug/PlayerTrace",
+   754
+  ],
+  "2f7d0e9398e753c571c6f16f9dada7060af485ee5ee31a907133411c339dfccf": [
+   "net/donila/friend/debug/PlayerTrace",
+   755
+  ],
+  "f0ca1015a833490be96b08828437618e41d1589415a3a0f340119183631d8d52": [
+   "net/donila/friend/debug/PlayerTrace",
+   756
+  ],
+  "e8569eaa77d0947ba56df18513121bc1b94f68c564714b4055c6b4bd3a19873d": [
+   "net/donila/friend/debug/PlayerTrace",
+   757
+  ],
+  "7422f45938e3a37c4879854267a93b536b2eebb786a5eca4de6028c5d2c1f537": [
+   "net/donila/friend/debug/PlayerTrace",
+   758
+  ]
+ },
+ "net/donila/friend/debug/Replay": {
+  "5280bd288403ad88fdac63235efbf13a451a4392acfd56e5f7330b639e8de255": [
+   "net/donila/friend/debug/Replay",
+   1881
+  ],
+  "0c413208048bbd4825c9ca99c38448683155e8995325f5e73e42a21f2094a7f4": [
+   "net/donila/friend/debug/Replay",
+   1882
+  ],
+  "daf1858f91db127237852129e63fefbc1b6027e5f12145125f4bf2228cf23fc5": [
+   "net/donila/friend/debug/Replay",
+   1883
+  ],
+  "0b1d329a431666e044f317874977dfe6ec96e1ad6e770bb7c0e9f6df87a644ff": [
+   "net/donila/friend/debug/Replay",
+   1884
+  ],
+  "3f9d5b4727b9cbba16d5abf86db9741e7dd181c4b7eb95df7723429d1de2d6bc": [
+   "net/donila/friend/debug/Replay",
+   1885
+  ],
+  "444bca18f0e73850fc3dd2a67b89884993e786168f85ef5bcc2af2b60631886c": [
+   "net/donila/friend/debug/Replay",
+   1886
+  ],
+  "7cffd4fd7db5f6f65bc94b4938f642f9bcd9e85d5c87b7f7be2e265de35bcd39": [
+   "net/donila/friend/debug/Replay",
+   1887
+  ],
+  "55beda8141803f6fef16cff90cc5c5ee5c3c9734698dd55dce07b7aa66ff5494": [
+   "net/donila/friend/debug/Replay",
+   1888
+  ],
+  "60a3b967151092e3424ce494a0003d00cfe0bddbeb1aa0c3bef423c105e1e613": [
+   "net/donila/friend/debug/Replay",
+   1889
+  ],
+  "2c36ecfa466a26f9e1fd3f0713c0f7ed26bc961b0e481164aca23eb55afa6fa4": [
+   "net/donila/friend/debug/Replay",
+   1890
+  ],
+  "21787747a9628b624f00fd39b750e75a97be7df53f480879b0508bf7d6135c7d": [
+   "net/donila/friend/debug/Replay",
+   1891
+  ],
+  "aec44df04612aab6632101099990023f62122abe1aa45675c4997fa4e2970c54": [
+   "net/donila/friend/debug/Replay",
+   1892
+  ],
+  "1c1ae71848eebbb402cac508e3083eeab79de002e50b45e926cd19c5684daf24": [
+   "net/donila/friend/debug/Replay",
+   1893
+  ],
+  "bc2e16360601ba04608bdfede0015228edebc10d5c9e3521b5e8f015066e523e": [
+   "net/donila/friend/debug/Replay",
+   1894
+  ],
+  "0daff6b4702fe9e4b7e4f7d5172f9265ff659fecb87f475f326ca000ef739f2c": [
+   "net/donila/friend/debug/Replay",
+   1895
+  ],
+  "b82985af68de8d0142c6e7bc2e2d396703d10ce70d2ed6314b8e079389253b0d": [
+   "net/donila/friend/debug/Replay",
+   1896
+  ],
+  "1f7cd169c3de9d5aee1ec6f6e0b260bd64d35cb91b1dd089317a04379f14ba45": [
+   "net/donila/friend/debug/Replay",
+   1897
+  ],
+  "39e127737ccee60d12e6e2c06f34004276d6f3cdf4717798744739cd26d9673f": [
+   "net/donila/friend/debug/Replay",
+   1898
+  ],
+  "c769d0aeea4f9e6a5496a9dcc450a9ebe611bb9d4b63c4ead3a7ae21bbf50631": [
+   "net/donila/friend/debug/Replay",
+   1899
+  ],
+  "950ff6130cc53ab9a33ada189398cea1f606ae30960bb59c6a0174fb707e75c9": [
+   "net/donila/friend/debug/Replay",
+   1900
+  ],
+  "f7099406916b92af32967090b571f3a9365737a53c56676e85f40766543db8e5": [
+   "net/donila/friend/debug/Replay",
+   1901
+  ],
+  "7cd34e64d734aa453521749fec3f027191ccedfadff85d5bac972e435aa5c3d1": [
+   "net/donila/friend/debug/Replay",
+   1902
+  ],
+  "984dc26badc60ca1845fb434b7c59f23f8aecf90022137857c70256ea5c6b482": [
+   "net/donila/friend/debug/Replay",
+   1903
+  ],
+  "a0a2a0410ddfd6dcd015925462310f89aec35a0d6adf9763614962bcd82362be": [
+   "net/donila/friend/debug/Replay",
+   1904
+  ],
+  "d401b861eaf41816720819520562085c3e86dfaa8d386efaa72483fbeae71613": [
+   "net/donila/friend/debug/Replay",
+   1905
+  ],
+  "d99549aae5b770992bf44fed03b3681b63269cf63566c3f1f130ff5de40d1dff": [
+   "net/donila/friend/debug/Replay",
+   1906
+  ],
+  "7a0b59593959f0009b9527b60f01d381e0356c95f5728122ee3dec72ed4f58e5": [
+   "net/donila/friend/debug/Replay",
+   1907
+  ],
+  "8be4990dd2c11893000892a528806b9043507a3ce68643fd7605413e48d2a18d": [
+   "net/donila/friend/debug/Replay",
+   1908
+  ],
+  "5bac7f828071606f4bf9f0e21152fd1a83f89204843108b8035d20e200ec5512": [
+   "net/donila/friend/debug/Replay",
+   1909
+  ],
+  "265f550427038ad9782715a69a77cfb0fd33c51ab73d4c8ba9684759b8fef938": [
+   "net/donila/friend/debug/Replay",
+   1910
+  ],
+  "d819c1ac98c8dbc4b29c67288830ef1bbe2c5d942968feb8b20657ce038cc131": [
+   "net/donila/friend/debug/Replay",
+   1911
+  ],
+  "0c37ec1c9274366eeb838b1c32e4e3f5984457d945cd2b5fb1bf8d5ee9dca058": [
+   "net/donila/friend/debug/Replay",
+   1912
+  ],
+  "75458d4fcae05b0c718fd9ca9a507472e00a9786c460c9345069f526e3ab47c1": [
+   "net/donila/friend/debug/Replay",
+   1913
+  ],
+  "f9ac13854eb215a2190927308d6f7bddeb358902f556d278f2dae66f24b4a434": [
+   "net/donila/friend/debug/Replay",
+   1914
+  ],
+  "21880793269aede9487c5cb0df9dc64548fa065f8ec672de069606398e43baac": [
+   "net/donila/friend/debug/Replay",
+   1915
+  ],
+  "72e2cd64df4595cc12031a9aad6a3e0daff46689722b45e26e273b3737aaccc0": [
+   "net/donila/friend/debug/Replay",
+   1916
+  ],
+  "f1a6f99db657ccab4dd139c8c608865773b4f11d079ce0f9eb5f3b6ef3259e98": [
+   "net/donila/friend/debug/Replay",
+   1917
+  ],
+  "7abf410e63c48f96d82c4c500a2f56aa1bec1895403214aab2d79fd05ccbdb90": [
+   "net/donila/friend/debug/Replay",
+   1918
+  ],
+  "18ab0d82fb92a544ac64a107b925fa2cd081c846bea116cc37eae612493ebf06": [
+   "net/donila/friend/debug/Replay",
+   1919
+  ],
+  "2d6e5153483ac93118c467e98e71a02233fc5dcecfc93f5f8c909d0849b86864": [
+   "net/donila/friend/debug/Replay",
+   1920
+  ],
+  "7072c34b59090412cf5143d912627687a92829892552540d57bbc339bceb0eb7": [
+   "net/donila/friend/debug/Replay",
+   1921
+  ],
+  "6255be3eb2ca28ebcea157404d8b557a2e2bff25c041ae1d7c928be92c1ad169": [
+   "net/donila/friend/debug/Replay",
+   1922
+  ],
+  "5797cb2bf0e43c608df90bc19c9dd7965f68c02fb6c3cbb136bb8c054c460c3d": [
+   "net/donila/friend/debug/Replay",
+   1923
+  ],
+  "8d8e12f726c95e890deb5c08cf268386c335234be128a40b73f5653705645a1e": [
+   "net/donila/friend/debug/Replay",
+   1924
+  ],
+  "a4f99bd153d6f6368864f3f8b83ddf75a1a1405c5fba1dd3c78fe96eed3d1aa1": [
+   "net/donila/friend/debug/Replay",
+   1925
+  ]
+ },
+ "net/donila/friend/debug/SkillsCommand": {
+  "b1def2b7ff0284bb240ea09af12c2319a6d3643c4464415e6722e1d4d7a6522c": [
+   "net/donila/friend/debug/SkillsCommand",
+   276
+  ],
+  "12acade0ddcc4ee0e242e19a6fb4384c6d742134d5bd360560750873818fcd17": [
+   "net/donila/friend/debug/SkillsCommand",
+   277
+  ],
+  "6dc836d3f7a9062ed30af571169144b0b877881a9e8c03e3ad1b7e0cc6906373": [
+   "net/donila/friend/debug/SkillsCommand",
+   278
+  ],
+  "9415591500ae8761a1b483d16bb44067b1b618f54c5bdf6d73a3672082662450": [
+   "net/donila/friend/debug/SkillsCommand",
+   279
+  ],
+  "237704dce1845fc20d39c625ec4b8b5b57f3ff2c61b075e11f41230f626b3465": [
+   "net/donila/friend/debug/SkillsCommand",
+   280
+  ],
+  "0e8077d38bda0e9039a58abd1e543c5ea385d13c38897e9b4c54c82d65c75426": [
+   "net/donila/friend/debug/SkillsCommand",
+   281
+  ],
+  "855a57e60f891eb86d1da9f29befa0834f02e20ae89b10ec3d5c9097c707957a": [
+   "net/donila/friend/debug/SkillsCommand",
+   282
+  ],
+  "a3309a813b61631285f3806497bcf94bdef31e34910b5611466adf904b3be0f2": [
+   "net/donila/friend/debug/SkillsCommand",
+   283
+  ]
+ },
+ "net/donila/friend/debug/VillagerInBed": {
+  "e61b737032a557298a5b6035ff7e71668fab5f1df105253c6b1f2143f3ae5752": [
+   "net/donila/friend/debug/VillagerInBed",
+   489
+  ],
+  "5daa5f3308efc0daea47127e71285f26cd888bbf57e1e75165ca792285fc5284": [
+   "net/donila/friend/debug/VillagerInBed",
+   490
+  ],
+  "86626d70df92ea8bed5bc8151ae4b4f8de245e9895bebbe9d99ddbb6d020ca2a": [
+   "net/donila/friend/debug/VillagerInBed",
+   491
+  ],
+  "2ac50e8d4e0522fa7024b8c0df80754444c6bfa211d25ebe3163a91391f4cb86": [
+   "net/donila/friend/debug/VillagerInBed",
+   492
+  ],
+  "c69ba495d479da61730b905c89af4cfa99aa795170006273d6e2de7b14211cbb": [
+   "net/donila/friend/debug/VillagerInBed",
+   493
+  ],
+  "abf8dcdb939203a8a5bf6d44ff30b5443800bd241cf2dc2affa971b59983e8d7": [
+   "net/donila/friend/debug/VillagerInBed",
+   494
+  ],
+  "d28c99e5193460cdd819d3692fbf28ce4201cc24e33a77590c46c714a6dc5f8b": [
+   "net/donila/friend/debug/VillagerInBed",
+   495
+  ],
+  "7d4efbc996ac334512d3d6596ee9110bc0806da43d55320dec433e2d190ef154": [
+   "net/donila/friend/debug/VillagerInBed",
+   496
+  ],
+  "05cf79ddf43bbbc157d5caac3085362feae721373ff9980fac71d9ef81ea2f93": [
+   "net/donila/friend/debug/VillagerInBed",
+   497
+  ],
+  "1a8e9f754b4045114b41b31f6ee5a6529b260c8c9c2cccb8e9c8511babf2c76e": [
+   "net/donila/friend/debug/VillagerInBed",
+   498
+  ]
+ },
+ "net/donila/friend/diary/Where": {
+  "7e483893d839f8d6619179b6e7ae3f8ec483ab9d43f996f8fad32cf444876989": [
+   "net/donila/friend/diary/Where",
+   719
+  ],
+  "3d6b52a101280211234a0340fd319b259699df956fd3b53d1e04d91c1322bcd7": [
+   "net/donila/friend/diary/Where",
+   720
+  ],
+  "72bbb1e2d6ad2388c4689d21b2b2a9440fe2f735c0a53c58d848a681c127e407": [
+   "net/donila/friend/diary/Where",
+   721
+  ],
+  "4ba1d5e027fec9fb2fc4d79532bc6e89b79b7f158b96a9afb71beb897f964d96": [
+   "net/donila/friend/diary/Where",
+   722
+  ],
+  "34813636889c2193ccdeca8d8f71aa9dd8a682e111eca95bcf3778c41ef376e2": [
+   "net/donila/friend/diary/Where",
+   723
+  ],
+  "7fd88bacff10020f6a36e5a9a2dcd6f0350497adf57439abc1384894c8eaaeba": [
+   "net/donila/friend/diary/Where",
+   724
+  ],
+  "9fdfb21f4aeaa704bc504a0ae68032a0d594dc39f4d56d7e0c204cf20b6785e4": [
+   "net/donila/friend/diary/Where",
+   725
+  ],
+  "85538b59dd81ceb5e0ec79e1dd26b096772cea836cb3402bfd09fd7bdddce35e": [
+   "net/donila/friend/diary/Where",
+   726
+  ],
+  "bf767941608a5e4a268f8f37a616c81aa20eb5889551d2c8c23734adea5b5619": [
+   "net/donila/friend/diary/Where",
+   727
+  ],
+  "8f2d77f9e1b26f2ce6de84b02af3219d1220bd689b468226259ab15ba0a77574": [
+   "net/donila/friend/diary/Where",
+   728
+  ],
+  "489d7fb8d33840c1f63f6266439cf6b4c59216ab1b2bcbb13516e2f1f4328bc6": [
+   "net/donila/friend/diary/Where",
+   729
+  ],
+  "c91aa3faac84fbabcf1e7aa3a448d6c1cc87ed09f76977dafd707187949780f9": [
+   "net/donila/friend/diary/Where",
+   730
+  ],
+  "fdb371f7632b9b43cafc2989fe56bd410581b120e463410db05459b0c4e315bc": [
+   "net/donila/friend/diary/Where",
+   731
+  ],
+  "90e4c41f28f204f3cbeb1c749ee157560525d1daf101dbce6f3a99953dca07bb": [
+   "net/donila/friend/diary/Where",
+   732
+  ],
+  "d8290408099f6c40802b2f85a8a577c3ebc7b8ca224db8a19ca9eb1be07b4f6c": [
+   "net/donila/friend/diary/Where",
+   733
+  ],
+  "b1fba8a0ac559f3bae6496d5ee9fde93c59c13855334e8d1039ed4fdb4af8412": [
+   "net/donila/friend/diary/Where",
+   734
+  ],
+  "94dc56d7609f368839fce787ef17c802c8d5cd630f65c2d3bd497c78fb205ceb": [
+   "net/donila/friend/diary/Where",
+   735
+  ],
+  "dd7345c43a1d609766f5a86c83d2b7a03eda58be5bd35141f7dfea65aef27110": [
+   "net/donila/friend/diary/Where",
+   736
+  ],
+  "9aa2c7f110d60a61ccae0aaeca4d51a97d4371c11adc5691c9cb3a149672de77": [
+   "net/donila/friend/diary/Where",
+   737
+  ],
+  "5f9f07bce093f1490687795def151515b4b95c1c9ccf682a10f1fe2bd7d8a7f8": [
+   "net/donila/friend/diary/Where",
+   738
+  ],
+  "7a6212d5e2163193fbbb991d8ff939d818049774c7eb7fee211a3bc77d8ea7f3": [
+   "net/donila/friend/diary/Where",
+   739
+  ],
+  "0e6bdf608228a00eb394bd492dd370836c59d58329e6d7e0563bedbcd05c851e": [
+   "net/donila/friend/diary/Where",
+   740
+  ],
+  "ffd53f8966572cff3eebe82a95c718bd8fe1e1316db232dd59a1180108657f07": [
+   "net/donila/friend/diary/Where",
+   741
+  ],
+  "b7d20a3f36c6b6a52c2ccf06a7a6ca39d41d009630aba354fe8ed7aa7a9461c2": [
+   "net/donila/friend/diary/Where",
+   742
+  ],
+  "1e8b1e855b408b5f517f0e33ab026e1ec3c3334942f73045e9f0cb450aa6d851": [
+   "net/donila/friend/diary/Where",
+   743
+  ],
+  "b4d3bcb53ba2fff271b40fcffb6928c86ee1dbc7e131daf164a0c364a831bc36": [
+   "net/donila/friend/diary/Where",
+   744
+  ],
+  "17a93610b15a58b9455b6851d6cd01d6097c10ead746d3407ea2962f22a2ce37": [
+   "net/donila/friend/diary/Where",
+   745
+  ],
+  "7283b0a4e852cbce452a5edb3714fac019fac2346dd9c6658ad86742b7498c44": [
+   "net/donila/friend/diary/Where",
+   746
+  ],
+  "ec39c7a199abb238f47c66199322ca43879208443ff8937311daa0b64bbffce7": [
+   "net/donila/friend/diary/Where",
+   747
+  ],
+  "7abe262b1770257b3de778337636c0e150698614e61182f5413a25c0321b797a": [
+   "net/donila/friend/diary/Where",
+   748
+  ],
+  "6461ce5d93eff284355f8b650b83ee0d23bd551c9cc821ab0969bf332dd8911a": [
+   "net/donila/friend/diary/Where",
+   749
+  ],
+  "71e4f02284a4ddb52280f0bd4b7976a924656ee02f6c79cbc02d96ed1a4948f4": [
+   "net/donila/friend/diary/Where",
+   750
+  ],
+  "7b8d51bfe5e18f7ce737857a95c7b615c4622fc0ece5e0b82023facfe9f97057": [
+   "net/donila/friend/diary/Where",
+   751
+  ],
+  "50f1b302f913eab9bdd5d03a91a2ddf5594b33c88eec7a626788af5f9d2ebebd": [
+   "net/donila/friend/diary/Where",
+   752
+  ]
+ },
+ "net/donila/friend/entity/BoryaBag": {
+  "d363bd6aafddafbfa95f5f07c1baf021f860de0a4695d9c7fe4cc3ceaa363805": [
+   "net/donila/friend/entity/BoryaBag",
+   382
+  ]
+ },
+ "net/donila/friend/entity/FriendEntity": {
+  "fb0dd9f416d0f80d96dce004a6a58f406f47a63d6bd3b61fec7979fcb00eba0d": [
+   "net/donila/friend/entity/FriendEntity",
+   918
+  ],
+  "1c189d1ae9e76feaf399d8d7fb36436bcddc0ceb8b3646a329c168f78642364f": [
+   "net/donila/friend/entity/FriendEntity",
+   919
+  ],
+  "f6c3e059158f0b8978b1f6da499cfb87e08c187813170a5e5f6fd419302ba06a": [
+   "net/donila/friend/entity/FriendEntity",
+   920
+  ],
+  "4d7317a0b5fe7617a6792d3f6bbe72818dcd06e2178005c0201198d7df9803c1": [
+   "net/donila/friend/entity/FriendEntity",
+   922
+  ],
+  "312a6b6a73b96120ce71b860998378799c8fcf3bbb2db51096ea8cb5193f5569": [
+   "net/donila/friend/entity/FriendEntity",
+   921
+  ]
+ },
+ "net/donila/friend/entity/WalkerEntity": {
+  "3cc8960d0f5dac5a4b5e138726ec917c2336e7fe7d0ac4725045b79e1a4e4980": [
+   "net/donila/friend/entity/WalkerEntity$1",
+   65
+  ],
+  "9ca0ffb64c9b27035d3fd3e64414eec1c1832508c995cd4b93110c5fedf51a4d": [
+   "net/donila/friend/entity/WalkerEntity",
+   4415
+  ],
+  "e6b73a4d5678634ca18466c82bc9a4f21d88ae24a9ce1fd52a1843bfecc4351f": [
+   "net/donila/friend/entity/WalkerEntity",
+   4410
+  ],
+  "eb395aedbe259c11d812f308a2d706cdbf7507e54c7d4b4680d886ca899a9b03": [
+   "net/donila/friend/entity/WalkerEntity",
+   4411
+  ],
+  "1b08371d64ea4c9b0c21b263307b1bea78be19fe074b3e2da565af630f6b7715": [
+   "net/donila/friend/entity/WalkerEntity",
+   4412
+  ],
+  "5e7e04f9852c5439bd5491beff6e98a2455212f60e766f0a900dd6fd206ef800": [
+   "net/donila/friend/entity/WalkerEntity",
+   4413
+  ],
+  "44530619e94bf3ba140dcecaa03077c2679b0398caf50e4403650271b97f8207": [
+   "net/donila/friend/entity/WalkerEntity",
+   4414
+  ]
+ },
+ "net/donila/friend/face/EyeWand": {
+  "7e3213f81f8d38499bc90da60ed34226137858cc33109e126f52ffc2d393c809": [
+   "net/donila/friend/face/EyeWand",
+   231
+  ],
+  "8ea15021ecb47f32eed88f7194000e8a5fdbb20b0645ecf19ae2ebc93bae48ae": [
+   "net/donila/friend/face/EyeWand",
+   232
+  ],
+  "2d4764290895426bc5dce6d5c9c1d4494fb5998fb997e062e2dd89c89269401d": [
+   "net/donila/friend/face/EyeWand",
+   233
+  ]
+ },
+ "net/donila/friend/face/Peeper": {
+  "3a723d9c5351af837eb7854646263559e3fabe8644da959f122b8f46ecee0580": [
+   "net/donila/friend/face/Peeper",
+   196
+  ]
+ },
+ "net/donila/friend/item/Call": {
+  "621878d4c426e395f900eb60ff2f4f01686743f89d64b37e64d6aed2428d6861": [
+   "net/donila/friend/item/Call",
+   290
+  ],
+  "1f286164a7bf014497ed9974246b260a05c134f2f0d69fc87502c8090e9ec268": [
+   "net/donila/friend/item/Call",
+   291
+  ],
+  "4a11093e6541230511acd3f06e5fffd29ccc9f441afa2602320b9dd0afbc8576": [
+   "net/donila/friend/item/Call",
+   292
+  ],
+  "e1d2d22584fcd154016cc7f2cb22db9decdf77b0f030a0e21ba3c50429667c12": [
+   "net/donila/friend/item/Call",
+   293
+  ]
+ },
+ "net/donila/friend/item/Exit": {
+  "2910bc838dff8eccb9f2df8526570996ec4520b16546d7e07734a475541af6d5": [
+   "net/donila/friend/item/Exit",
+   262
+  ],
+  "c4adafa4f8e21d7defa21026f11012edbc2fd333b1337ccafe2eb19bd16fa0da": [
+   "net/donila/friend/item/Exit",
+   263
+  ],
+  "e2b73ee2edf29bac2b8ed19faa9acac052406f8a93be6776461955fa5fde1147": [
+   "net/donila/friend/item/Exit",
+   264
+  ],
+  "419430af1102698b2d93d31fba029642590924a2e65de0970d776de21914622b": [
+   "net/donila/friend/item/Exit",
+   265
+  ],
+  "a55259ace62fe11268b61be25bff959af937d568451739834d78937c72496d82": [
+   "net/donila/friend/item/Exit",
+   266
+  ],
+  "768f8fbc5143d38ab50d87294c7b538959a6223b0cedffae872f13500333352c": [
+   "net/donila/friend/item/Exit",
+   267
+  ]
+ },
+ "net/donila/friend/item/Frame": {
+  "2b47db42551a8e25d3c596b485f9a82023d2f498ab9c67b0eb287b43e9409698": [
+   "net/donila/friend/item/Frame",
+   418
+  ],
+  "21c04e787ab67732fd2d092d56fb8e58dafcfc6decb71b1f2401d9bf28a3a8d0": [
+   "net/donila/friend/item/Frame",
+   419
+  ],
+  "7507f8f564f0819f162834bf7caa627b4e0004a825382ca80e90ae62a4914d68": [
+   "net/donila/friend/item/Frame",
+   420
+  ],
+  "f532ed8cc974bedd5c002869cd580b0ddbfbf9269e77f60bac0b2735988fc306": [
+   "net/donila/friend/item/Frame",
+   421
+  ],
+  "429855c1fb6e1854307d9153a9bc09d1e1441fa9f6eba9f6be0972c94877161b": [
+   "net/donila/friend/item/Frame",
+   422
+  ],
+  "961f4055579cd37740f7b5614bd9801f9231a5c587b3749dc82bac5e38157c69": [
+   "net/donila/friend/item/Frame",
+   423
+  ],
+  "12989ecc9bacc8ee84d5f7719e6e4cfc0d071bed197d58c2eba473d3cc8ef434": [
+   "net/donila/friend/item/Frame",
+   424
+  ],
+  "f6651929b10b2ffe35989d9a488223246e48bf76e796e33f97f0ddea4bd209ce": [
+   "net/donila/friend/item/Frame",
+   425
+  ],
+  "9f6e89070e8646d6460a7a943b9c40876b34915d7fad6e8d3e5a83baa6bcd5be": [
+   "net/donila/friend/item/Frame",
+   429
+  ],
+  "e172a61f358757231064a25bb5f559e545ab1ffbe3cabd42a7da8f49ca678cc5": [
+   "net/donila/friend/item/Frame",
+   426
+  ],
+  "bf51832c146f2490e1ae768cd5ffc9eb1db6ca4ac7ba04fbc4d45956aac1dc9f": [
+   "net/donila/friend/item/Frame",
+   430
+  ],
+  "feec08c355a6c9e1323bbd33529f0b59850fb3078485bb9a9cd8245bcd7f3cba": [
+   "net/donila/friend/item/Frame",
+   427
+  ],
+  "54eaa99fe643dd44c052cb9e1a35a2d20196e851a756188431e3e6adf27d41d6": [
+   "net/donila/friend/item/Frame",
+   428
+  ]
+ },
+ "net/donila/friend/item/Gauge": {
+  "b551392fd73eade0e80f3f66d43e47185ba23884a3fed6b78f0d8c360ef063de": [
+   "net/donila/friend/item/Gauge",
+   291
+  ],
+  "bfad627dc96b294c7674928cd8aa8713cb899653c88f2cb0e2fdcf28053e0935": [
+   "net/donila/friend/item/Gauge",
+   292
+  ],
+  "002c25e70293fd93084204049bd2c1430c3df9d56e7ea8a9086b9ec78faad8d0": [
+   "net/donila/friend/item/Gauge",
+   283
+  ],
+  "e8f33ff32192ae91a1dd0b811d419f994adcdeab14b435a1f8d72bcb24a708d6": [
+   "net/donila/friend/item/Gauge",
+   284
+  ],
+  "9066ce5662cbc2530f098c3bed5f0a5caf63ac974c71557e4d6104f746793c45": [
+   "net/donila/friend/item/Gauge",
+   285
+  ],
+  "c5b372cd472c7a2b5c4c80c487069ecf1ddf38fa45aa71279932eb395348b56e": [
+   "net/donila/friend/item/Gauge",
+   286
+  ],
+  "e3db75c5938322cdd0f873637c15f36b61b453dca0c71b342e1b8748a772f360": [
+   "net/donila/friend/item/Gauge",
+   287
+  ],
+  "28ea5afde9cbcd2ded58ef11bae1038cacd30001095ebd9bec1268970b5d685d": [
+   "net/donila/friend/item/Gauge",
+   288
+  ],
+  "c06c7d7700ce6654ee786a13dacd2e3603a842ddc0a677daf59c4ec7918aa144": [
+   "net/donila/friend/item/Gauge",
+   289
+  ],
+  "c2cd440ba4d3cc8c9267997cd7a62f3be2f783e43178b810d2a1e79605314965": [
+   "net/donila/friend/item/Gauge",
+   290
+  ]
+ },
+ "net/donila/friend/item/Marker": {
+  "452185ab65c26fd73488f0264d0e2e68c7884f4e3c86e9b13def4b96e156e5d6": [
+   "net/donila/friend/item/Marker",
+   368
+  ],
+  "984f3392a63b64a9c5fb85da4667999664a09a035511e051876573ff49a96c3c": [
+   "net/donila/friend/item/Marker",
+   369
+  ],
+  "3727dde2735f0dd651439ffed96ba58767042f5b3a0597fa383313dc88ac08be": [
+   "net/donila/friend/item/Marker",
+   370
+  ],
+  "efe2118ad365642263797029c18b15b643b69bf2e013592b3e5aeccd718fb21c": [
+   "net/donila/friend/item/Marker",
+   371
+  ],
+  "70847b35204eca6a28629738b1771e951e3e0d3fbb1c1fe38b2775cc35622d1e": [
+   "net/donila/friend/item/Marker",
+   372
+  ],
+  "14673549a0a0c62e727f49ef988f9c920dd6f2799eafdc33d50c553044ddd289": [
+   "net/donila/friend/item/Marker",
+   374
+  ],
+  "36713e026746d202a60bce69f7331c42a94b88c3f571575c6abf2ac59ad4bec1": [
+   "net/donila/friend/item/Marker",
+   375
+  ],
+  "9154b5555c89527b7fda67169133ebf25eb1fb66286fc56bb1539343c815d05e": [
+   "net/donila/friend/item/Marker",
+   376
+  ],
+  "6ad9d1c226152193d2acfefa1b51cf0d8772a5363d92a290df9ec43947522206": [
+   "net/donila/friend/item/Marker",
+   377
+  ],
+  "1f0c1ec01ceb74820b2c61df4692420e7b7e01e57023c7c26008ce03cd562e6c": [
+   "net/donila/friend/item/Marker",
+   378
+  ],
+  "8d6ca940a3c348bb2ab88cba75bb2f09a50bd948b34c8efa2044eaf51480051d": [
+   "net/donila/friend/item/Marker",
+   379
+  ],
+  "ba462dc846bb9c9fde446274a886d54ea8907c6b756990672307c865834945ff": [
+   "net/donila/friend/item/Marker",
+   380
+  ],
+  "a6b76873f640cc5f8766c34fd0ab40d76778d17e67eadcb015f5f9464f67bbd0": [
+   "net/donila/friend/item/Marker",
+   373
+  ]
+ },
+ "net/donila/friend/item/ModItems": {
+  "e5abba2efd1e53762f6c986190bfd56af392b306113cfe7da3fb28d899f6bc43": [
+   "net/donila/friend/item/ModItems$Wand",
+   813
+  ],
+  "75bd652b471c66fa5d83dd81575d651d46d2cbf4c958ac926f99c5dbee41c3cb": [
+   "net/donila/friend/item/ModItems$Wand",
+   814
+  ],
+  "902199edd65145d4b651ba32ad8d1e3bed7f5b03697f8f2faa80250b91fa0058": [
+   "net/donila/friend/item/ModItems$Wand",
+   815
+  ],
+  "3f9ffeee710668547dee925375d0d4b509c96eaab51e50c56e833b3ef25b0048": [
+   "net/donila/friend/item/ModItems$Wand",
+   816
+  ],
+  "f43d3bf4f685cbb2975c9531ab29ceca8fcd202a257d1b269bac08d17674b27a": [
+   "net/donila/friend/item/ModItems$Wand",
+   817
+  ],
+  "50afcc154f7c1fa468b0faa590f94c9ec5517f00dfebcd7172d71a13f0cbdd9f": [
+   "net/donila/friend/item/ModItems$Wand",
+   818
+  ],
+  "84e0cbcd28afce77558d5e2b6391c49398afe3636cca2c95c41d2f0476d22b19": [
+   "net/donila/friend/item/ModItems$Wand",
+   819
+  ],
+  "f999536e02c4b2216bd617a9e4ba93099f96a15f8c8913ea70ce5886fa8eed3a": [
+   "net/donila/friend/item/ModItems$Wand",
+   807
+  ],
+  "e777b80ed44d52c16551a1e86aeffa24c97b699741843c80500314f1a1b93e89": [
+   "net/donila/friend/item/ModItems$Wand",
+   808
+  ],
+  "cb075938663a6d54f03e51d683e08cefb1814f89a66965dcb9cd07e66d080620": [
+   "net/donila/friend/item/ModItems$Wand",
+   820
+  ],
+  "5d4ad12b6dea36f6fe154a0cfcddb38b81e05cb40499e53c83fd0a493e9e5589": [
+   "net/donila/friend/item/ModItems$Wand",
+   821
+  ],
+  "3efec5d3d03312bb5f8860a987bd794443d0c5ee732b361d665018f36563cd06": [
+   "net/donila/friend/item/ModItems$Wand",
+   809
+  ],
+  "6a53b6b965fc6287c5956499e56b4e86153cc0e0fb9d8d3d4f2d3176dc052374": [
+   "net/donila/friend/item/ModItems$Wand",
+   822
+  ],
+  "d2585a7800572b9ae99a05b8d173bba48ebab34e6a6f34ef9364320331141e1a": [
+   "net/donila/friend/item/ModItems$Wand",
+   823
+  ],
+  "73766e6851e92703f97154819ce551ef6d7889c9ec04899302821137889c8b33": [
+   "net/donila/friend/item/ModItems$Wand",
+   824
+  ],
+  "1d0ca96c325834bf6280e996253c79c672bd8a4b310e9a59364d11a2c3c49a79": [
+   "net/donila/friend/item/ModItems$Wand",
+   825
+  ],
+  "ee98dfba06696be5a0e5c84a85266916030daaa32a1e02aa3b50aeb1cf8c6271": [
+   "net/donila/friend/item/ModItems$Wand",
+   826
+  ],
+  "810ce7947372c4ee9f15599e48dd268c6f707d6da802de4bc4a20aa5ddb8ea3f": [
+   "net/donila/friend/item/ModItems$Wand",
+   827
+  ],
+  "e8a0fac76173cb9d32e2f9a8f3a8fb843b91b7dc96486433a8de095c5f4f175c": [
+   "net/donila/friend/item/ModItems$Wand",
+   828
+  ],
+  "3c166cadc6f854eb301689f435b9f31996b54d409a5630f3f4f25db0193ec34c": [
+   "net/donila/friend/item/ModItems$Wand",
+   829
+  ],
+  "02532a9dc5068ab4008ac765a24adac35a5c74cdb06a4b78ae0189494ca3b6e3": [
+   "net/donila/friend/item/ModItems$Wand",
+   830
+  ],
+  "b2e4513b560e918b0c4c09f44782a50aa4194f1d1a5187e3620fbe74b1ccec0c": [
+   "net/donila/friend/item/ModItems$Wand",
+   831
+  ],
+  "894d2d16bbcff2d5889958bcba9363408e68128c3c61a6214fa0100540ef1365": [
+   "net/donila/friend/item/ModItems$Wand",
+   832
+  ],
+  "e4f4e59b9c9a4a582470769588c216b85b6bb0934d9870b76d637318dc8b674c": [
+   "net/donila/friend/item/ModItems$Wand",
+   833
+  ],
+  "cf52c775338cbaf46856097526dfa28941af39818aae5a9608d753ecb8991200": [
+   "net/donila/friend/item/ModItems$Wand",
+   834
+  ],
+  "bae9d62ed66469bdece70761c9786ecb1607173e20c258b8ebd1fb92635b4032": [
+   "net/donila/friend/item/ModItems$Wand",
+   835
+  ],
+  "86e1748a568bee6e0e52dbd2f534e2d4b442799281d391484ce8e2d869e18057": [
+   "net/donila/friend/item/ModItems$Wand",
+   836
+  ],
+  "c78b3d4f525310de5676d38998cf4c2b5c0de5aae9c99042d162c3c6b2e90306": [
+   "net/donila/friend/item/ModItems$Wand",
+   837
+  ],
+  "5a8dd98bceab6641685af99c8023e5c803c8c05c2bf361481660d59e5c49bbd6": [
+   "net/donila/friend/item/ModItems$Wand",
+   838
+  ],
+  "1467c761a3c1bf927d4d862474ebd1b630f01b5468201a72a927a7108e4174d3": [
+   "net/donila/friend/item/ModItems$Wand",
+   839
+  ],
+  "8988cad9f65f892db2d5b51a59f1152c1932ba0b4197811d967e763201b9cc20": [
+   "net/donila/friend/item/ModItems$Wand",
+   840
+  ],
+  "6511bb813ec12c5dc4b6c266c12beb1ce2209219d081d4d6180a451f343d69eb": [
+   "net/donila/friend/item/ModItems$Wand",
+   841
+  ],
+  "edb416fcfa78e4083680f7d3057db496d4b2b2159c80d1934276eac256b8bc44": [
+   "net/donila/friend/item/ModItems$Wand",
+   842
+  ],
+  "abe8d7539abf23f07c378ea5ee8a8ac30aa719506d6659e7ff463681bb8bdaca": [
+   "net/donila/friend/item/ModItems$Wand",
+   843
+  ],
+  "844de1be72dc06b186543d276cdb44d97dd6c15fd6f3041aa9b7229d381fce3b": [
+   "net/donila/friend/item/ModItems$Wand",
+   844
+  ],
+  "2910bc838dff8eccb9f2df8526570996ec4520b16546d7e07734a475541af6d5": [
+   "net/donila/friend/item/ModItems$Wand",
+   810
+  ],
+  "95b9b41af18ef3a4b49685108f881079188d8316d050c901b273dffc91d782b5": [
+   "net/donila/friend/item/ModItems$Wand",
+   811
+  ],
+  "44530619e94bf3ba140dcecaa03077c2679b0398caf50e4403650271b97f8207": [
+   "net/donila/friend/item/ModItems$Wand",
+   812
+  ]
+ },
+ "net/donila/friend/item/Recorder": {
+  "f43694f16d5d769b96d2440ffc9a1a61d35078f98fef53a9d78dd16e7ff38373": [
+   "net/donila/friend/item/Recorder",
+   128
+  ],
+  "b4949cac01b89ebafc66536188cbf3563f8e0cb9e90e636afa1876890bf550f6": [
+   "net/donila/friend/item/Recorder",
+   129
+  ]
+ },
+ "net/donila/friend/item/Stamp": {
+  "026b56e185528f02cf9d65fb8ed1fc621bac65b020c0847d32f40372bc87f560": [
+   "net/donila/friend/item/Stamp",
+   632
+  ],
+  "a7bc5b299a0426da111847b8d85efc6b86116482dc85b0430341e0cfc5f587c7": [
+   "net/donila/friend/item/Stamp",
+   633
+  ],
+  "93fb2187d8fbb2f87b873b08a179656a3d5ad7699de5ae6d9139f2655eabe72a": [
+   "net/donila/friend/item/Stamp",
+   634
+  ],
+  "6f94cc4946422b4fe4c4942c1d12981f733308b96eeb1b7c2e117e138950ee75": [
+   "net/donila/friend/item/Stamp",
+   635
+  ],
+  "4f9fd4843e874797764029c8e3cdab9ee561ade425ddec07c019925bcc68adfd": [
+   "net/donila/friend/item/Stamp",
+   636
+  ],
+  "bb26a5f9d6d01401c7320df464a11b0243f55170c3e793f91a5a1ecdf4eb11dd": [
+   "net/donila/friend/item/Stamp",
+   637
+  ],
+  "8609c18bee6cca635d64e9f91acf655acbe5d57a7f89777e1ed78554042b4e31": [
+   "net/donila/friend/item/Stamp",
+   638
+  ],
+  "bfd4997843b2108aef42fa5f6486d911b8b6c6d6ce03915223f3334cca1bc024": [
+   "net/donila/friend/item/Stamp",
+   641
+  ],
+  "93600e5b6f15e2e29fdc2125d94d909dd550b9550290ff8fd3cb5f3e47d05072": [
+   "net/donila/friend/item/Stamp",
+   639
+  ],
+  "88e6ac3d5cc4f78ede8e08237ab9fdff9e7364658fc2d771d08b95647f217736": [
+   "net/donila/friend/item/Stamp",
+   640
+  ],
+  "564b3ac6bbfd08bc5423c5117316b5b12ee6ff9c765bcb26373018e58a48916c": [
+   "net/donila/friend/item/Stamp",
+   642
+  ]
+ },
+ "net/donila/friend/item/КиркаХозяйки": {
+  "1031fb5843725ef1113938974067428fe0aee66f4ab866110abb854eab5b20a5": [
+   "net/donila/friend/item/КиркаХозяйки",
+   204
+  ],
+  "7a1c5b85509ef31d9571e903fc851037f8c7e4a33bdd1c41458d02e5bcd94f37": [
+   "net/donila/friend/item/КиркаХозяйки",
+   205
+  ]
+ },
+ "net/donila/friend/mind/Llm": {
+  "418c0d9fdb87417861251950d0e1dd8ac2c02d781e6f29d7ae17dc276b2e5c08": [
+   "net/donila/friend/mind/Llm",
+   430
+  ],
+  "0619192f83e7ebab09fb43959355e51ff94574d21e0469040a6cd087f0d5bf1c": [
+   "net/donila/friend/mind/Llm",
+   431
+  ],
+  "bf7b852ae7ce0681adcffb5188956bc4412a89c9a587fd0962bfb6fbcd0bf771": [
+   "net/donila/friend/mind/Llm",
+   432
+  ],
+  "7224235733903efe12222434efc8af8146cd7ad320b00e8a9fdcd3cfb593b0ac": [
+   "net/donila/friend/mind/Llm",
+   433
+  ],
+  "0b5781e580a7ca77d6da717cdcfcd86bb1a5dadb70a58c9936edf6ed2671995d": [
+   "net/donila/friend/mind/Llm",
+   434
+  ]
+ },
+ "net/donila/friend/mind/Prompt": {
+  "ecb75666e0727e33e5adab7c27a49d07b6d477094ef46c3f21d9d5f12f333851": [
+   "net/donila/friend/mind/Prompt",
+   89
+  ],
+  "f0a87e77a4cb56689eea3d28632bfa864bb3f68d89ea837f3497f0892188ca9d": [
+   "net/donila/friend/mind/Prompt",
+   90
+  ],
+  "f755da1861183516bd3cfdd498c79d1fac8fa5cc0af07fcda8efd26b69ca4ae5": [
+   "net/donila/friend/mind/Prompt",
+   91
+  ],
+  "9243b31019ac61ee4d5a21ec88c0b5021b648ccd43ffe34d5beea313eafa9a57": [
+   "net/donila/friend/mind/Prompt",
+   92
+  ],
+  "a66588d998d0ef5c002f6ce72d9f75f1f0c69c637c118fa1ca05904a2154653e": [
+   "net/donila/friend/mind/Prompt",
+   93
+  ],
+  "da1bbdfdfb5c896738b76ebf7ed55eebec6a3a33b77b056d2d4836dfcb1956ac": [
+   "net/donila/friend/mind/Prompt",
+   94
+  ],
+  "a99cdfd31290d308b8fd769ec27d62e17a05c68d4fab247854a73ddaa0b0dc2f": [
+   "net/donila/friend/mind/Prompt",
+   95
+  ],
+  "df9185ccef072cdeb58ba07da02a98d55bed928b0a8879d94f680476ce90e218": [
+   "net/donila/friend/mind/Prompt",
+   96
+  ]
+ },
+ "net/donila/friend/mind/Transcript": {
+  "088fd213574d8222d8f91238acf9b218842f4e187d1745b36322d4a3ba422fb8": [
+   "net/donila/friend/mind/Transcript",
+   255
+  ],
+  "e95a6d3d7c01ef89e1b91e3a359ac9386b1b38f720c1ed4f3ea1790de53a5119": [
+   "net/donila/friend/mind/Transcript",
+   256
+  ],
+  "5b56552c2b46636a5c8912d7ad2a6f07d4977fcc9eb18e6cae14e51d11c9c5e9": [
+   "net/donila/friend/mind/Transcript",
+   257
+  ],
+  "89d9d95637f8ec6accce0d9b962150e8a7972285b2b3eaa788430b8b8a3d2fe8": [
+   "net/donila/friend/mind/Transcript",
+   258
+  ],
+  "eccda730580fa869aececa6a9fc7919a4b0416b1d7363b91c66f18d9ca5a7134": [
+   "net/donila/friend/mind/Transcript",
+   259
+  ],
+  "ac12258408d9c21e55d819d06a04310cb52abf65a5cf09549dad32c5400435d4": [
+   "net/donila/friend/mind/Transcript",
+   260
+  ]
+ },
+ "net/donila/friend/okno/ДелоСтрокой": {
+  "d91684a2927308b9aa7df65c22d04614750c5e14579f272f4cbc975150566966": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   223
+  ],
+  "5e83b49a507705d83603b1278cf98c24092d97701638d3eb916b32bd46a4ffa1": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   238
+  ],
+  "842c5ecd99bf5894ebaeacb2c682ee41dafc010fce4deda714e4c8a7b92d4b2c": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   245
+  ],
+  "e7851ec3c06b7c73d6a70d686fbf6e86b0c228ea093133d941ba1e0a08e211ed": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   252
+  ],
+  "aa6418349e436c68535170418ea5b19c32d2b58e0d82b77d212c9b2a4d3f70d4": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   259
+  ],
+  "b358dfff22cd862d642342d1c657e5513d157c435fc2e484c0bf2591d5134072": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   266
+  ],
+  "9c1773563a797190dffcf05a442bf2ff2844b903b41345853611d05493e9e49a": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   273
+  ],
+  "1cb4d2ecd1606c113cc48ae22c91d73dac4c292e66943c0f787e9abae38dadc4": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   277
+  ],
+  "933b275497fe7222c1451fd905263b4d2728911ec166a9f1529379ab1c54fdb9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   284
+  ],
+  "3d97d830b411fbd23b694d57ee2ece44e1d3982f142efd2250443a5c227f431c": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   291
+  ],
+  "aa39971cb93f93d2d13f0b8d2bc255f4ed3dad045d600bf57cf052c776c893e7": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   298
+  ],
+  "7b96fb7d8d6c74a632af294c8d2bfe13d21d24786011b02e6eb8bda2cec3f73f": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   305
+  ],
+  "c95aa3fa291f052f6d9d3ddb5326801dcc4972d6d9422cb125920f65242b619e": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   312
+  ],
+  "6172aa200225cb9cae3fe2a8f9d00d62e66ce06525733402aeb1f421e262ecd5": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   319
+  ],
+  "65666c6586ce722918e7ee5a0b1f9571a565d3ada7db42c5886d5bb141510187": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   325
+  ],
+  "c2e4f40d2ba46933f3c7a90c6fa41e016778fbcf979379489a6f7ca73d1b508a": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   329
+  ],
+  "d1e600a21dce3e8a17d4dee69e1c9afa7bc63863206e6d53e99bf7ec88479f42": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   333
+  ],
+  "286542051a133a3ff62501c19e4d6652dc929bcaac8908f05c69ef01ad94ee2f": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   337
+  ],
+  "425b3e5fc8f6a49535fddbaa042e615c585063f8bdf7f17662a8d8f96da68e5f": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   345
+  ],
+  "891c78c9b3bff8bfb0d148def758776da093fdc657a5a9695168305ab484dd85": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   352
+  ],
+  "6e7d09b28d1db675ccdcb2df20bde67564e2a36eec669aa9f4ceddc0d49b9d77": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   359
+  ],
+  "c2b8a2fd410b1183377f0088720eb1bf79fc9022e7eccd65317c920811bb3ef9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   366
+  ],
+  "717722e20447e924ef70947c9721571d664f5897b5e140a21e472bb3eb8f0e92": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   373
+  ],
+  "f2f5db173c45f39bf28c95e838d2ffffbeadbf0d47484cdfd0f484db41ce81ea": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   380
+  ],
+  "65f934743d25f434825fbaae16c95fedafef4ae4160664ca3d6741208f983eaa": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   387
+  ],
+  "17788a4134b3b2dba696740d3aac4db186612bc8bb70dac24589047b005dca7d": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   394
+  ],
+  "1e8a8e9a1abca9733845c958a83abf6b2f0dd6f9d06e3a87e1bd2bfebcd924a8": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   398
+  ],
+  "c94e346d33a1132536e60b9260b10d6ba3c41cca60267059cefac948c503e2f9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   407
+  ],
+  "1b4b8298a539dc981fbdc3e0222fcba473c3991c28f2321d6532eeb90dcbec86": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   414
+  ],
+  "56797b32056e06fece7985ca7757999921d3acf4a932b089bc3f83b546514338": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   421
+  ],
+  "e3c6e06305ac2687e4085cd8a473c89ff49df2534ea2b833d341e0cdc68890cc": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   428
+  ],
+  "c16bad767b0093a467425757544abaf6b8b2519d5ffb6f92d12f04d96b4a7d95": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   435
+  ],
+  "87dbea16218cfe8237ca987cb1a0a410423c124671f6f919477e9a07595cd7a7": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   439
+  ],
+  "00437cf5d12e2fa909be3d37e64eb81010615bb4773e731cf813f89f3d5e5633": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   443
+  ],
+  "d52d2eef603616d68958d80a608d5c503c734a3fc056f3fbab5f013ec3933df3": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   447
+  ],
+  "8427492cd31f6e05b32acd89fedb2a220bedbdd882468689fb03879ae28aea4b": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   454
+  ],
+  "58a076e7ce6f4003c20f10672b8ddeb9348edf148010c137fcb88588c7c578cb": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   458
+  ],
+  "5d5432d9713366770d885b81b04d93a427f11e99a5aa7467afd41880b0d3f505": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   462
+  ],
+  "da6175b063e2b17ecb63160451394dbebeeb6a3b75c0a3e9efb9d84ea48416d9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   466
+  ],
+  "0327480a02842fe53d6c8e231e5678a2e1ac5fe375fb722f4e64237279c47854": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   473
+  ],
+  "b182a9b83685b16f941816a56df79dcb2fddda1dd3fce716133b8afb0cf4af01": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   477
+  ],
+  "893364f615aff0a9dde21f63e14921e5f4fdb2dbaddeaf888afcd244eadd3f3c": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   481
+  ],
+  "a8c84de824b4c1a6f901e4ab889d85dd788280e385a0855b8cc5a5de15766835": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   485
+  ],
+  "9f3b02625b6cc8d2eb508b0f4f696040c0994701a8523200dd3b88ad841d60e3": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   489
+  ],
+  "ad7b759a1a93c8bcdfb76752b6617b2ddcc49f7a294f443ff2b4ca8dcbc671c4": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   493
+  ],
+  "5d1a8666e8484a827690c06a22201fb3251a03b64873570b09983eb284b9e550": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   497
+  ],
+  "115da642364113426afbaf50c38c6cbce997ec5b95c9c03335ae20fe3854705c": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   504
+  ],
+  "e9705ef2394e566e0fcdc7d062a127fef601e7e0a57b56f2017b9923c61741f0": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   511
+  ],
+  "81af819418cc44ec3d71f96de211679bcfcc970fd3b5b24a813b1bcbbe8e8a26": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   515
+  ],
+  "be038d947ca4a4d18d3f1471aef9ab1bb3df2c6aec3937b33df39ae0cc38c5df": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   519
+  ],
+  "2809694a4a2f18d84a9a24e42fda49fec56638b4abcdbdb8c885dd430bda38f7": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   523
+  ],
+  "d2041c36ef975dc1c834471839d070b6b9e85d76c20214e01105825ec794b8fc": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   527
+  ],
+  "72ec16b38ce600d6aa2c0a795aa40477bef0312e66f37b89731ae2376d200d34": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   534
+  ],
+  "94e08ad6ac903f1e197bf3a073ab5151ea3bf0aaeda0500248f68159ad9ee72b": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   541
+  ],
+  "58feaeee86eea176bd9e0a267e15f0eac80a3a347c4f7853b6e93d758289b8be": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   548
+  ],
+  "ae01a63c30673646219d7a26a9c2a1e2a6d3cc95c0e490aba6ffb3f233974349": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   555
+  ],
+  "b164b6856ab2285d7c913346449377b9df1f8a011dc2cc03d3f22fd5755df88b": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   559
+  ],
+  "fb37039bafa9e6e286328e3f34d2587ad5241f21e21bbb2e2a9c14c58b7f7cd3": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   563
+  ],
+  "c1e523c01df3430de56f25ef14f5ce2b97c934a161ca8caaec53ded48c085013": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   567
+  ],
+  "8d58a99d2c01aa8b14e8c2acbfdd44b25e8722ab4f711170167047dca71f3ed9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   574
+  ],
+  "dd16d0b41def0748be6ac949c1cccbe87aedfc329058906157661cd4b0b881c9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   578
+  ],
+  "f08c3f83a03aa1b9478286baf49a076bedc32b6d362a3fa3bf2f7a7e8b94b648": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   582
+  ],
+  "d58a76fef3dd9a2e2e00281ebc6d45741aa91aa6989069dd8bcdb6e0f63b1b9e": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   586
+  ],
+  "8689fba8a8a33ecb4ceae4e8e318f3cf61e520ffc9a6889d61ae573e1ab52c5e": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   590
+  ],
+  "54d8071c862a4f490cdede62214d27c450ca9af2682ca4c67067a655ea0da8db": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   597
+  ],
+  "74087937cc9e003ed25d49a441a056f92477758c73ff4637693e3988b7dc4105": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   601
+  ],
+  "19a881b8165d254c443c6c9ea439100f38e2ef4b5c13644b316c55d00b1bcd30": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   609
+  ],
+  "408e2c04fdbbf1043b6718a9a5e4b66dca2c6b3144c00cc6de92138a8d06f6b9": [
+   "net/donila/friend/okno/ДелоСтрокой",
+   619
+  ]
+ },
+ "net/donila/friend/okno/ОкноБориСервер": {
+  "8a94f91718a6e5e6a33fed56b5f70201e41921595be0202b051416cf00ee4670": [
+   "net/donila/friend/okno/ОкноБориСервер",
+   268
+  ],
+  "72f5b2374f9f8b1b6d52374fbef7c164564bf1363c347ae2c964449e80662183": [
+   "net/donila/friend/okno/ОкноБориСервер",
+   293
+  ]
+ },
+ "net/donila/friend/perception/Descriptions": {
+  "30c3f5f1f87b22cb3617b994e5ba1ec90da086021fcce1efb45899a60e79813d": [
+   "net/donila/friend/perception/Descriptions",
+   155
+  ],
+  "c7dde66b994a00145ab6ee415ad3ab87f76625a17c1de31cc42c1c25c4838b13": [
+   "net/donila/friend/perception/Descriptions",
+   156
+  ],
+  "9d2a16c6d54838d178f750744b34027b2c2f5c7f5389853a1979bb1afdd19964": [
+   "net/donila/friend/perception/Descriptions",
+   157
+  ],
+  "4d51dd8e57fcb4b1bf02e87b78fb300c1eec950dea51239c6d7c67845657abcc": [
+   "net/donila/friend/perception/Descriptions",
+   158
+  ],
+  "de1246bab0efe0971a71c50e3418ad83fcec0bb5458557f14c2c3fec4bd4061b": [
+   "net/donila/friend/perception/Descriptions",
+   159
+  ],
+  "c846a2b3c83160b5fd7780f6a525b0081c7f908baacfa5462b7d47de8137186c": [
+   "net/donila/friend/perception/Descriptions",
+   160
+  ],
+  "942de108fe0ac9e4403dc998220932f3ad92ec0fc65091554c9779decb4f7542": [
+   "net/donila/friend/perception/Descriptions",
+   161
+  ],
+  "0b7cbf28d64eea43b036453d80c219d619401874ee38239fcd1cbd20337c6bb0": [
+   "net/donila/friend/perception/Descriptions",
+   162
+  ],
+  "9e9d217244eb52f4ca220c26ad6693a397538c8bb3e98d9e88265a91a66019d3": [
+   "net/donila/friend/perception/Descriptions",
+   163
+  ],
+  "60b7d8565ec00342c306c1b72a205fb63abbdb80a131a645223905a1050a8559": [
+   "net/donila/friend/perception/Descriptions",
+   164
+  ],
+  "811957bee3bed935a56eef55273d2a28e83aa28dceea5694fc8852bcfce17c30": [
+   "net/donila/friend/perception/Descriptions",
+   165
+  ],
+  "b41097e3b6ac2516200fb9ad6b25973c0354e99798176f35a68e69702fe317c4": [
+   "net/donila/friend/perception/Descriptions",
+   166
+  ],
+  "be9742c4661d3d12598927179490c8cdae1514456fa8ff6607b6d02050cebe64": [
+   "net/donila/friend/perception/Descriptions",
+   167
+  ],
+  "4f1aa344dcfcb1a1aa7ae6da4c4a417ed0f44dff6d0ff7bdd0fc86f0cb4f62bf": [
+   "net/donila/friend/perception/Descriptions",
+   168
+  ],
+  "6c348ab4bf4d55bd1a434769174abfcf0d68c6e27479e03c93f5cd554ea73d3f": [
+   "net/donila/friend/perception/Descriptions",
+   169
+  ],
+  "cb7c346242ea332ee74d8db7c080eebfbb5c8d0539fbb404170bccc28c830799": [
+   "net/donila/friend/perception/Descriptions",
+   170
+  ],
+  "6577b4c40364fa46b81167422be6b80d7773903324f4cbc6a5d762752b2fe061": [
+   "net/donila/friend/perception/Descriptions",
+   171
+  ],
+  "41a49fde3c3d9dd7da61fd41e69d724ab504cc068d0b4ed5920b51d4b50630d0": [
+   "net/donila/friend/perception/Descriptions",
+   172
+  ],
+  "da9312894042f23c9630903d1d46662ee99e820e1bab18c46fcd095171cdbd55": [
+   "net/donila/friend/perception/Descriptions",
+   173
+  ],
+  "49984ffd112ebc96f1320c2f95f30ed28b95124ccfe7dca521dc44ecb3d0b0d0": [
+   "net/donila/friend/perception/Descriptions",
+   174
+  ]
+ },
+ "net/donila/friend/talk/Talk": {
+  "8710cee9722d0ae2a868f7a7e22255340d3b508dfbcc7b5edf1e6017d7a8f812": [
+   "net/donila/friend/talk/Talk",
+   712
+  ],
+  "fc63785ced1942bba162f32c9898ee77873e2a1f08b33c2a988bbc7b21b140fb": [
+   "net/donila/friend/talk/Talk",
+   713
+  ],
+  "0692e4e09f02acd4ee0efeb04975e77b17f7b4c88726df9f234711c0d35fa695": [
+   "net/donila/friend/talk/Talk",
+   714
+  ],
+  "ee6d1047022c2cb623886012d49bf718f435ba618ab3206007ef8228916fc4b9": [
+   "net/donila/friend/talk/Talk",
+   715
+  ],
+  "450877a7a03c248df6d57433f4c46becec262c00a0eab674f98b976256fce5f8": [
+   "net/donila/friend/talk/Talk",
+   716
+  ],
+  "35701bb50d1b3cbe8b7abf121a3a6beb57db0d107953e3565547d570ddddc8f0": [
+   "net/donila/friend/talk/Talk",
+   717
+  ],
+  "093e91c083f9a221abfe94de7dbcb93f34fe17086d36e597a5cd94c5fab77d04": [
+   "net/donila/friend/talk/Talk",
+   718
+  ],
+  "4b43052c7321d94db18ab55d8e1953964a1a0367c578c292a91fd3d217aae68c": [
+   "net/donila/friend/talk/Talk",
+   719
+  ],
+  "defbb06a6f3be4b84464c46883e4fa7a72b365ac38dadfb0e59cb5fa67d455f5": [
+   "net/donila/friend/talk/Talk",
+   720
+  ],
+  "91692de285929c2947abbecd1cf15b8fc5363408e231886ed75e5e3d0eb78fb2": [
+   "net/donila/friend/talk/Talk",
+   721
+  ],
+  "cc3f70ba79bd9cbd8d18f3ed4b49521677df981ad2ed899beb722d5c8276fcac": [
+   "net/donila/friend/talk/Talk",
+   722
+  ],
+  "0357272a553038f2cae00f1d10012dbe0edc5b24725408848dd89cc871d2b670": [
+   "net/donila/friend/talk/Talk",
+   723
+  ],
+  "6eadbf258ea700cb7b169bc3d0e1406573faba17f33a6ebcb4f0ae80869d789c": [
+   "net/donila/friend/talk/Talk",
+   724
+  ],
+  "0725117d4a4a575a8e7fc4134e8e1287e93794a66146601d59e508e25d2c3cee": [
+   "net/donila/friend/talk/Talk",
+   725
+  ],
+  "e08bb46d3cf12d30dc8f65540faee59d305db71f340b8cfb58fdfdeb7285c108": [
+   "net/donila/friend/talk/Talk",
+   726
+  ],
+  "5dc55ab9e85092ad28956cab1d2689bcd90d8069d1571027ed05ef033938a916": [
+   "net/donila/friend/talk/Talk",
+   727
+  ]
+ },
+ "net/donila/friend/talk/TalkCommand": {
+  "0c8701685107dad096599e515115c276f2353ee67b8e89abe77dec97299c2d51": [
+   "net/donila/friend/talk/TalkCommand",
+   328
+  ],
+  "19e71719c421a96bb61162527bef79c2790aa914528df319519f6286439cf393": [
+   "net/donila/friend/talk/TalkCommand",
+   329
+  ],
+  "c15b1593e54f1674bb7347cb5dfe065b15d864ba4e83f3db73b7d53b7de74ebc": [
+   "net/donila/friend/talk/TalkCommand",
+   330
+  ]
+ },
+ "net/donila/friend/task/ДеревянныеВещи": {
+  "2e15f93f469a47862a8d5dcf7fb7b46d474f5f8cd1cdb1e72f5e4cd1cd4821b6": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   264
+  ],
+  "bd56f3b8cb3f046f8da43ed47cca3969c7aefb41280753f72961772494b2ffd9": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   265
+  ],
+  "5ae0eb4b9c3581aca0db526ba18b895ddcedeace4945ce511900b8dfc406f4c9": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   266
+  ],
+  "ab9e08ea334e1d0d5ba93d9d2eace805d76e6e1d76113cfd183015fe0fe3cf0d": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   267
+  ],
+  "36df3ab1a819621da7d5527eb755d8f5d0fd5a0af6a92f5792e7c1ee9fa9a40f": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   268
+  ],
+  "f8a182e1528acdd0483f93268e5b52bab788e39e59160d8d1356468ffb065c47": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   269
+  ],
+  "4dce533b8e05fb7ca2188bdd987f86bdeae344e55fc6b32c0e70d7c2a5753941": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   270
+  ],
+  "355119c30ef4e4cd4acd3f74d1745c12c86e4ca044131132a73f48927e374f89": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   271
+  ],
+  "9e18c7f30c541536383b9d4f0049a61369f8ac77f4a60689475e09c3b2cde688": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   272
+  ],
+  "e60671fd2b3b1a13aeb7095a464987a375dee94fd7917285ac58739637731a89": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   273
+  ],
+  "fa98b2bdddfb260c40e396d817161699cfa8f4e0274bc9833c67b0485ede6b38": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   274
+  ],
+  "e1549e8f944a37e96f6f3e0aa8af933b7e2e3ac52ded4440a5398312ad966a41": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   275
+  ],
+  "51dab307a9a52f5003f39870b975c2261841bbb5a77a4f78c6fb62494c4dfeda": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   276
+  ],
+  "d1d253e9a41f4e53ba6f9aae96b05d1a0c36bcaf82303604873acd2d6103e787": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   277
+  ],
+  "a7b9f561343f27fe78a81f2df425bd9554e1230e24b11f6f1ff1287284b5e321": [
+   "net/donila/friend/task/ДеревянныеВещи$Вещь",
+   278
+  ]
+ },
+ "net/donila/friend/task/ЖелезныеВещи": {
+  "f5ed538d6d1a639842ca5073d986186fb966656147fc1443413ef9186934c4bf": [
+   "net/donila/friend/task/ЖелезныеВещи$Доспех",
+   169
+  ],
+  "d64cafcaddde5c77a702d5e20b49edca6c3d5afbe2aeaed5b925e533aff2c5bb": [
+   "net/donila/friend/task/ЖелезныеВещи$Доспех",
+   170
+  ],
+  "b904bb9c6ddae8ad078f114fe5d4efd31e640a5ea942749e7b7ae1a4c26057da": [
+   "net/donila/friend/task/ЖелезныеВещи$Доспех",
+   171
+  ],
+  "24a81d9dc30f1f6817458d3412a6a251eeee89ea638bb3e79ddb783e6f1158d4": [
+   "net/donila/friend/task/ЖелезныеВещи$Доспех",
+   172
+  ]
+ },
+ "net/donila/friend/task/Кирка": {
+  "ab9e08ea334e1d0d5ba93d9d2eace805d76e6e1d76113cfd183015fe0fe3cf0d": [
+   "net/donila/friend/task/Кирка",
+   1962
+  ],
+  "36df3ab1a819621da7d5527eb755d8f5d0fd5a0af6a92f5792e7c1ee9fa9a40f": [
+   "net/donila/friend/task/Кирка",
+   1963
+  ],
+  "f8a182e1528acdd0483f93268e5b52bab788e39e59160d8d1356468ffb065c47": [
+   "net/donila/friend/task/Кирка",
+   1964
+  ],
+  "8b8331a5daa47536ac2b521f7c403f6959cd7cee05989861dc2691c09bf8c894": [
+   "net/donila/friend/task/Кирка",
+   1965
+  ],
+  "db291d75abc8909c818557b1faa2e34b540ac69acc3c6c6f0d9936677926983f": [
+   "net/donila/friend/task/Кирка",
+   1966
+  ],
+  "2bad8c248d83ce9132a752a1d63c979ea1cc7451f8fa54d42fad218d5de7220b": [
+   "net/donila/friend/task/Кирка",
+   1967
+  ]
+ },
+ "net/donila/friend/task/ПодЗемлёй": {
+  "1218bf999d9dbeb7c17bf1d814dfb72a911006313e294c911ee41958353044c1": [
+   "net/donila/friend/task/ПодЗемлёй$Руда",
+   128
+  ],
+  "8c68d7e452c03053f8bbf089438515a78b3ddaa3bf84836ac28ce48a435bace9": [
+   "net/donila/friend/task/ПодЗемлёй$Руда",
+   135
+  ]
+ },
+ "net/donila/friend/wheel/Wheel": {
+  "3ab8140b11492d84bc4ddee6254f60f491acde27cba8bf6169a7bd510f641a0b": [
+   "net/donila/friend/wheel/Wheel",
+   77
+  ],
+  "1f6bd9be29a563943689af7cdc109906f9a1b9348aea4e0d71c2a70d244c94cd": [
+   "net/donila/friend/wheel/Wheel",
+   90
+  ],
+  "4641dc3cdd0d8f14b99b880c2132f34488b8195db34507141550ed849cf7b6dd": [
+   "net/donila/friend/wheel/Wheel",
+   129
+  ],
+  "4470027d9b5fd189d6ddb565dc081f5e6d682f399b7e9186ff17cc2aef5da389": [
+   "net/donila/friend/wheel/Wheel",
+   132
+  ],
+  "f7681dc65b48a1c7bda898b863d04b34499ef9c6a38df675980e422019a21b3c": [
+   "net/donila/friend/wheel/Wheel",
+   135
+  ],
+  "7947cf0ce87b1e6e5a67468ac22a8c1af7aecc680e10093560a594e4f7e5fccb": [
+   "net/donila/friend/wheel/Wheel",
+   139
+  ],
+  "86ffdfe5d460ca4556daeb2ed3b497720c9390c634cc4b671eba47c5728251df": [
+   "net/donila/friend/wheel/Wheel",
+   142
+  ],
+  "cd62374694831c78cd764d6bb4742c5c0aa85c7d93e71ceb105a772ae2587d40": [
+   "net/donila/friend/wheel/Wheel",
+   145
+  ],
+  "38d2a6fc94240babc12886aec5bfe91eec9854e679e1093ab3ff1288d897f13f": [
+   "net/donila/friend/wheel/Wheel",
+   157
+  ],
+  "013bc761e19606f6466010de42a6ced5f5a4f6aa95a1f993dffc18715a9fd416": [
+   "net/donila/friend/wheel/Wheel",
+   362
+  ],
+  "90ab20d635827e4b40a7f8670b2b898004a0ce81ea43d88a284f54f5c8583d9a": [
+   "net/donila/friend/wheel/Wheel",
+   367
+  ],
+  "15ebff02384b09f176055c7a3b9ee7de8cd572147d00a29f950070b6c458a1bc": [
+   "net/donila/friend/wheel/Wheel",
+   369
+  ],
+  "d99545142e2285d530fd38815a68de7780e8228ffdcfcead496fd5d71a40e7ac": [
+   "net/donila/friend/wheel/Wheel",
+   371
+  ],
+  "92a4c77a8a448de6de20ecbb9bfd87a9ed92092957d221d5675eb97456880a57": [
+   "net/donila/friend/wheel/Wheel",
+   379
+  ],
+  "d7b2fbe81623143061688995ac32528c398133a2e03d83c0baa0a19ab38cb4dd": [
+   "net/donila/friend/wheel/Wheel",
+   422
+  ],
+  "2594c5c67872079a937baebb4a45f7c288346ba84eddd073b7c1d6ba039ccf54": [
+   "net/donila/friend/wheel/Wheel",
+   424
+  ],
+  "068432dd7cb6d15cb727945afb958227d53880edf0917c7b7b158d9a73764932": [
+   "net/donila/friend/wheel/Wheel",
+   426
+  ],
+  "ae838f304d96a27c37ca99c3fd866141db592003d4c980aa67e8aaf42f4224f7": [
+   "net/donila/friend/wheel/Wheel",
+   428
+  ],
+  "1eca7766672c2db0188a42d60a22ab23e484d6dccb3bb2301f53b1c4edfba646": [
+   "net/donila/friend/wheel/Wheel",
+   446
+  ],
+  "c1821d01da6bfef9bfa6877df79a78a06f22d2b1e02c38c223fe1464164beadf": [
+   "net/donila/friend/wheel/Wheel",
+   448
+  ],
+  "be2134d9bb7b07bba63a9f628ab41fba3d2ed9f9c78bb12900353ef95550aac3": [
+   "net/donila/friend/wheel/Wheel",
+   454
+  ],
+  "e1ca6e5302eedee94b75df22ad94eba8a475cd1bb9470bca85cce0a640ae38a9": [
+   "net/donila/friend/wheel/Wheel",
+   456
+  ],
+  "d0668704161d7bf5dcae0755cf7e07bd1161089965fa963c7263fcaa429f1449": [
+   "net/donila/friend/wheel/Wheel",
+   467
+  ],
+  "46b10dd05d82b696d04a1da17603d6e6881b7c86ea98a78e029f8baece1a8832": [
+   "net/donila/friend/wheel/Wheel",
+   475
+  ],
+  "75e1f67f1cc01cf10551838a64b19e798d81439d2a6cc5b5cecc198f13f32645": [
+   "net/donila/friend/wheel/Wheel",
+   485
+  ],
+  "336c77651b1a9b3fd0ad2394f31c09fc2adf41c5c9fb2ea2c64e24c4b0e77b9e": [
+   "net/donila/friend/wheel/Wheel",
+   487
+  ],
+  "ee06577c2f270460c50f13675a1f830b74b34f016567a2036d7315617410eddd": [
+   "net/donila/friend/wheel/Wheel",
+   489
+  ],
+  "0757dd6b49edc2dd6e2be8988968072cd52f4e37e4e83744c1ad85d5ebb694b9": [
+   "net/donila/friend/wheel/Wheel",
+   491
+  ],
+  "43e5ab70f691a6a6391be1da21bc18c31c04892ceb19fde88e44ad50c5ec9052": [
+   "net/donila/friend/wheel/Wheel",
+   496
+  ],
+  "ab9cf6aa7dd6fe3f8c86b439f1870cda47dfaf4d59b34c849dfe65492e024cf5": [
+   "net/donila/friend/wheel/Wheel",
+   524
+  ],
+  "b3bfc43c128860d8e0ab587af6280bd15d09395ba541e5d09d6386d8c76f3b6b": [
+   "net/donila/friend/wheel/Wheel",
+   526
+  ],
+  "98865d1c882b456931ca7e93cba26cb74b520b311d68dc8b134c54b306b8a27d": [
+   "net/donila/friend/wheel/Wheel",
+   544
+  ],
+  "523a4be222ff176f3ecd84ab8631ec25cf3fb93d50a08d21214fb363aecae298": [
+   "net/donila/friend/wheel/Wheel",
+   546
+  ],
+  "adbca4923485a1222a294ab0dda3fe36fad517e8a018c88645671abca6461af6": [
+   "net/donila/friend/wheel/Wheel",
+   558
+  ],
+  "7ea631ac351496c0e5a71b331ff1f9814ca6a2ede981ee3311924762f7540f2e": [
+   "net/donila/friend/wheel/Wheel",
+   602
+  ],
+  "da8ac550afcc9e6c83e14072cfeb51c256b625ccb47d9d4b7c57d51272f6ceec": [
+   "net/donila/friend/wheel/Wheel",
+   607
+  ],
+  "32507c6f3095c9a4624b8afd7a7b82816a7bef4f25f236f6bbfce629b1410450": [
+   "net/donila/friend/wheel/Wheel",
+   615
+  ],
+  "cde621dd21672fc7bcbebc076748d7a481c1cf3bceac9bb39909f6383430bc40": [
+   "net/donila/friend/wheel/Wheel",
+   617
+  ],
+  "4a0c9711dd2b2253b92aee06f53363fc27393e26f512067d07cd7c702f8cf444": [
+   "net/donila/friend/wheel/Wheel",
+   622
+  ],
+  "02fc2aaf61509beb7f3ffec98b24c23037cd197c070b582d0dac0ddc7adbeeab": [
+   "net/donila/friend/wheel/Wheel",
+   626
+  ],
+  "c97db394b3e9084173ea24d7d40efda4b59b88c916d82ca3840b78095b518c29": [
+   "net/donila/friend/wheel/Wheel",
+   628
+  ],
+  "5855caa82e7ab0dafce78348fb3e0b470cea0a199a951ae581e3dad9ab574873": [
+   "net/donila/friend/wheel/Wheel",
+   639
+  ],
+  "97b6c609291831f71e8f22188e1ebaa9b83117e898061f802af991b21b995941": [
+   "net/donila/friend/wheel/Wheel",
+   641
+  ],
+  "6b692a49263b50cb2d13eee6cb7fd6351b62d8f6340148ac9a58c8c6161e2199": [
+   "net/donila/friend/wheel/Wheel",
+   656
+  ],
+  "bdd97c6961cdd28a6f729b3f6a41fa0ffd4e23dff47489a73b1bb3b39cf6189f": [
+   "net/donila/friend/wheel/Wheel",
+   660
+  ],
+  "7a8136b2f12525ab3e88c552323e7e33b40c700f2e04181dd7f0c8a8bd5fb3d1": [
+   "net/donila/friend/wheel/Wheel",
+   712
+  ],
+  "3c5a9dba84e059849d1603ce372fdc625109304c9a6c8b04b3bf231c75e6e17a": [
+   "net/donila/friend/wheel/Wheel",
+   720
+  ],
+  "b347c1f3deb87dc14dd3cfcfe149a3c298f89a8826dcd4edf3eb3e598c0f1a45": [
+   "net/donila/friend/wheel/Wheel",
+   850
+  ],
+  "15b49384b70caee5b5bb281fa3f55d353dfb2e309b890cc1decef282ad611d66": [
+   "net/donila/friend/wheel/Wheel",
+   863
+  ],
+  "4fc53f4d17e324d2db8a96bd837bf02ed398de9cc3969725abf298e2bf08b22e": [
+   "net/donila/friend/wheel/Wheel",
+   865
+  ],
+  "bc14f25851de6d3206022f16f4854f62f40b48e892ca0d3dacc35894c9a8f671": [
+   "net/donila/friend/wheel/Wheel",
+   1074
+  ],
+  "999eab0759942151fe3f17ccdc2ca7965b238a24f914037956e1ba1bd63fe7ab": [
+   "net/donila/friend/wheel/Wheel",
+   1386
+  ],
+  "b2fe2483d217c89118d70bda0365a072a5244dc20cecb0bd13cb9fb181451d83": [
+   "net/donila/friend/wheel/Wheel",
+   1388
+  ],
+  "c2845a84b5397de20388e8425d682b81b63f894201710848f0f3945d96f7fccf": [
+   "net/donila/friend/wheel/Wheel",
+   1390
+  ],
+  "561cd20e6cb41f173f50bee923531f9cf01bbaacf1a0895986ee3f9fbae4e063": [
+   "net/donila/friend/wheel/Wheel",
+   1392
+  ],
+  "b0b8ba600b97cddca0fc528f7b503ba3e247b070c75dced5cf03c5fb30813b57": [
+   "net/donila/friend/wheel/Wheel",
+   1394
+  ],
+  "2bcc71b873d6b144657911b9820633b396e3b501e5211c5ee3f6441cb00d400a": [
+   "net/donila/friend/wheel/Wheel",
+   1396
+  ],
+  "146f480b8f97144d90a187f1a556ff8d530b8f91eae523e6acbd46a676360f77": [
+   "net/donila/friend/wheel/Wheel",
+   1398
+  ],
+  "973c72ec53473f84ef88ccaf07e67315343010f9539c6c3a11973eda9c94cf56": [
+   "net/donila/friend/wheel/Wheel",
+   1400
+  ],
+  "ef91f21b51a55819da263bb549e532427094abb486ba9076a1ae698287ab90ac": [
+   "net/donila/friend/wheel/Wheel",
+   1402
+  ],
+  "1ebcb8dcfc049a2d26984f1e4a264072105bb1f615c90abd2d234b5acc7b36c9": [
+   "net/donila/friend/wheel/Wheel",
+   1404
+  ],
+  "48fa460556a72e7e377c7b7063a1c8c9b803deedb6734f33954fdcccf0429a9e": [
+   "net/donila/friend/wheel/Wheel",
+   1406
+  ]
+ }
+}

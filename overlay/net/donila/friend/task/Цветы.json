@@ -1,0 +1,26 @@
+{
+ "before": "1166ae7bfc6b62b8aa2a3e3401e912dea0d72c9b6dd7c754a05a2464826add3e",
+ "after": "9af180938027840fd238daa3b0c5e6153b2ee8eac3253309f0e45330a88cfd00",
+ "edits": [
+  [
+   6719,
+   6719,
+   "Value"
+  ],
+  [
+   8245,
+   8412,
+   "OrEmpty(\"Цветы\");\n        CompoundTag о = ц.getCompoundOrEmpty(\"Особые\");\n        this.сказано = ц.getIntOr(\"Сказано\", 0);\n        this.фразаВ = ц.contains(\"ФразаВ\") ? ц.getLongOr(\"ФразаВ\", 0L"
+  ],
+  [
+   8498,
+   8508,
+   "keySet"
+  ],
+  [
+   8658,
+   8663,
+   "Or(ключ, 0"
+  ]
+ ]
+}

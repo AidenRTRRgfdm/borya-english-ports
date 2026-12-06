@@ -1,0 +1,116 @@
+{
+ "before": "30c139ee1b902014f3a59bfe42cb09134670b6e08b384ae8fe9e6e330d068d38",
+ "after": "7432d49718931304ceb6d1a39609704c6e187b08cc0489ecedd0e76dcc9d5076",
+ "edits": [
+  [
+   14572,
+   14631,
+   "net.minecraft.world.level.storage.ValueInput input) {\n        super.readAdditionalSaveData(input);\n        CompoundTag nbt = input.read(net.donila.friend.compat.LegacyTags.ROOT).orElseGet(CompoundTag::new"
+  ],
+  [
+   14770,
+   14778,
+   "Or(\"Режим\", false"
+  ],
+  [
+   14891,
+   14949,
+   "net.minecraft.world.level.storage.ValueOutput output) {\n        super.addAdditionalSaveData(output);\n        CompoundTag nbt = new CompoundTag("
+  ],
+  [
+   15055,
+   15055,
+   "        output.store(net.donila.friend.compat.LegacyTags.ROOT, nbt);\n"
+  ],
+  [
+   15978,
+   16015,
+   "one.merge(net.donila.friend.compat.GameData.writeStack(this.registryAccess(), stack)"
+  ],
+  [
+   16194,
+   16206,
+   "OrEmpty(\"Мешок\""
+  ],
+  [
+   16304,
+   16351,
+   "OrEmpty(i);\n            int slot = one.getByteOr(\"Место\", (byte)0"
+  ],
+  [
+   16430,
+   16445,
+   "net.donila.friend.compat.GameData.readStack"
+  ],
+  [
+   20652,
+   20652,
+   "()"
+  ],
+  [
+   20829,
+   20829,
+   "()"
+  ],
+  [
+   22684,
+   22684,
+   "()"
+  ],
+  [
+   32521,
+   32542,
+   "if (this.level() instanceof net.minecraft.server.level.ServerLevel dropLevel) this.spawnAtLocation(dropLevel, "
+  ],
+  [
+   32900,
+   32900,
+   "()"
+  ],
+  [
+   33641,
+   33770,
+   "sendOverlayMessage(Component.literal(\"[Ходок взял: \" + (now.isEmpty() ? \"ничего\" : now.getHoverName().getString()) + \"]\")"
+  ],
+  [
+   60192,
+   60255,
+   "sendOverlayMessage(Component.literal(\"[ходок] \" + text)"
+  ],
+  [
+   66119,
+   66119,
+   "()"
+  ],
+  [
+   68368,
+   68405,
+   "net.minecraft.server.level.ServerLevel serverLevel) {\n        super.customServerAiStep(serverLevel"
+  ],
+  [
+   110712,
+   110712,
+   "Approximate"
+  ],
+  [
+   133682,
+   133682,
+   "()"
+  ],
+  [
+   161482,
+   161492,
+   "needsSync"
+  ],
+  [
+   165021,
+   165097,
+   "Server(net.minecraft.server.level.ServerLevel serverLevel, DamageSource source, float amount) {\n        if (!this.level().isClientSide()"
+  ],
+  [
+   165814,
+   165815,
+   "Server(serverLevel, "
+  ]
+ ]
+}

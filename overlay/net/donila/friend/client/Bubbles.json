@@ -1,0 +1,26 @@
+{
+ "before": "75ffecc573e29e4727f0bf4af2bd1a1aaf4362f7e51059b8f35ac45c951bced6",
+ "after": "9f385f8509180dc84746c7d1c0f3e9939e709bad62cc2eb2974ecf053e6b8eab",
+ "edits": [
+  [
+   475,
+   491,
+   "SubmitNodeCollector;\nimport net.minecraft.client.renderer.state.level.CameraRenderStat"
+  ],
+  [
+   1278,
+   3052,
+   "CompanionRenderState state, PoseStack pose, SubmitNodeCollector nodes, CameraRenderState camera) {\n        if (state.isInvisible || state.distanceToCameraSq > 576 || state.speech == null || state.speech.isEmpty()) return;\n        Font font = Minecraft.getInstance().font;\n        List<FormattedCharSequence> lines = font.split(Component.literal(state.speech), 140);\n        int count = Math.min(3, lines.size());\n        pose.pushPose();\n        pose.translate(0.0F, state.boundingBoxHeight + 0.5F, 0.0F);\n        pose.mulPose(camera.orientation);\n        pose.scale(0.025F, -0.025F, 0.025F);\n        for (int i = 0; i < count; i++) {\n            FormattedCharSequence line = lines.get(i);\n            nodes.submitText(pose, -font.width(line) / 2.0F, (i-count)*9, line, true, DisplayMode.NORMAL, 15728880, -1, Integer.MIN_VALUE, 0);"
+  ],
+  [
+   3063,
+   3063,
+   "        pose.popPose();\n"
+  ],
+  [
+   3674,
+   3674,
+   "if (!\"spoken_english\".equals(облако.настроение())) "
+  ]
+ ]
+}

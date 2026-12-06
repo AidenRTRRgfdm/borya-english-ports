@@ -1,0 +1,16 @@
+{
+ "before": "4468b83f5d45a0f13bcffb39b5e0af980a1351208418b44375d353ca143c23c2",
+ "after": "d961e411f505d6e97aa8451b3f186d9fe59ab6d37bef3a1afebe87de6e3a4b57",
+ "edits": [
+  [
+   869,
+   882,
+   "net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ENTITY_TYPE, McFriend.id(\"lupoglazych\"))"
+  ],
+  [
+   1043,
+   1043,
+   "etId(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.ITEM, McFriend.id(\"gaze\"))).s"
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "before": "1e0916ede6bc8e9d6a3fa380979aa31240e954d79ed4b7ede2cee79b998db995",
+ "after": "1b864a81ba4083851c569c9140bb18c13db00710894b9a5ae5ab32e9062026a6",
+ "edits": [
+  [
+   5105,
+   5105,
+   "()"
+  ],
+  [
+   12115,
+   12165,
+   "((net.minecraft.server.level.ServerLevel)моб.level()).players().stream().filter(p -> условия.test((net.minecraft.server.level.ServerLevel)моб.level(), моб, p)).min(java.util.Comparator.comparingDouble(p -> p.distanceToSqr(x,y,z))).orElse(null"
+  ],
+  [
+   12586,
+   12642,
+   "бори.stream().filter(b -> условия.test((net.minecraft.server.level.ServerLevel)моб.level(), моб, b)).min(java.util.Comparator.comparingDouble(b -> b.distanceToSqr(x,y,z))).orElse(null"
+  ],
+  [
+   12888,
+   12891,
+   "entity"
+  ],
+  [
+   25848,
+   25851,
+   "entity"
+  ]
+ ]
+}

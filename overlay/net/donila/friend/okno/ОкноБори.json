@@ -1,0 +1,16 @@
+{
+ "before": "2e09b5fbedf8c4a752b82bb675fef7499d87593e393e3b1a5580c1d4ccbaa31d",
+ "after": "dd51a4e5fe580acdfc2b293269a9427283ebc345c53ee42e3522cbe3ba5e46f0",
+ "edits": [
+  [
+   760,
+   764,
+   "equipment.Equip"
+  ],
+  [
+   4232,
+   4310,
+   "pable в = stack.get(net.minecraft.core.component.DataComponents.EQUIPPABLE);\n            return в != null && в.s"
+  ]
+ ]
+}
