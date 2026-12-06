@@ -1,7 +1,12 @@
 {
  "before": "50a629672216d35901b10cfebb55d624100019b8cc76995f4651ec403f2b938e",
- "after": "0a22387fcda744e164ffd09e8d2f4c5d9225fd055725679c3b42651db4ac3abb",
+ "after": "e6454234d6c8062d493e6adb7643f62d5c0f3595112ecf28235f574b3a0e0c8b",
  "edits": [
+  [
+   3883,
+   3948,
+   "FightScreen.пикселейНаТочку(окно, 370, 244) / окно.getGuiScale("
+  ],
   [
    5710,
    5773,

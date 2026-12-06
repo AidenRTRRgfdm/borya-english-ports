@@ -1,7 +1,12 @@
 {
  "before": "b84f6fb3407221fe38af12b6c5e8f19d47d4875f5739d4c06672ba306b3f76d1",
- "after": "f482b9d24895eb8cecbc26084665c343a5149f9019b618ff1f15970e3618fc2f",
+ "after": "3236f19147512baa32e8a061e33f9fd6c37a1fa5743c355d6a39af0dac1c7b1b",
  "edits": [
+  [
+   3939,
+   3939,
+   "import net.donila.friend.wheel.WheelAsk;\n"
+  ],
   [
    5930,
    5938,
@@ -291,6 +296,11 @@
    72131,
    72273,
    "net.minecraft.server.level.ServerLevel serverLevel, DamageSource damageSource) {\n        return this.погиб && !damageSource.is(DamageTypeTags.BYPASSES_INVULNERABILITY) || super.isInvulnerableTo(serverLevel, "
+  ],
+  [
+   77234,
+   77261,
+   "if (hand != InteractionHand.MAIN_HAND || !player.getMainHandItem().isEmpty() || !player.getOffhandItem().isEmpty()) {\n            return InteractionResult.PASS;\n        }\n\n        if (player instanceof ServerPlayer serverPlayer) {\n            Wheel.открыть(serverPlayer, new WheelAsk(Long.MIN_VALUE));\n        }\n        return InteractionResult.SUCCE"
   ],
   [
    86293,

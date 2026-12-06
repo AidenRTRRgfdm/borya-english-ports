@@ -1,7 +1,27 @@
 {
  "before": "1a81727b66b092635a796ab4ea8f4e29e05f315a26a565089a87e044f76aa9d7",
- "after": "b96ae984bcd6de52e80c262b16f9cc360d20216f5821ebe327427c1022ea0580",
+ "after": "7f77dd0ec5be63339e7d0fee4d5260ae6f0764162b81b12e924c972a63775859",
  "edits": [
+  [
+   1765,
+   1813,
+   "donila.friend.client.McFriendClient;\nimport net.donila.friend.client.wheel.Wheel"
+  ],
+  [
+   6971,
+   6971,
+   "            return true;\n        } else if (WheelScreen.клавиша != null && WheelScreen.клавиша.matches(keyCode, scanCode)) {\n            if (this.shouldCloseOnEsc() && WheelScreen.можноОткрыть(this.minecraft)) {\n                McFriendClient.requestWheel(this.minecraft);\n            }\n"
+  ],
+  [
+   11531,
+   11531,
+   "(double)"
+  ],
+  [
+   11588,
+   12033,
+   "double guiX, double guiY) {\n        if (this.позади) return new double[]{-10000.0, -10000.0};\n        return new double[]{guiX / this.f, guiY / this.f"
+  ],
   [
    14510,
    17104,
@@ -11,6 +31,31 @@
    17319,
    17382,
    ""
+  ],
+  [
+   17493,
+   17493,
+   "mouseX, mouseY"
+  ],
+  [
+   20946,
+   20946,
+   "mouseX, mouseY"
+  ],
+  [
+   21451,
+   21496,
+   "String branch = null;\n                for (SkillsScreen.Место place : this.раскладка().места()) {\n                    String id = place.ветка().id();\n                    if (!this.скрыт(place) && this.надВеткой(place, this.наведение.get(id), мышь[0], мышь[1])) {\n                        branch = id;\n                        break;\n                    }\n                }\n                if (\"fight\".equals(branch"
+  ],
+  [
+   21747,
+   21787,
+   "\"mine\".equals(branch"
+  ],
+  [
+   22054,
+   22095,
+   "\"borya\".equals(branch"
   ],
   [
    56142,
@@ -30,7 +75,7 @@
   [
    57132,
    60252,
-   "var entity = свойБоря();\n        if(entity == null || L.K()*рост*this.s < 0.05) return;\n        int cx=L.cx(), feet=L.footY();\n        int size=Math.max(1,(int)(16*L.K()*рост));\n        int half=(int)(16*L.K())+1;\n        int top=(int)(38*L.K())+1;\n        InventoryScreen.renderEntityInInventoryFollowsMouse(g,cx-half,feet-top,cx+half,feet+2,size,0.0F,(float)(cx+взгляд.голова()),(float)(feet-top/2.0+взгляд.наклон()),entity);"
+   "var entity = this.свойБоря();\n        if (entity == null || L.K() * рост * this.s < 0.05) return;\n        double unit = L.K() * this.f;\n        double centerX = L.cx() * this.f;\n        double feetY = L.footY() * this.f;\n        int left = (int)Math.floor(centerX - 13.0 * unit);\n        int right = (int)Math.ceil(centerX + 13.0 * unit);\n        int top = (int)Math.floor(feetY - 37.0 * unit);\n        int bottom = (int)Math.ceil(feetY + 3.0 * unit);\n        float size = (float)(16.0 * unit * рост);\n        var state = this.minecraft.getEntityRenderDispatcher().getRenderer(entity).createRenderState(entity, 1.0F);\n        state.lightCoords = 15728880;\n        state.shadowPieces.clear();\n        state.outlineColor = 0;\n        // Native picture-in-picture bounds are in GUI coordinates. Anchor the feet at the skill ring's shadow.\n        var offset = new Vector3f(0.0F, (float)((feetY - (top + bottom) * 0.5) / size), 0.0F);\n        g.submitEntityRenderState(state, size, offset, new Quaternionf().rotationZ((float)Math.PI), new Quaternionf(), left, top, right, bottom);"
   ]
  ]
 }

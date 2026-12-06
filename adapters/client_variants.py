@@ -95,6 +95,8 @@ def transform(path, s, version):
             s=re.sub(r'(?:\brender(?=\(GuiGraphicsExtractor)|(?<=super\.)render(?=\()|(?<=родитель\.)render(?=\())','extractRenderState',s)
         graf = 'GuiGraphicsExtractor' if newer else 'GuiGraphics'
         s=re.sub(r'(public void (?:render|extractRenderState)\('+graf+r' (\w+), int \w+, int \w+, float \w+\) \{)',r'\1\n        GuiCanvas.begin(\2);',s)
+        if newer and short=='SkillsScreen.java':
+            s=s.replace('g.submitEntityRenderState(', 'g.entity(')
         if short=='GuiCanvas.java':
             s=s.replace('        var p = g.pose();','        return matrix(g.pose());\n    }\n    public static Matrix4f matrix(org.joml.Matrix3x2f p) {')
         s=legacy_drawing(s)
@@ -150,6 +152,12 @@ def transform(path, s, version):
         if short=='CompanionRenderState.java':
             s=re.sub(r'\(offhand.is\(ItemTags.SMALL_FLOWERS\) \|\| offhand.is\(ItemTags.TALL_FLOWERS\)\)|offhand.is\(net.minecraft.tags.TagKey.create\(net.minecraft.core.registries.Registries.ITEM,net.minecraft.resources.Identifier.withDefaultNamespace\("flowers"\)\)\)', 'offhand.getItem() instanceof net.minecraft.world.item.BlockItem flower && flower.getBlock() instanceof net.minecraft.world.level.block.FlowerBlock',s)
     if version=='26.3':
+        if in_gui:
+            # SDL reports its native button codes in MouseButtonEvent. Leave the event
+            # intact for vanilla widgets and compare custom controls to Minecraft's constants.
+            for old, name in ((0, 'LEFT'), (1, 'RIGHT')):
+                s = re.sub(r'\bbutton (==|!=) ' + str(old) + r'\b',
+                           r'button \1 com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_' + name, s)
         s=s.replace('event.scancode()', 'event.keycode()').replace('Type.KEYSYM', 'Type.KEYBOARD')
         for code,name in [(75,'K'),(72,'H'),(66,'B'),(82,'R'),(79,'O'),(295,'F6'),(296,'F7'),(297,'F8'),(298,'F9')]:
             s=s.replace('Type.KEYBOARD, '+str(code)+',', 'Type.KEYBOARD, com.mojang.blaze3d.platform.InputConstants.KEY_'+name+',')

@@ -1,11 +1,26 @@
 {
  "before": "4a40e348ef54a62f7accf044479ad9fc028a5ef5989264dc38defc60ff24624b",
- "after": "f995c0c486fbf3c08185dd102b424a51ffd8221d7d0c43f171e65d014e4b6e21",
+ "after": "a3d0cc2dd9824d9d935b52126b149a82e5de38ccdef70abbaf8a7bb87fb22647",
  "edits": [
+  [
+   1627,
+   1627,
+   "    public static void requestWheel(Minecraft client) {\n        if (client.player == null) return;\n        long target = client.hitResult instanceof BlockHitResult block\n            && block.getType() == net.minecraft.world.phys.HitResult.Type.BLOCK\n            ? block.getBlockPos().asLong() : Long.MIN_VALUE;\n        Platform.get().sendToServer(new WheelAsk(target));\n    }\n\n"
+  ],
   [
    1659,
    1659,
    "        Platform.get().client().registerEntityRenderer(net.donila.friend.extra.FunBorya.TYPE, FunBoryaRenderer::new);\n"
+  ],
+  [
+   3645,
+   3680,
+   "var screen = context.client().screen;\n            if (screen == null || screen instanceof SkillsScreen skills && skills.shouldCloseOnEsc()"
+  ],
+  [
+   7707,
+   8060,
+   "requestWheel(client"
   ]
  ]
 }

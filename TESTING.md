@@ -1,45 +1,33 @@
-# Gameplay checks for Borya English 1.2.0
+# Gameplay checks for Borya English 1.2.1
 
-The same release JAR was loaded into a fresh survival world and a second world shared through Essential 1.5.2.1. Each client checked which sound Minecraft played when Borya noticed a newly introduced item.
+## Skills and conversations
 
-| Minecraft Java | Encounter lines | Item shown to Borya | Singleplayer | Essential host and guest |
-| --- | ---: | --- | --- | --- |
-| 1.21.11 | 48 | Iron spear | Passed | Passed |
-| 26.1 | 84 | Golden dandelion | Passed | Passed |
-| 26.1.2 | 84 | Golden dandelion | Passed | Passed |
-| 26.2 | 99 | Cinnabar | Passed | Passed |
-| 26.3 | 119 | Straw bed | Passed | Passed |
+On 1.21.11 the test ran a copy of the Gooba Client mod set and its resource packs at 1920 × 1080 with GUI Scale 2. In 1.2.0 the visible Done button was centered at (640, 686). Clicking that spot left the screen open. At GUI Scale 4 the old skills layout disappeared.
 
-## Dialogue and appearance
+With 1.2.1 installed, the title, Borya and **Done** were horizontally centered at x=960 on the 1920-pixel-wide screen. The preview showed his eyes and the six skill buttons around him. Clicking the visible Done button at (960, 1028) closed the screen. A separate 1280 × 720 check at GUI Scale 3 clicked the Borya skill icon at (640, 92) and opened the centered branch page. Clicking the visible node at (359, 267) selected it. Escape returned to skills, and clicking Done at (640, 686) returned to the world.
 
-Holding the item in the table near the story companion triggered an English bubble and one of his original meows or grumbles. Showing him the item again during its cooldown produced no repeat across three observation intervals. Advancing the disposable world clock past the cooldown allowed another reaction. The dialogue preview command also triggered a bubble and the corresponding native sound.
+![Borya centered on the corrected Gooba skills screen at GUI Scale 2](docs/skills-screen.webp)
 
-The clients checked that Minecraft selected Borya’s registered renderer both for the live entity and for its render state. They also resolved his original black-cat texture. The port includes all 14 original OGG files, including all six calm meows and five grumbles. Their bytes and the original sound definitions match the English 1.0 JAR.
+In the Gooba test, pressing R in the world or on the main K skills screen opened the conversation. Selecting the visible **Follow me** changed the companion’s follow state on the server. Right-clicking with an offhand shield kept the game in its normal view. Clearing both hands and right-clicking the same companion opened his conversation wheel.
+
+A separate survival run on each release JAR covered Minecraft **1.21.11, 26.1, 26.1.2, 26.2 and 26.3**. At 1920 × 1080, the visible Done button closed the skills screen at GUI Scales 2 and 4 in every version. Each run opened the wheel from K with R, selected Follow me, checked the server-side change, and tested right-clicking Borya with a shield and with both hands empty.
+
+On 26.3, Minecraft uses SDL mouse button codes. Left-clicking **Ask…** showed the requests. Right-clicking returned to the main wheel, where left-clicking **Follow me** enabled following on the server.
 
 ## Essential Host World
 
-The host opened a singleplayer world and activated Essential’s Host World action. A second Minecraft client joined the listener opened by Essential. Both clients saw the same companion and each client's sound manager reported Borya’s reactions. The guest lacked operator permission and Minecraft denied both the dialogue preview and crowd commands. The tests used two disposable offline players on one computer. Internet friend invitations remain untested.
+On Minecraft 1.21.11 with Fabric Loader 0.19.5 and Essential 1.5.2.1, one player shared a singleplayer world through **Host World**. A second client joined the integrated server through the port that Essential opened. Both players pressed R and received their own conversation wheel. Both clients used the same 1.2.1 release JAR and the Gooba profile’s emote binding. This check used two local players on one computer. Internet invitations were outside this test.
 
-## Minecraft 1.21.11 and Fabric Loader 0.19.5
+## Release verification
 
-The 1.21.11 survival and Essential checks ran on Loader 0.19.5. A separate check resolved the release with the Gooba Client profile’s 41 enabled top-level JARs, including all 162 resolved mod entries. A disposable copy of that mod set entered a new world, opened all four companion screens and triggered the spear reaction with the original sound and skin. The 26.x tests used Loader 0.20.1.
-
-## Encounter checks
-
-The game tests also showed Borya an item while his original sleep state suppressed the bubble. He reacted after waking without waiting for the topic cooldown. In 26.1.2 a visible piglet triggered a baby-animal reaction. On 26.3 the host placed a blue cushion and emptied their hand. Both sides saw the same seat reaction and each client played an original calm meow.
-
-## Operator commands
-
-In 26.3 the host spawned 12 red and two blue temporary Boryas, then selected the teams with entity selectors. The red fighters acquired targets and dealt two points of damage. Ceasefire cleared their targets. Cleanup removed all 14 temporary actors and left the story companion alive. Saving, listing, sending Borya to and removing a named waypoint all passed. The test checked Borya’s position after the teleport.
-
-## Release files
-
-The source build and the standalone installer independently produced the same five files. The installer reconstructed each one from the original English archive and its version-specific patch.
+The source build and the standalone installer independently produced the same five JARs. The installer reconstructed them from the original English archive and the patches in this repository.
 
 | Minecraft Java | JAR SHA-256 |
 | --- | --- |
-| 1.21.11 | `47f10d1f639401b52fe90a3f898c35d55a46406c1b9a7a7c603cf5446c36f213` |
-| 26.1 | `d6a65ebdea13ac7b89cde1b67a024822f88fd01386eed8e0b5f67c9d0499c532` |
-| 26.1.2 | `298f360d9edb408f677c157a0cd60550a35559fdd7f5fb15a55220275720c946` |
-| 26.2 | `c1529e570eace619e80ea0c0f25d5e5f3a9f1d7f7bc087501fdd7895176ec113` |
-| 26.3 | `e12840078fd8750ba10428ea91a5c333fa8f9f3c07245f7bca79947acc4d3302` |
+| 1.21.11 | `6bbb61de15e2d246425d50a586a588d6612e2ac506b239f73ac06e8ad998c548` |
+| 26.1 | `02b68a54fbdc0949dd39faf130a1f94ba5259caa4bd40ddd17e3c52328c38e34` |
+| 26.1.2 | `3a20d2dfa8b5bbbb6d30bd18111d692db08527b261577ff6aad0f92f0607f143` |
+| 26.2 | `ac7397dcc8f8df488f7382158866be4f58955b4d9b89bbee7d6470332210296d` |
+| 26.3 | `025ff2533b80dac214850fab790f0761f21fd9230b137705dd46f05046c77eee` |
+
+The previous release also tested the original cat sounds, version-specific dialogue, admin commands and two-player Essential hosting on all five Minecraft versions. [1.2.0 gameplay checks](../../blob/v1.2.0/TESTING.md)
