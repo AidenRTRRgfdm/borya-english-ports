@@ -9,7 +9,7 @@ import net.minecraft.world.item.Items;
 import net.donila.friend.entity.BoryaEntity;
 import net.donila.friend.talk.Speaks;
 
-final class CompanionRenderState extends AvatarRenderState {
+public final class CompanionRenderState extends AvatarRenderState {
     LivingEntity subject;
     float partial;
     boolean pointing;

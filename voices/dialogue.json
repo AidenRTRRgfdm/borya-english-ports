@@ -6,7 +6,8 @@
     "text": "If we're riding that thing, my paws stay inside the shell.",
     "triggers": [
       "entity:nautilus"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "nautilus_2",
@@ -15,7 +16,8 @@
     "text": "A sea monster with a taste for pufferfish. Finally, a picky eater I respect.",
     "triggers": [
       "entity:nautilus"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "zombie_nautilus_1",
@@ -24,7 +26,8 @@
     "text": "The shell looks fine. The rest of him? Bit past fresh.",
     "triggers": [
       "entity:zombie_nautilus"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "zombie_nautilus_2",
@@ -33,7 +36,8 @@
     "text": "Watch the saddle. Sometimes there's a drowned up there with a trident.",
     "triggers": [
       "entity:zombie_nautilus"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "camel_husk_1",
@@ -42,7 +46,8 @@
     "text": "That camel's all legs and bad news.",
     "triggers": [
       "entity:camel_husk"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "camel_husk_2",
@@ -51,7 +56,8 @@
     "text": "A desert camel that already died of thirst. Delightful.",
     "triggers": [
       "entity:camel_husk"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "parched_1",
@@ -60,7 +66,8 @@
     "text": "See that dusty skeleton? Duck before it draws.",
     "triggers": [
       "entity:parched"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "parched_2",
@@ -69,7 +76,8 @@
     "text": "Those arrows make your arms feel like wet noodles. I'd dodge.",
     "triggers": [
       "entity:parched"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "zombie_horse_1",
@@ -78,7 +86,8 @@
     "text": "Nice horse. Shame about the smell.",
     "triggers": [
       "entity:zombie_horse"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "zombie_horse_2",
@@ -87,7 +96,8 @@
     "text": "If the horse starts nibbling, don't offer it your hand.",
     "triggers": [
       "entity:zombie_horse"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "spear_1",
@@ -102,7 +112,8 @@
       "item:netherite_spear",
       "item:stone_spear",
       "item:wooden_spear"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "spear_2",
@@ -117,7 +128,8 @@
       "item:netherite_spear",
       "item:stone_spear",
       "item:wooden_spear"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "nautilus_armor_1",
@@ -130,7 +142,8 @@
       "item:golden_nautilus_armor",
       "item:iron_nautilus_armor",
       "item:netherite_nautilus_armor"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "nautilus_armor_2",
@@ -143,7 +156,8 @@
       "item:golden_nautilus_armor",
       "item:iron_nautilus_armor",
       "item:netherite_nautilus_armor"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "horse_armor_1",
@@ -152,7 +166,8 @@
     "text": "Netherite for the horse? Remind me to come back as a horse.",
     "triggers": [
       "item:netherite_horse_armor"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "copper_golem_1",
@@ -161,7 +176,8 @@
     "text": "Hey, little copper guy! Want to sort my pockets next?",
     "triggers": [
       "entity:copper_golem"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "copper_golem_2",
@@ -170,7 +186,8 @@
     "text": "Look at him work. I usually just label one chest 'stuff.'",
     "triggers": [
       "entity:copper_golem"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "copper_chest_1",
@@ -194,7 +211,8 @@
       "item:waxed_oxidized_copper_chest",
       "item:waxed_weathered_copper_chest",
       "item:weathered_copper_chest"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "copper_statue_1",
@@ -218,7 +236,8 @@
       "item:waxed_oxidized_copper_golem_statue",
       "item:waxed_weathered_copper_golem_statue",
       "item:weathered_copper_golem_statue"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "shelf_1",
@@ -250,7 +269,8 @@
       "item:pale_oak_shelf",
       "item:spruce_shelf",
       "item:warped_shelf"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "happy_ghast_1",
@@ -259,7 +279,8 @@
     "text": "Wait, that one's smiling. Is it smiling at us?",
     "triggers": [
       "entity:happy_ghast"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "happy_ghast_2",
@@ -268,7 +289,8 @@
     "text": "A flying friend with room for passengers. I call the front!",
     "triggers": [
       "entity:happy_ghast"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "dried_ghast_1",
@@ -278,7 +300,8 @@
     "triggers": [
       "item:dried_ghast",
       "block:dried_ghast"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "dried_ghast_2",
@@ -288,7 +311,8 @@
     "triggers": [
       "item:dried_ghast",
       "block:dried_ghast"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "harness_1",
@@ -312,7 +336,8 @@
       "item:red_harness",
       "item:white_harness",
       "item:yellow_harness"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "creaking_1",
@@ -321,7 +346,8 @@
     "text": "I'm watching the tree. You do the blinking.",
     "triggers": [
       "entity:creaking"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "creaking_2",
@@ -330,7 +356,8 @@
     "text": "That one's got a heart somewhere else. Look in the logs.",
     "triggers": [
       "entity:creaking"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "creaking_heart_1",
@@ -340,7 +367,8 @@
     "triggers": [
       "item:creaking_heart",
       "block:creaking_heart"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "pale_garden_1",
@@ -349,7 +377,8 @@
     "text": "Even the leaves look like they've seen a ghost.",
     "triggers": [
       "biome:pale_garden"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "pale_garden_2",
@@ -358,7 +387,8 @@
     "text": "Quiet here. If a tree starts walking, we're leaving.",
     "triggers": [
       "biome:pale_garden"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "eyeblossom_1",
@@ -370,7 +400,8 @@
       "block:closed_eyeblossom",
       "item:open_eyeblossom",
       "item:closed_eyeblossom"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "resin_1",
@@ -380,7 +411,8 @@
     "triggers": [
       "item:resin_clump",
       "block:resin_clump"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "firefly_bush_1",
@@ -390,7 +422,8 @@
     "triggers": [
       "block:firefly_bush",
       "item:firefly_bush"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "wildflowers_1",
@@ -400,7 +433,8 @@
     "triggers": [
       "block:wildflowers",
       "item:wildflowers"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "leaf_litter_1",
@@ -410,7 +444,8 @@
     "triggers": [
       "block:leaf_litter",
       "item:leaf_litter"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "bundle_1",
@@ -435,27 +470,167 @@
       "item:red_bundle",
       "item:white_bundle",
       "item:yellow_bundle"
-    ]
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "parched_3",
+    "topic": "parched",
+    "since": "1.21.11",
+    "text": "Oi, dust-bones! Point that bow away from my tail.",
+    "triggers": [
+      "entity:parched"
+    ],
+    "mood": "angry"
+  },
+  {
+    "id": "nautilus_ride_1",
+    "topic": "nautilus_ride",
+    "since": "1.21.11",
+    "text": "Still got your breath? Good. The shell buys you time down here.",
+    "triggers": [
+      "riding:nautilus",
+      "riding:zombie_nautilus"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "nautilus_calf_1",
+    "topic": "nautilus_calf",
+    "since": "1.21.11",
+    "text": "That shell could fit in my paw. Give its mum some room.",
+    "triggers": [
+      "baby:nautilus"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "ghast_ride_1",
+    "topic": "ghast_ride",
+    "since": "1.21.11",
+    "text": "Room for me up there? I've always wanted to look down on a mountain.",
+    "triggers": [
+      "riding:happy_ghast"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "ghastling_1",
+    "topic": "ghastling",
+    "since": "1.21.11",
+    "text": "It looks like a cloud that hasn't worked out how big to get yet.",
+    "triggers": [
+      "baby:happy_ghast"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "copper_tools_1",
+    "topic": "copper_tools",
+    "since": "1.21.11",
+    "text": "A copper pick? Right, you dig. I'll check the ceiling.",
+    "triggers": [
+      "item:copper_pickaxe"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "copper_lantern_1",
+    "topic": "copper_lantern",
+    "since": "1.21.11",
+    "text": "A green flame! Hold it up a bit. I want to see the copper work.",
+    "triggers": [
+      "block:copper_lantern",
+      "block:exposed_copper_lantern",
+      "block:oxidized_copper_lantern",
+      "block:waxed_copper_lantern",
+      "block:waxed_exposed_copper_lantern",
+      "block:waxed_oxidized_copper_lantern",
+      "block:waxed_weathered_copper_lantern",
+      "block:weathered_copper_lantern",
+      "item:copper_lantern",
+      "item:exposed_copper_lantern",
+      "item:oxidized_copper_lantern",
+      "item:waxed_copper_lantern",
+      "item:waxed_exposed_copper_lantern",
+      "item:waxed_oxidized_copper_lantern",
+      "item:waxed_weathered_copper_lantern",
+      "item:weathered_copper_lantern"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "cactus_flower_1",
+    "topic": "cactus_flower",
+    "since": "1.21.11",
+    "text": "Lovely flower. You can do the picking this time.",
+    "triggers": [
+      "block:cactus_flower",
+      "item:cactus_flower"
+    ],
+    "mood": "grumble"
+  },
+  {
+    "id": "colored_eggs_1",
+    "topic": "colored_eggs",
+    "since": "1.21.11",
+    "text": "Which hen laid that one? I thought I'd remember a blue egg.",
+    "triggers": [
+      "item:blue_egg"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "colored_eggs_2",
+    "topic": "colored_eggs",
+    "since": "1.21.11",
+    "text": "Brown shell, same old breakfast. Unless it peeps. Then it's company.",
+    "triggers": [
+      "item:brown_egg"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "music_tears_1",
+    "topic": "music_tears",
+    "since": "1.21.11",
+    "text": "It says Tears. Let's hear it before we decide whose they are.",
+    "triggers": [
+      "item:music_disc_tears"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "music_lava_chicken_1",
+    "topic": "music_lava_chicken",
+    "since": "1.21.11",
+    "text": "Lava Chicken? That had better be a record and not a recipe.",
+    "triggers": [
+      "item:music_disc_lava_chicken"
+    ],
+    "mood": "question"
   },
   {
     "id": "golden_dandelion_1",
     "topic": "golden_dandelion",
     "since": "26.1",
-    "text": "A golden dandelion! Give one to a baby and it'll stay little.",
+    "text": "A golden dandelion! Give one to a calf and it'll stay little.",
     "triggers": [
       "item:golden_dandelion",
       "block:golden_dandelion"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "golden_dandelion_2",
     "topic": "golden_dandelion",
     "since": "26.1",
-    "text": "The flower keeps them small. A second one lets them grow again.",
+    "text": "Changed your mind? Give the little one another golden flower. It'll start growing again.",
     "triggers": [
       "item:golden_dandelion",
       "block:golden_dandelion"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "kitten_1",
@@ -463,8 +638,10 @@
     "since": "26.1",
     "text": "Look at those paws! Mine used to be that small.",
     "triggers": [
-      "baby:cat"
-    ]
+      "baby:cat",
+      "baby:ocelot"
+    ],
+    "mood": "joy"
   },
   {
     "id": "kitten_2",
@@ -473,7 +650,8 @@
     "text": "Come on, little whiskers. Show me your fiercest meow.",
     "triggers": [
       "baby:cat"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "puppy_1",
@@ -482,7 +660,8 @@
     "text": "That puppy's trying so hard to sound tough.",
     "triggers": [
       "baby:wolf"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "puppy_2",
@@ -491,7 +670,8 @@
     "text": "I'd scratch its ears, but then we'd have to take it home.",
     "triggers": [
       "baby:wolf"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "piglet_1",
@@ -500,7 +680,8 @@
     "text": "I heard that squeak. You can't sneak up on me, piglet.",
     "triggers": [
       "baby:pig"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "piglet_2",
@@ -509,16 +690,18 @@
     "text": "Tiny snout, giant opinions.",
     "triggers": [
       "baby:pig"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "chick_1",
     "topic": "chick",
     "since": "26.1",
-    "text": "A little puff of yellow with two feet sticking out!",
+    "text": "A little puff with two feet sticking out! Hello down there.",
     "triggers": [
       "baby:chicken"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "chick_2",
@@ -527,7 +710,8 @@
     "text": "Did that peep come from the ground? Oh. Hello, chick.",
     "triggers": [
       "baby:chicken"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "foal_1",
@@ -535,8 +719,11 @@
     "since": "26.1",
     "text": "Look at those long legs. Someone's still learning how to steer.",
     "triggers": [
-      "baby:horse"
-    ]
+      "baby:horse",
+      "baby:donkey",
+      "baby:mule"
+    ],
+    "mood": "joy"
   },
   {
     "id": "foal_2",
@@ -544,8 +731,11 @@
     "since": "26.1",
     "text": "Give the foal a little room. Its brakes are brand new.",
     "triggers": [
-      "baby:horse"
-    ]
+      "baby:horse",
+      "baby:donkey",
+      "baby:mule"
+    ],
+    "mood": "calm"
   },
   {
     "id": "calf_1",
@@ -553,8 +743,10 @@
     "since": "26.1",
     "text": "That calf's nose is nearly as big as its face.",
     "triggers": [
-      "baby:cow"
-    ]
+      "baby:cow",
+      "baby:mooshroom"
+    ],
+    "mood": "joy"
   },
   {
     "id": "bunny_1",
@@ -563,7 +755,8 @@
     "text": "Did a cotton ball just hop past my foot?",
     "triggers": [
       "baby:rabbit"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "name_tag_1",
@@ -572,7 +765,225 @@
     "text": "Paper, a metal nugget, and a name. Write something nice.",
     "triggers": [
       "item:name_tag"
-    ]
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "lamb_1",
+    "topic": "lamb",
+    "since": "26.1",
+    "text": "Look at that little lamb. All that wool and four sticks to carry it.",
+    "triggers": [
+      "baby:sheep"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "camel_calf_1",
+    "topic": "camel_calf",
+    "since": "26.1",
+    "text": "That young camel has to fold up a lot of leg just to sit down.",
+    "triggers": [
+      "baby:camel"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "llama_cria_1",
+    "topic": "llama_cria",
+    "since": "26.1",
+    "text": "That little llama's looking straight at me. They learn to spit young, don't they?",
+    "triggers": [
+      "baby:llama",
+      "baby:trader_llama"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "bee_grub_1",
+    "topic": "bee_grub",
+    "since": "26.1",
+    "text": "Little bee, big job. Leave the next flower for that one.",
+    "triggers": [
+      "baby:bee"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "fox_kit_1",
+    "topic": "fox_kit",
+    "since": "26.1",
+    "text": "A fox kit! Shh. Let's see where it puts those enormous ears.",
+    "triggers": [
+      "baby:fox"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "goat_kid_1",
+    "topic": "goat_kid",
+    "since": "26.1",
+    "text": "That kid's practicing headbutts. I'm moving my knees.",
+    "triggers": [
+      "baby:goat"
+    ],
+    "mood": "grumble"
+  },
+  {
+    "id": "armadillo_pup_1",
+    "topic": "armadillo_pup",
+    "since": "26.1",
+    "text": "Think that little armadillo can curl up smaller than my paw?",
+    "triggers": [
+      "baby:armadillo"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "polar_cub_1",
+    "topic": "polar_cub",
+    "since": "26.1",
+    "text": "Lovely little bear. Now let's spot its mum before she spots us.",
+    "triggers": [
+      "baby:polar_bear"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "panda_cub_1",
+    "topic": "panda_cub",
+    "since": "26.1",
+    "text": "The bamboo's taller than the whole panda. That's lunch sorted.",
+    "triggers": [
+      "baby:panda"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "snifflet_1",
+    "topic": "snifflet",
+    "since": "26.1",
+    "text": "Listen to that little sniffer. Big nose for such a small digger.",
+    "triggers": [
+      "baby:sniffer"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "dolphin_calf_1",
+    "topic": "dolphin_calf",
+    "since": "26.1",
+    "text": "There goes the little dolphin. All tail, no brakes.",
+    "triggers": [
+      "baby:dolphin"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "squid_baby_1",
+    "topic": "squid_baby",
+    "since": "26.1",
+    "text": "How does a baby squid keep track of all those arms? I lose track of four.",
+    "triggers": [
+      "baby:squid",
+      "baby:glow_squid"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "hatchling_1",
+    "topic": "hatchling",
+    "since": "26.1",
+    "text": "Easy with those boots. There's a hatchling down here in the sand.",
+    "triggers": [
+      "baby:turtle"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "axolotl_baby_1",
+    "topic": "axolotl_baby",
+    "since": "26.1",
+    "text": "Tiny axolotl. See those feathery bits on the sides of its head?",
+    "triggers": [
+      "baby:axolotl"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "strider_baby_1",
+    "topic": "strider_baby",
+    "since": "26.1",
+    "text": "The little one gets to ride above the lava. I like its arrangement.",
+    "triggers": [
+      "baby:strider"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "hoglet_1",
+    "topic": "hoglet",
+    "since": "26.1",
+    "text": "It's smaller than us now. Let's leave before its family turns up.",
+    "triggers": [
+      "baby:hoglin",
+      "baby:zoglin"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "undead_foal_1",
+    "topic": "undead_foal",
+    "since": "26.1",
+    "text": "I can count that little horse's ribs. I'd rather count something else.",
+    "triggers": [
+      "baby:skeleton_horse"
+    ],
+    "mood": "grumble"
+  },
+  {
+    "id": "undead_foal_2",
+    "topic": "undead_foal",
+    "since": "26.1",
+    "text": "That's a foal, all right. I can smell the zombie part from here.",
+    "triggers": [
+      "baby:zombie_horse"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "undead_kid_1",
+    "topic": "undead_kid",
+    "since": "26.1",
+    "text": "Little legs, and it's still gaining on us. Keep moving!",
+    "triggers": [
+      "baby:zombie",
+      "baby:husk",
+      "baby:drowned",
+      "baby:zombie_villager"
+    ],
+    "mood": "fear"
+  },
+  {
+    "id": "piglin_kid_1",
+    "topic": "piglin_kid",
+    "since": "26.1",
+    "text": "Hey, little tusks. What's tucked behind your back?",
+    "triggers": [
+      "baby:piglin",
+      "baby:zombified_piglin"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "village_kid_1",
+    "topic": "village_kid",
+    "since": "26.1",
+    "text": "There's the village welcoming committee. How much bread does the small one charge?",
+    "triggers": [
+      "baby:villager"
+    ],
+    "mood": "joy"
   },
   {
     "id": "sulfur_cube_1",
@@ -581,7 +992,8 @@
     "text": "That cube wants your block. Offer it something interesting.",
     "triggers": [
       "entity:sulfur_cube"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "sulfur_cube_2",
@@ -590,7 +1002,8 @@
     "text": "Try shears if you want your block back. Asking nicely didn't work.",
     "triggers": [
       "entity:sulfur_cube"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "cube_bucket_1",
@@ -599,7 +1012,8 @@
     "text": "A whole cube in a round bucket. Don't ask me how that works.",
     "triggers": [
       "item:sulfur_cube_bucket"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "cube_bucket_2",
@@ -608,7 +1022,8 @@
     "text": "Hold that bucket steady. Our passenger has corners.",
     "triggers": [
       "item:sulfur_cube_bucket"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "sulfur_caves_1",
@@ -617,7 +1032,8 @@
     "text": "Yellow rock, red rock, and that smell. Sulfur caves.",
     "triggers": [
       "biome:sulfur_caves"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "sulfur_caves_2",
@@ -626,7 +1042,8 @@
     "text": "Watch the pools. My nose says there's trouble in the bubbles.",
     "triggers": [
       "biome:sulfur_caves"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "potent_sulfur_1",
@@ -636,7 +1053,8 @@
     "triggers": [
       "block:potent_sulfur",
       "item:potent_sulfur"
-    ]
+    ],
+    "mood": "fear"
   },
   {
     "id": "potent_sulfur_2",
@@ -646,7 +1064,8 @@
     "triggers": [
       "block:potent_sulfur",
       "item:potent_sulfur"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "sulfur_spike_1",
@@ -656,7 +1075,8 @@
     "triggers": [
       "block:sulfur_spike",
       "item:sulfur_spike"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "cinnabar_1",
@@ -664,9 +1084,34 @@
     "since": "26.2",
     "text": "That red stone is cinnabar. It'd look good around a fireplace.",
     "triggers": [
+      "block:chiseled_cinnabar",
       "block:cinnabar",
-      "item:cinnabar"
-    ]
+      "block:cinnabar_brick_slab",
+      "block:cinnabar_brick_stairs",
+      "block:cinnabar_brick_wall",
+      "block:cinnabar_bricks",
+      "block:cinnabar_slab",
+      "block:cinnabar_stairs",
+      "block:cinnabar_wall",
+      "block:polished_cinnabar",
+      "block:polished_cinnabar_slab",
+      "block:polished_cinnabar_stairs",
+      "block:polished_cinnabar_wall",
+      "item:chiseled_cinnabar",
+      "item:cinnabar",
+      "item:cinnabar_brick_slab",
+      "item:cinnabar_brick_stairs",
+      "item:cinnabar_brick_wall",
+      "item:cinnabar_bricks",
+      "item:cinnabar_slab",
+      "item:cinnabar_stairs",
+      "item:cinnabar_wall",
+      "item:polished_cinnabar",
+      "item:polished_cinnabar_slab",
+      "item:polished_cinnabar_stairs",
+      "item:polished_cinnabar_wall"
+    ],
+    "mood": "calm"
   },
   {
     "id": "sulfur_1",
@@ -674,9 +1119,34 @@
     "since": "26.2",
     "text": "Good yellow stone. Pity we can't leave the smell underground.",
     "triggers": [
+      "block:chiseled_sulfur",
+      "block:polished_sulfur",
+      "block:polished_sulfur_slab",
+      "block:polished_sulfur_stairs",
+      "block:polished_sulfur_wall",
       "block:sulfur",
-      "item:sulfur"
-    ]
+      "block:sulfur_brick_slab",
+      "block:sulfur_brick_stairs",
+      "block:sulfur_brick_wall",
+      "block:sulfur_bricks",
+      "block:sulfur_slab",
+      "block:sulfur_stairs",
+      "block:sulfur_wall",
+      "item:chiseled_sulfur",
+      "item:polished_sulfur",
+      "item:polished_sulfur_slab",
+      "item:polished_sulfur_stairs",
+      "item:polished_sulfur_wall",
+      "item:sulfur",
+      "item:sulfur_brick_slab",
+      "item:sulfur_brick_stairs",
+      "item:sulfur_brick_wall",
+      "item:sulfur_bricks",
+      "item:sulfur_slab",
+      "item:sulfur_stairs",
+      "item:sulfur_wall"
+    ],
+    "mood": "grumble"
   },
   {
     "id": "bounce_1",
@@ -685,7 +1155,41 @@
     "text": "The label says Bounce. Go on, find a jukebox.",
     "triggers": [
       "item:music_disc_bounce"
-    ]
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "sulfur_cube_3",
+    "topic": "sulfur_cube",
+    "since": "26.2",
+    "text": "Give it a wooden block. I want to see how high it bounces.",
+    "triggers": [
+      "entity:sulfur_cube"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "sulfur_cube_4",
+    "topic": "sulfur_cube",
+    "since": "26.2",
+    "text": "If one splits, count your cubes before you take another step.",
+    "triggers": [
+      "entity:sulfur_cube"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "sulfur_masonry_1",
+    "topic": "sulfur_masonry",
+    "since": "26.2",
+    "text": "Red bricks beside yellow ones. We'd find our door from the far side of the cave.",
+    "triggers": [
+      "block:sulfur_bricks",
+      "block:cinnabar_bricks",
+      "item:sulfur_bricks",
+      "item:cinnabar_bricks"
+    ],
+    "mood": "joy"
   },
   {
     "id": "dappled_forest_1",
@@ -694,7 +1198,8 @@
     "text": "The light keeps moving through these leaves. I could chase it all day.",
     "triggers": [
       "biome:dappled_forest"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "dappled_forest_2",
@@ -703,7 +1208,8 @@
     "text": "Those poplars make this a fine place for a nap.",
     "triggers": [
       "biome:dappled_forest"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "poplar_leaves_1",
@@ -717,7 +1223,8 @@
       "item:orange_poplar_leaves",
       "item:red_poplar_leaves",
       "item:yellow_poplar_leaves"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "poplar_wood_1",
@@ -726,10 +1233,17 @@
     "text": "Poplar wood. Save me a piece for a scratching post.",
     "triggers": [
       "block:poplar_log",
-      "item:poplar_log",
       "block:poplar_planks",
-      "item:poplar_planks"
-    ]
+      "block:poplar_wood",
+      "block:stripped_poplar_log",
+      "block:stripped_poplar_wood",
+      "item:poplar_log",
+      "item:poplar_planks",
+      "item:poplar_wood",
+      "item:stripped_poplar_log",
+      "item:stripped_poplar_wood"
+    ],
+    "mood": "calm"
   },
   {
     "id": "shelf_mushroom_1",
@@ -739,7 +1253,8 @@
     "triggers": [
       "block:shelf_mushroom",
       "item:shelf_mushroom"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "shelf_mushroom_2",
@@ -749,7 +1264,8 @@
     "triggers": [
       "block:shelf_mushroom",
       "item:shelf_mushroom"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "red_shrub_1",
@@ -759,7 +1275,8 @@
     "triggers": [
       "block:red_shrub",
       "item:red_shrub"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "cushion_1",
@@ -784,7 +1301,8 @@
       "item:white_cushion",
       "item:yellow_cushion",
       "entity:cushion"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "cushion_2",
@@ -809,7 +1327,8 @@
       "item:white_cushion",
       "item:yellow_cushion",
       "entity:cushion"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "straw_bed_1",
@@ -819,7 +1338,8 @@
     "triggers": [
       "item:straw_bed",
       "block:straw_bed"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "straw_bed_2",
@@ -829,7 +1349,8 @@
     "triggers": [
       "item:straw_bed",
       "block:straw_bed"
-    ]
+    ],
+    "mood": "calm"
   },
   {
     "id": "camp_map_1",
@@ -838,7 +1359,8 @@
     "text": "An old campsite on that map? Maybe somebody left a kettle.",
     "triggers": [
       "item:abandoned_camp_map"
-    ]
+    ],
+    "mood": "question"
   },
   {
     "id": "camp_map_2",
@@ -847,24 +1369,38 @@
     "text": "Hold the camp map the right way up. I followed you last time.",
     "triggers": [
       "item:abandoned_camp_map"
-    ]
+    ],
+    "mood": "grumble"
   },
   {
     "id": "explorer_map_1",
     "topic": "explorer_map",
     "since": "26.3",
-    "text": "Another treasure map! You navigate. I'll watch where we're stepping.",
+    "text": "There's a mark on that map. You navigate. I'll watch where we're stepping.",
     "triggers": [
       "item:buried_ancient_city_map",
       "item:buried_mineshaft_map",
-      "item:warm_ocean_ruins_map"
-    ]
+      "item:buried_treasure_map",
+      "item:buried_trial_chambers_map",
+      "item:desert_pyramid_map",
+      "item:desert_village_map",
+      "item:jungle_pyramid_map",
+      "item:ocean_monument_map",
+      "item:plains_village_map",
+      "item:savanna_village_map",
+      "item:snowy_village_map",
+      "item:swamp_hut_map",
+      "item:taiga_village_map",
+      "item:warm_ocean_ruins_map",
+      "item:woodland_mansion_map"
+    ],
+    "mood": "calm"
   },
   {
     "id": "wool_stairs_1",
     "topic": "wool_stairs",
     "since": "26.3",
-    "text": "Wool underfoot. Finally, stairs that understand paws.",
+    "text": "Wool underfoot. Even my claws go quiet on this stuff.",
     "triggers": [
       "block:black_wool_stairs",
       "block:blue_wool_stairs",
@@ -930,13 +1466,14 @@
       "item:red_wool_slab",
       "item:white_wool_slab",
       "item:yellow_wool_slab"
-    ]
+    ],
+    "mood": "joy"
   },
   {
     "id": "concrete_stairs_1",
     "topic": "concrete_stairs",
     "since": "26.3",
-    "text": "Colored concrete steps. Now we can build the stairs to match the house.",
+    "text": "Colored concrete. Let's use two shades so I can see where the step ends.",
     "triggers": [
       "block:black_concrete_stairs",
       "block:blue_concrete_stairs",
@@ -1002,6 +1539,48 @@
       "item:red_concrete_slab",
       "item:white_concrete_slab",
       "item:yellow_concrete_slab"
-    ]
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "abandoned_camp_1",
+    "topic": "abandoned_camp",
+    "since": "26.3",
+    "text": "An empty camp. Do you reckon they packed in a hurry?",
+    "triggers": [
+      "structure:abandoned_camp"
+    ],
+    "mood": "question"
+  },
+  {
+    "id": "abandoned_camp_2",
+    "topic": "abandoned_camp",
+    "since": "26.3",
+    "text": "I'll look around the tents. You see if they left anything in the barrels.",
+    "triggers": [
+      "structure:abandoned_camp"
+    ],
+    "mood": "calm"
+  },
+  {
+    "id": "camp_map_3",
+    "topic": "camp_map",
+    "since": "26.3",
+    "text": "A little camp marked on the map! I wonder what they left us.",
+    "triggers": [
+      "item:abandoned_camp_map"
+    ],
+    "mood": "joy"
+  },
+  {
+    "id": "poplar_sapling_1",
+    "topic": "poplar_sapling",
+    "since": "26.3",
+    "text": "Give that sapling plenty of sky. I'd like some poplar shade here one day.",
+    "triggers": [
+      "block:poplar_sapling",
+      "item:poplar_sapling"
+    ],
+    "mood": "calm"
   }
 ]

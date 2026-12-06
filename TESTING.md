@@ -1,27 +1,45 @@
-# Borya English gameplay checks
+# Gameplay checks for Borya English 1.2.0
 
-The 1.1.0 results below cover a new survival world and a separate world shared through Essential 1.5.2.1. The host and guest ran separate Minecraft clients with the matching Fabric API and Fabric Loader 0.20.1. Each installed mod matched its release hash.
+The same release JAR was loaded into a fresh survival world and a second world shared through Essential 1.5.2.1. Each client checked which sound Minecraft played when Borya noticed a newly introduced item.
 
-| Minecraft Java | New English lines | Normal single-player | Essential Host World with a guest | JAR SHA-256 |
+| Minecraft Java | Encounter lines | Item shown to Borya | Singleplayer | Essential host and guest |
 | --- | ---: | --- | --- | --- |
-| 1.21.11 | 36 | Passed | Passed | `31dc3da3824f7538836ea1310a422adc437e950953d2c9ad32628580b515d51b` |
-| 26.1 | 51 | Passed | Passed | `80174b5007035e264d0375023a2d018a28cf525b8cd58f26fde174047d9ab7f3` |
-| 26.1.2 | 51 | Passed | Passed | `3173f814a2c789566cc58986212b81887e52a7fac9612b0e355f3e9c6a42b250` |
-| 26.2 | 63 | Passed | Passed | `436223280652e075e378f3ee4177d1921add08f4c6b81455032c8df456a26bdc` |
-| 26.3 | 79 | Passed | Passed | `fa264bb3da9f9a1f26f2a895f895ddd24107356521e805caafdc4353e3fa6b1f` |
+| 1.21.11 | 48 | Iron spear | Passed | Passed |
+| 26.1 | 84 | Golden dandelion | Passed | Passed |
+| 26.1.2 | 84 | Golden dandelion | Passed | Passed |
+| 26.2 | 99 | Cinnabar | Passed | Passed |
+| 26.3 | 119 | Straw bed | Passed | Passed |
 
-In normal survival, the story companion spawned and appeared on the client. The conversation wheel, Borya’s window, skills and report screens all opened. A saved companion retained its identity, health and a seven-item stack in the original bag slot. Minecraft resolved the sound resources for the entire build. The client played both a preview and an automatic line triggered by holding a spear.
+## Dialogue and appearance
 
-The command tests spawned 12 red and two blue temporary Boryas. The red group attacked the selected blue group and dealt damage. Ceasefire cleared their targets, then cleanup removed the temporary Boryas and left the story companion alive. Named waypoint save, list, send and removal all passed.
+Holding the item in the table near the story companion triggered an English bubble and one of his original meows or grumbles. Showing him the item again during its cooldown produced no repeat across three observation intervals. Advancing the disposable world clock past the cooldown allowed another reaction. The dialogue preview command also triggered a bubble and the corresponding native sound.
 
-The Essential test activated the mod's Host World action and checked that it created a sharing session. A second local client connected to the integrated server on the port published by that action. The guest saw the same companion, opened all four screens and was denied the operator commands. These tests used disposable offline identities on one computer. Essential's account service and friend invitations across the internet were outside this test.
+The clients checked that Minecraft selected Borya’s registered renderer both for the live entity and for its render state. They also resolved his original black-cat texture. The port includes all 14 original OGG files, including all six calm meows and five grumbles. Their bytes and the original sound definitions match the English 1.0 JAR.
 
-The release installer also rebuilt all five JARs from the original English archive and matched the hashes above.
+## Essential Host World
 
-On 26.3, choosing **Follow me** in the conversation wheel changed Borya’s follow state on the server. In another hosted world, the guest’s sound manager played the nautilus preview issued after joining. The guest saw four temporary Boryas appear and disappear on command while the same story companion remained visible.
+The host opened a singleplayer world and activated Essential’s Host World action. A second Minecraft client joined the listener opened by Essential. Both clients saw the same companion and each client's sound manager reported Borya’s reactions. The guest lacked operator permission and Minecraft denied both the dialogue preview and crowd commands. The tests used two disposable offline players on one computer. Internet friend invitations remain untested.
 
-## Minecraft 1.21.11 loader correction
+## Minecraft 1.21.11 and Fabric Loader 0.19.5
 
-Version `1.1.1+mc1.21.11` declares Fabric Loader 0.19.5 as its minimum. The 805 compiled classes, all 36 new audio clips, and the other resources match the 1.1.0 JAR byte for byte. The corrected JAR has SHA-256 `4d229cce5eb9468e3104b0b6fce6d14431cf0b13d70d9505c74a20d13988c300`.
+The 1.21.11 survival and Essential checks ran on Loader 0.19.5. A separate check resolved the release with the Gooba Client profile’s 41 enabled top-level JARs, including all 162 resolved mod entries. A disposable copy of that mod set entered a new world, opened all four companion screens and triggered the spear reaction with the original sound and skin. The 26.x tests used Loader 0.20.1.
 
-The corrected JAR passed a fresh survival-world test and a two-client Essential 1.5.2.1 Host World test with Fabric Loader 0.19.5 and Fabric API 0.141.7+1.21.11. The checks confirmed that the guest could join, dialogue played, and operator-only commands rejected the guest. A separate profile with 41 enabled mods passed dependency resolution with 162 resolved mod entries. The source build and the standalone installer independently reproduced the corrected SHA-256.
+## Encounter checks
+
+The game tests also showed Borya an item while his original sleep state suppressed the bubble. He reacted after waking without waiting for the topic cooldown. In 26.1.2 a visible piglet triggered a baby-animal reaction. On 26.3 the host placed a blue cushion and emptied their hand. Both sides saw the same seat reaction and each client played an original calm meow.
+
+## Operator commands
+
+In 26.3 the host spawned 12 red and two blue temporary Boryas, then selected the teams with entity selectors. The red fighters acquired targets and dealt two points of damage. Ceasefire cleared their targets. Cleanup removed all 14 temporary actors and left the story companion alive. Saving, listing, sending Borya to and removing a named waypoint all passed. The test checked Borya’s position after the teleport.
+
+## Release files
+
+The source build and the standalone installer independently produced the same five files. The installer reconstructed each one from the original English archive and its version-specific patch.
+
+| Minecraft Java | JAR SHA-256 |
+| --- | --- |
+| 1.21.11 | `47f10d1f639401b52fe90a3f898c35d55a46406c1b9a7a7c603cf5446c36f213` |
+| 26.1 | `d6a65ebdea13ac7b89cde1b67a024822f88fd01386eed8e0b5f67c9d0499c532` |
+| 26.1.2 | `298f360d9edb408f677c157a0cd60550a35559fdd7f5fb15a55220275720c946` |
+| 26.2 | `c1529e570eace619e80ea0c0f25d5e5f3a9f1d7f7bc087501fdd7895176ec113` |
+| 26.3 | `e12840078fd8750ba10428ea91a5c333fa8f9f3c07245f7bca79947acc4d3302` |

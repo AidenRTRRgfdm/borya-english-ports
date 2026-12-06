@@ -27,14 +27,14 @@ public final class ExtraCommands {
                     c.getSource().getLevel().getDataStorage().computeIfAbsent(Waypoints.TYPE).places.keySet(),b));
                 waypoints.then(literal(action).then(name.executes(c->waypoint(c,action))));
             }
-            var preview=literal("voice").then(literal("preview").then(argument("line",StringArgumentType.word())
+            var preview=literal("preview").then(argument("line",StringArgumentType.word())
                 .suggests((c,b)->SharedSuggestionProvider.suggest(Dialogue.ids(),b))
                 .executes(c -> {
                     var cat=nearest(c.getSource()); String line=StringArgumentType.getString(c,"line");
                     if(cat==null) return fail(c.getSource(),"No story Borya is loaded in this dimension.");
-                    if(!Dialogue.speak(cat,line)) return fail(c.getSource(),"Unknown recording for this Minecraft version.");
-                    return success(c.getSource(),"Played "+line+" at Borya.",1);
-                })));
+                    if(!Dialogue.speak(cat,line)) return fail(c.getSource(),"Unknown dialogue line for this Minecraft version.");
+                    return success(c.getSource(),"Requested Borya’s dialogue: "+line+".",1);
+                }));
             var fun=literal("fun").requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
                 .then(literal("crowd").executes(c->crowd(c.getSource(),12,null))
                     .then(argument("count",IntegerArgumentType.integer(1,48)).executes(c->crowd(c.getSource(),IntegerArgumentType.getInteger(c,"count"),null))
@@ -72,7 +72,7 @@ public final class ExtraCommands {
                     return success(c.getSource(),"Cleared "+actors.size()+" fun Boryas.",actors.size());
                 }));
             dispatcher.register(literal("borya").then(literal("admin").requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
-                .then(waypoints).then(preview)).then(fun));
+                .then(waypoints).then(literal("dialogue").then(preview)).then(literal("voice").then(preview))).then(fun));
         });
     }
     private static BoryaEntity nearest(CommandSourceStack source) {

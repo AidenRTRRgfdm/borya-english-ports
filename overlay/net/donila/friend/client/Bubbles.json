@@ -1,6 +1,6 @@
 {
  "before": "75ffecc573e29e4727f0bf4af2bd1a1aaf4362f7e51059b8f35ac45c951bced6",
- "after": "9f385f8509180dc84746c7d1c0f3e9939e709bad62cc2eb2974ecf053e6b8eab",
+ "after": "781198ef944bb611dca3244c0e326e45498066efd3125684a25793e750cf4b79",
  "edits": [
   [
    475,
@@ -16,11 +16,6 @@
    3063,
    3063,
    "        pose.popPose();\n"
-  ],
-  [
-   3674,
-   3674,
-   "if (!\"spoken_english\".equals(облако.настроение())) "
   ]
  ]
 }

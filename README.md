@@ -1,16 +1,27 @@
 # Borya English for Fabric
 
-An unofficial five-version port of DoNila's Borya companion with snixxyy's English translation. Borya keeps his conversation wheel, inventory, skills and remote camera. He also speaks new English lines when he notices recent additions nearby.
+An unofficial five-version port of DoNila's Borya companion with snixxyy's English translation. Borya keeps his conversation wheel, inventory, skills and remote camera. When he notices new Minecraft items, creatures or places, he reacts with an English text bubble and his original cat sounds.
 
-| Minecraft Java | Java to play | Minimum Fabric Loader | Fabric API used for this build | New recordings included |
+[![Borya beside a lantern in a mineshaft](screenshots/lantern-portrait-preview.webp)](screenshots/)
+
+[View the five 4K screenshots](screenshots/)
+
+| Minecraft Java | Java to play | Minimum Fabric Loader | Fabric API used for this build | Encounter lines in this version |
 | --- | --- | --- | --- | ---: |
-| 1.21.11 | 21 | 0.19.5 | 0.141.7+1.21.11 | 36 |
-| 26.1 | 25 | 0.20.1 | 0.155.4+26.1.2 | 51 |
-| 26.1.2 | 25 | 0.20.1 | 0.155.4+26.1.2 | 51 |
-| 26.2 | 25 | 0.20.1 | 0.161.1+26.2 | 63 |
-| 26.3 | 25 | 0.20.1 | 0.168.0+26.3 | 79 |
+| 1.21.11 | 21 | 0.19.5 | 0.141.7+1.21.11 | 48 |
+| 26.1 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 |
+| 26.1.2 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 |
+| 26.2 | 25 | 0.20.1 | 0.161.1+26.2 | 99 |
+| 26.3 | 25 | 0.20.1 | 0.168.0+26.3 | 119 |
 
-The first set includes encounters with creakings, happy ghasts, copper golems, spears and nautiluses. The later sets add reactions to baby animals, golden dandelions, sulfur cubes, sulfur caves and features of the dappled forest. The 26.1.2 hotfix has the same dialogue set as 26.1.
+The counts include lines from earlier drops. Borya uses the same animated English speech bubbles and mood-dependent cat sounds that he uses throughout the original mod.
+
+| Minecraft drop | Encounters to try with Borya nearby |
+| --- | --- |
+| 1.21.11 | Carry a spear, ride a nautilus, or meet a copper golem sorting chests. |
+| 26.1 and 26.1.2 | Hold a golden dandelion, or bring Borya to a fox kit, snifflet or baby squid. The 26.1.2 hotfix shares 26.1’s dialogue. |
+| 26.2 | Explore a sulfur cave, meet a sulfur cube, or show him a bucket holding one. |
+| 26.3 | Enter an abandoned camp, set down a cushion, or walk through a dappled forest. |
 
 ## Install
 
@@ -21,12 +32,14 @@ The first set includes encounters with creakings, happy ghasts, copper golems, s
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 
-Voice triggers include items held by nearby players, visible mobs, nearby blocks and Borya's biome. Automatic lines have a 45-second cooldown and individual topics have a ten-minute cooldown. The English subtitles appear in the speech bubble and in Minecraft's subtitle overlay when enabled. To preview a specific recording as an operator, type `/borya admin voice preview ` and use Tab to select a line available for that version.
+Borya reacts to the nearest player's held items and mount, creatures he can see, nearby blocks, biomes and abandoned camps. He pauses between comments and waits before revisiting the same topic. To hear his native delivery on demand, an operator or single-player host with cheats can preview a line beside the nearest loaded story Borya. Press Tab after `/borya admin dialogue preview ` to list the lines available in your version.
 
 ## Commands
 
 | Command | In-game effect |
 | --- | --- |
+| `/borya admin dialogue preview nautilus_1` | Show Borya’s English nautilus line with his original vocal effects. |
+| `/borya admin voice preview nautilus_1` | Older spelling for the same dialogue preview. |
 | `/borya admin waypoint save home` | Save the command source's current position in this dimension. |
 | `/borya admin waypoint list` | List this dimension's saved locations. |
 | `/borya admin waypoint send home` | Move the nearest loaded story Borya in this dimension to an unobstructed waypoint. |
@@ -38,7 +51,7 @@ Voice triggers include items held by nearby players, visible mobs, nearby blocks
 
 The commands require operator permission or cheats. A bare `/borya fun crowd` requests 12 Boryas. You can request 1–48 at a time, with up to 96 loaded in one dimension. They need open ground and expire after two minutes of loaded game time. Your story companion keeps his inventory and progress.
 
-For a group fight, stand on open ground and run these in order:
+For a group fight, stand on open ground and run these in order.
 
 ```mcfunction
 /borya fun crowd 8 red
@@ -46,7 +59,7 @@ For a group fight, stand on open ground and run these in order:
 /borya fun fight @e[type=mcfriend:fun_borya,tag=borya_red] @e[type=mcfriend:fun_borya,tag=borya_blue]
 ```
 
-Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove the temporary actors. Named waypoints, audio previews, temporary crowds and selected fights are additions to the original dashboard controls.
+Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove the temporary actors.
 
 ## Essential multiplayer
 
@@ -58,13 +71,13 @@ The test report records the release hash, normal survival checks and two-client 
 
 Install **Python 3.11+**, **curl**, and a **Java 25 JDK** with both `java` and `javac`. Put the JDK on your PATH or set `JAVA_HOME` to its installation directory. On Windows, use `py -3` in place of `python3`.
 
-Build every target from the repository root:
+Build every target from the repository root.
 
 ```sh
 python3 build.py
 ```
 
-Build one or several targets:
+Build one or several targets.
 
 ```sh
 python3 build.py 1.21.11
@@ -83,10 +96,8 @@ The original artwork, sounds, license notice and English strings are read from t
 
 To inspect the generated Java for a specific version, run `python3 build.py --prepare 26.3`. The shared patched source is in `.build/base/` and the adapted target is in `.build/26.3/src/`. The version-specific changes live in `adapters/`. After editing the shared files in `.build/base/`, run `python3 tools/update_overlay.py` before rebuilding to save your edits into the tracked patch set. Input artifact URLs, versions and hashes are in `inputs.lock.json`.
 
-## New voice audio
+## Dialogue
 
-The 79 original recordings are packaged as mono 24 kHz Ogg Vorbis. Each row in `voices/dialogue.json` supplies the text, first supported version, and possible trigger IDs. Every normal build uses the included clips and works without a speech service.
-
-The new voice was synthesized locally with Kokoro 1.0 using a blend of the preset voices am_puck and am_fenrir. To render edits, install the optional Python dependencies from `voices/requirements.txt`, place `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `voices/models/`, and run `python3 voices/render.py`. [Kokoro model card](https://huggingface.co/hexgrad/Kokoro-82M) · [ONNX model and voices](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0)
+The text and triggers for the added reactions are in `voices/dialogue.json`. Each entry lists its first supported game version. The mod uses Borya’s original sounds, including six calm meows and five grumbles.
 
 The original author asks that Borya ports stay noncommercial. [Author’s permission and conditions](https://github.com/norwenkenji/mcfriend/blob/d0dff7611fdbb5c24ed01ab1fc0f38c60f93d8c6/docs/AUTHOR_PERMISSION.md)
