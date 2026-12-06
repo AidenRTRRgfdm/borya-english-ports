@@ -1,6 +1,6 @@
 # Borya English gameplay checks
 
-Each row covers a new survival world and a separate world shared through Essential 1.5.2.1. The host and guest ran separate Minecraft clients with the matching Fabric API and Fabric Loader 0.20.1. Each installed mod matched its release hash.
+The 1.1.0 results below cover a new survival world and a separate world shared through Essential 1.5.2.1. The host and guest ran separate Minecraft clients with the matching Fabric API and Fabric Loader 0.20.1. Each installed mod matched its release hash.
 
 | Minecraft Java | New English lines | Normal single-player | Essential Host World with a guest | JAR SHA-256 |
 | --- | ---: | --- | --- | --- |
@@ -19,3 +19,9 @@ The Essential test activated the mod's Host World action and checked that it cre
 The release installer also rebuilt all five JARs from the original English archive and matched the hashes above.
 
 On 26.3, choosing **Follow me** in the conversation wheel changed Borya’s follow state on the server. In another hosted world, the guest’s sound manager played the nautilus preview issued after joining. The guest saw four temporary Boryas appear and disappear on command while the same story companion remained visible.
+
+## Minecraft 1.21.11 loader correction
+
+Version `1.1.1+mc1.21.11` declares Fabric Loader 0.19.5 as its minimum. The 805 compiled classes, all 36 new audio clips, and the other resources match the 1.1.0 JAR byte for byte. The corrected JAR has SHA-256 `4d229cce5eb9468e3104b0b6fce6d14431cf0b13d70d9505c74a20d13988c300`.
+
+The corrected JAR passed a fresh survival-world test and a two-client Essential 1.5.2.1 Host World test with Fabric Loader 0.19.5 and Fabric API 0.141.7+1.21.11. The checks confirmed that the guest could join, dialogue played, and operator-only commands rejected the guest. A separate profile with 41 enabled mods passed dependency resolution with 162 resolved mod entries. The source build and the standalone installer independently reproduced the corrected SHA-256.

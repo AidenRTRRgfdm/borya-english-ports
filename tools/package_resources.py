@@ -8,9 +8,11 @@ def resources(v,original,voices):
     with zipfile.ZipFile(original) as z:
         files={n:z.read(n) for n in z.namelist() if not n.endswith(('.class','/')) and not n.startswith('META-INF/')}
     main=json.loads(files['fabric.mod.json'])
-    main.update(version='1.1.0+mc'+v, name='Borya English',contributors=['snixxyy (English translation)','Unofficial version port'])
+    legacy = v == '1.21.11'
+    release = '1.1.1' if legacy else '1.1.0'
+    main.update(version=release+'+mc'+v, name='Borya English',contributors=['snixxyy (English translation)','Unofficial version port'])
     main['entrypoints']={'main':['net.donila.friend.fabric.McFriendFabric'],'client':['net.donila.friend.fabric.McFriendClientFabric']}
-    main['depends'].update(minecraft='='+v,java='>=21' if v=='1.21.11' else '>=25',fabricloader='>=0.20.1')
+    main['depends'].update(minecraft='='+v,java='>=21' if legacy else '>=25',fabricloader='>=0.19.5' if legacy else '>=0.20.1')
     files['fabric.mod.json']=dump(main)
     cc=json.loads(files['mcfriend.client.mixins.json'])
     cc['client']=[n for n in cc['client'] if n!='ModelHeads']+['GraphicsStateAccess']

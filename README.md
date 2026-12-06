@@ -2,21 +2,21 @@
 
 An unofficial five-version port of DoNila's Borya companion with snixxyy's English translation. Borya keeps his conversation wheel, inventory, skills and remote camera. He also speaks new English lines when he notices recent additions nearby.
 
-| Minecraft Java | Java to play | Fabric API used for this build | New recordings included |
-| --- | --- | --- | ---: |
-| 1.21.11 | 21 | 0.141.7+1.21.11 | 36 |
-| 26.1 | 25 | 0.155.4+26.1.2 | 51 |
-| 26.1.2 | 25 | 0.155.4+26.1.2 | 51 |
-| 26.2 | 25 | 0.161.1+26.2 | 63 |
-| 26.3 | 25 | 0.168.0+26.3 | 79 |
+| Minecraft Java | Java to play | Minimum Fabric Loader | Fabric API used for this build | New recordings included |
+| --- | --- | --- | --- | ---: |
+| 1.21.11 | 21 | 0.19.5 | 0.141.7+1.21.11 | 36 |
+| 26.1 | 25 | 0.20.1 | 0.155.4+26.1.2 | 51 |
+| 26.1.2 | 25 | 0.20.1 | 0.155.4+26.1.2 | 51 |
+| 26.2 | 25 | 0.20.1 | 0.161.1+26.2 | 63 |
+| 26.3 | 25 | 0.20.1 | 0.168.0+26.3 | 79 |
 
 The first set includes encounters with creakings, happy ghasts, copper golems, spears and nautiluses. The later sets add reactions to baby animals, golden dandelions, sulfur cubes, sulfur caves and features of the dappled forest. The 26.1.2 hotfix has the same dialogue set as 26.1.
 
 ## Install
 
-1. Choose your exact Minecraft version and install Fabric Loader 0.20.1 or later for that profile. [Fabric Installer](https://fabricmc.net/use/installer/)
+1. Choose your exact Minecraft version and install Fabric Loader at or above the minimum shown for that profile. [Fabric Installer](https://fabricmc.net/use/installer/)
 2. Install the Fabric API release from the table. The API build ending in `+26.1.2` supports both 26.1 and 26.1.2. [Fabric API versions](https://modrinth.com/mod/fabric-api/versions)
-3. Download the JAR matching your exact Minecraft version from the [GitHub release](../../releases/latest). Put it in your profile’s `mods` folder alongside Fabric API. Keep one Borya JAR in each profile. For multiplayer, install the same versions on the client and server.
+3. Download the JAR matching your exact Minecraft version from [GitHub Releases](../../releases). Put it in your profile’s `mods` folder alongside Fabric API. Keep one Borya JAR in each profile. For multiplayer, install the same versions on the client and server.
 4. Open a world. With the default controls, **R** opens the conversation wheel, **H** shows Borya's window, **K** opens skills, and **B** marks a problem. Rebind the keys in Controls. The English project's original release includes the companion guide. [Original English release](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.

@@ -1,9 +1,9 @@
 {
   "1.21.11": {
     "filename": "Borya-English-Fabric-1.21.11.jar",
-    "size": 5542311,
-    "sha256": "31dc3da3824f7538836ea1310a422adc437e950953d2c9ad32628580b515d51b",
-    "patch_sha256": "d2944d84563abbf8d364282b431fbb0b96c25d65716642e414b53c71b7e5caf6"
+    "size": 5542313,
+    "sha256": "4d229cce5eb9468e3104b0b6fce6d14431cf0b13d70d9505c74a20d13988c300",
+    "patch_sha256": "bb82d38f53545a68b5518be1e57d44ba041c83c251b7bba38f0e1356d6263f54"
   },
   "26.1": {
     "filename": "Borya-English-Fabric-26.1.jar",
