@@ -1,33 +1,33 @@
-# Gameplay checks for Borya English 1.2.1
+# Gameplay checks for Borya English 1.2.2
 
-## Skills and conversations
+## Gooba conversation regression
 
-On 1.21.11 the test ran a copy of the Gooba Client mod set and its resource packs at 1920 × 1080 with GUI Scale 2. In 1.2.0 the visible Done button was centered at (640, 686). Clicking that spot left the screen open. At GUI Scale 4 the old skills layout disappeared.
+The control test used Minecraft 1.21.11, Fabric Loader 0.19.5, Gooba’s 40 enabled mod JARs, a copy of an existing survival world and the profile’s saved keybindings. Borya was alive and within conversation range. The profile assigned R to his wheel and backslash to Essential’s emotes. ViaFabricPlus had 26.2 selected.
 
-With 1.2.1 installed, the title, Borya and **Done** were horizontally centered at x=960 on the 1920-pixel-wide screen. The preview showed his eyes and the six skill buttons around him. Clicking the visible Done button at (960, 1028) closed the screen. A separate 1280 × 720 check at GUI Scale 3 clicked the Borya skill icon at (640, 92) and opened the centered branch page. Clicking the visible node at (359, 267) selected it. Escape returned to skills, and clicking Done at (640, 686) returned to the world.
+Two runs used Borya 1.2.1. With OpSec 1.1.7.1 set to **Spoof as Vanilla**, the game received K and opened skills. Tapping R, holding R through keyboard repeats and pressing R from skills all failed to open the wheel. In the comparison run, explicitly allowing Borya’s mod messages in the disposable profile restored the wheel. Clicking **Follow me** changed the companion’s follow state on the server. The earlier 1.2.1 controls test used different OpSec defaults and missed this profile-specific failure.
 
-![Borya centered on the corrected Gooba skills screen at GUI Scale 2](docs/skills-screen.webp)
+With the 1.2.2 JAR installed and the original OpSec settings restored in the test copy, a macOS R keypress opened Borya’s conversation wheel. Holding R through repeats, pressing K then R, and right-clicking Borya with both hands empty also opened it. Clicking the visible **Follow me** option changed the integrated server’s follow state from off to on.
 
-In the Gooba test, pressing R in the world or on the main K skills screen opened the conversation. Selecting the visible **Follow me** changed the companion’s follow state on the server. Right-clicking with an offhand shield kept the game in its normal view. Clearing both hands and right-clicking the same companion opened his conversation wheel.
+## Other Minecraft versions
 
-A separate survival run on each release JAR covered Minecraft **1.21.11, 26.1, 26.1.2, 26.2 and 26.3**. At 1920 × 1080, the visible Done button closed the skills screen at GUI Scales 2 and 4 in every version. Each run opened the wheel from K with R, selected Follow me, checked the server-side change, and tested right-clicking Borya with a shield and with both hands empty.
-
-On 26.3, Minecraft uses SDL mouse button codes. Left-clicking **Ask…** showed the requests. Right-clicking returned to the main wheel, where left-clicking **Follow me** enabled following on the server.
+On **26.1, 26.1.2, 26.2 and 26.3**, R opened the wheel from normal gameplay and from the main skills screen. Each test clicked the visible **Follow me** option and checked that the authoritative follow state changed on the integrated server.
 
 ## Essential Host World
 
-On Minecraft 1.21.11 with Fabric Loader 0.19.5 and Essential 1.5.2.1, one player shared a singleplayer world through **Host World**. A second client joined the integrated server through the port that Essential opened. Both players pressed R and received their own conversation wheel. Both clients used the same 1.2.1 release JAR and the Gooba profile’s emote binding. This check used two local players on one computer. Internet invitations were outside this test.
+On **1.21.11**, the host kept Gooba’s original OpSec settings, opened Borya’s wheel, then used Essential 1.5.2.1 to share the world. A second Minecraft client joined and opened its own wheel with R over Fabric networking. The guest clicked the visible **Follow me** option. The host stayed in the world while the guest had the wheel open, and the server applied the guest’s choice.
 
-## Release verification
+On **26.3**, both the host and the guest opened their wheels with R. The guest selected **Follow me**, and the host server confirmed that following turned on. These tests connected two local clients through the port opened by Essential. They did not exercise internet invitations.
 
-The source build and the standalone installer independently produced the same five JARs. The installer reconstructed them from the original English archive and the patches in this repository.
+## Release files
+
+All five JARs built from source matched the independent installer’s reconstruction from the original English archive.
 
 | Minecraft Java | JAR SHA-256 |
 | --- | --- |
-| 1.21.11 | `6bbb61de15e2d246425d50a586a588d6612e2ac506b239f73ac06e8ad998c548` |
-| 26.1 | `02b68a54fbdc0949dd39faf130a1f94ba5259caa4bd40ddd17e3c52328c38e34` |
-| 26.1.2 | `3a20d2dfa8b5bbbb6d30bd18111d692db08527b261577ff6aad0f92f0607f143` |
-| 26.2 | `ac7397dcc8f8df488f7382158866be4f58955b4d9b89bbee7d6470332210296d` |
-| 26.3 | `025ff2533b80dac214850fab790f0761f21fd9230b137705dd46f05046c77eee` |
+| 1.21.11 | `a124409ae5aaa555df0e464ffadd20b21650b7629c95997c37e5fa3a43b25350` |
+| 26.1 | `6a64647c796e1bbbcdb4c63e98598240b6957ec2cb721d9220120ecc84523928` |
+| 26.1.2 | `34a6ff16dd4da3383827974679df3ae42415ffddd98bb10a72d6c90772e0c6a8` |
+| 26.2 | `7131ef32fde29e8d0666d9fb17f40dd1e7d13eb09ef1e778971ff7548752fcc3` |
+| 26.3 | `fe6610e762ecdaace4836f1e486ac579717db1a2b7ef84bf7eb7fdd730558d61` |
 
-The previous release also tested the original cat sounds, version-specific dialogue, admin commands and two-player Essential hosting on all five Minecraft versions. [1.2.0 gameplay checks](../../blob/v1.2.0/TESTING.md)
+Earlier reports cover the centered skills UI, encounter dialogue, original cat sounds and operator commands. [1.2.1 skills and click tests](../../blob/v1.2.1/TESTING.md) · [1.2.0 dialogue and command tests](../../blob/v1.2.0/TESTING.md)

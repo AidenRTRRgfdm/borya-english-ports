@@ -1,7 +1,12 @@
 {
  "before": "db01277ab143ef9b1d947de980363369251b494cfd8d0f843fa7d9902121e683",
- "after": "d21a48dded8b12dd79aca565fd9a80ef7d1eb90f8acfcbf0b0fde2201cc4139e",
+ "after": "6e297064aa7a0d8a308f00e5185cd8f5caa45d49a1228d5ad032e088fa37d99d",
  "edits": [
+  [
+   398,
+   442,
+   ""
+  ],
   [
    9781,
    9844,
@@ -36,6 +41,11 @@
    20500,
    20837,
    "GuiCanvas.solid(м,new float[]{cx,cy,cx+r*(float)Math.cos(а),cy+r*(float)Math.sin(а),cx+r*(float)Math.cos(б),cy+r*(float)Math.sin(б),cx,cy},new int[]{середина,край,край,середина}"
+  ],
+  [
+   24139,
+   24166,
+   "LocalWheel.pick"
   ]
  ]
 }

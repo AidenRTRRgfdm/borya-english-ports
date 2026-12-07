@@ -1,7 +1,17 @@
 {
  "before": "d2146a6923efb8ac4ec46d8a1ba7d716bbea2dbdba16e6755d22d567e93e77b1",
- "after": "3c7190a0668b8ea0d0f9289e9aa21dc37abc0c37f05d59023a2919d99f966a9b",
+ "after": "8e0babc0ff2fd646014c4cd6e4158d5c7db906dd914a04135eb3e15ff332ac77",
  "edits": [
+  [
+   159,
+   159,
+   "import java.util.function.BiPredicate;\n"
+  ],
+  [
+   4315,
+   4315,
+   "    private static volatile BiPredicate<ServerPlayer, WheelShow> localReply = (player, response) -> false;\n\n    public static void setLocalReply(BiPredicate<ServerPlayer, WheelShow> receiver) {\n        localReply = receiver;\n    }\n\n"
+  ],
   [
    4425,
    4432,
@@ -41,6 +51,11 @@
    27592,
    27654,
    "sendOverlayMessage(Component.literal(\"Бори рядом нет\")"
+  ],
+  [
+   27751,
+   27940,
+   "WheelShow response = new WheelShow(боря.getName().getString(), ответы(игрок, боря, кровать),\n                кровать == null ? Long.MIN_VALUE : кровать.asLong());\n            if (!localReply.test(игрок, response)) Platform.get().sendToPlayer(игрок, response"
   ]
  ]
 }

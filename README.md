@@ -31,6 +31,8 @@ The counts include lines from earlier drops. Borya uses the same animated Englis
 4. Open a world and find Borya. Tap **R** to open his conversation wheel, or empty both hands and **right-click Borya**. Click **Ask…** to see available requests. On a new world, early requests can stay gray during the first three minutes of play.
 5. **K** opens Borya’s skills, **H** shows his camera and status, and **B** marks a problem. You can also press the conversation key from the main skills screen. To change it, open **Options → Controls → Key Binds → Borya’s choice wheel**. [Original English guide and release](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
 
+In singleplayer, the conversation wheel opens and applies choices inside the world running on your computer. This also applies to the host of an Essential shared world. On profiles such as Gooba, you can keep OpSec’s **Spoof as Vanilla** setting when playing as the host. Friends who join your world use the usual Fabric connection and need a profile that permits Borya’s mod messages.
+
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 
 Borya reacts to the nearest player's held items and mount, creatures he can see, nearby blocks, biomes and abandoned camps. He pauses between comments and waits before revisiting the same topic. To hear his native delivery on demand, an operator or single-player host with cheats can preview a line beside the nearest loaded story Borya. Press Tab after `/borya admin dialogue preview ` to list the lines available in your version.
@@ -66,7 +68,7 @@ Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove th
 
 Install the matching Borya JAR, Fabric API and Essential on both computers. The host opens a single-player world, then selects **Host World** in Essential and invites the other player. Essential can also use **R** for its emote wheel. If the emote wheel opens, change its binding in **Options → Controls → Key Binds**, or right-click Borya with both hands empty. You can resolve a **K** conflict in the same menu. [Essential downloads](https://essential.gg/downloads)
 
-The test report records the release hash, normal survival checks and two-client hosting checks for each version. [Gameplay test results](TESTING.md)
+The test report covers R in a Gooba survival world, all five singleplayer builds and two-client Essential hosting. [Gameplay test results](TESTING.md)
 
 ## Build
 
