@@ -4,7 +4,7 @@ Borya is a cat who can follow you around Minecraft, carry items and learn skills
 
 This is an unofficial Fabric port of DoNila’s mod with snixxyy’s English translation.
 
-[![Borya beside a lantern in a mineshaft](screenshots/lantern-portrait-preview.webp)](screenshots/)
+[![Borya and a wolf by a campfire beneath the aurora](screenshots/winter-lookout.png)](screenshots/winter-lookout.png)
 
 [View the five 4K screenshots](screenshots/)
 
