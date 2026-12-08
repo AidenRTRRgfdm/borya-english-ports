@@ -25,19 +25,20 @@ Each build includes the encounter lines from earlier drops. The dialogue count c
 
 ## Install
 
-1. Choose your exact Minecraft version and install Fabric Loader at or above the minimum shown for that profile. [Fabric Installer](https://fabricmc.net/use/installer/)
-2. Install the Fabric API release from the table. The API build ending in `+26.1.2` supports both 26.1 and 26.1.2. [Fabric API versions](https://modrinth.com/mod/fabric-api/versions)
-3. Download the JAR matching your exact Minecraft version from [GitHub Releases](../../releases). Put it in your profile’s `mods` folder alongside Fabric API. Keep one Borya JAR in each profile. For multiplayer, install the same versions on the client and server.
-4. Open a world and find Borya. Tap **R** to open his conversation wheel, or empty both hands and **right-click Borya**. Click **Ask…** to see available requests. On a new world, early requests can stay gray during the first three minutes of play.
-5. **K** opens Borya’s skills, **H** shows his camera and status, and **B** marks a problem. You can also press the conversation key from the main skills screen. To change it, open **Options → Controls → Key Binds → Borya’s choice wheel**. [Original English guide and release](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
+1. Install Fabric Loader for your Minecraft version. The table lists the minimum loader version. [Fabric Installer](https://fabricmc.net/use/installer/)
+2. Put the matching Fabric API JAR in the `mods` folder. The build ending in `+26.1.2` supports both 26.1 and 26.1.2. [Fabric API versions](https://modrinth.com/mod/fabric-api/versions)
+3. Put one Borya English JAR for that exact Minecraft version in the same folder. For multiplayer, install the same Fabric Loader, Fabric API and Borya versions on the server and each client. [Borya English releases](../../releases)
+
+## Controls
+
+- Open a world and find Borya. Tap **R** to open his conversation wheel, or empty both hands and **right-click Borya**. Click **Ask…** to see available requests. On a new world, early requests can stay gray during the first three minutes of play.
+- **K** opens Borya’s skills, **H** shows his camera and status, and **B** marks a problem. You can also press the conversation key from the main skills screen. To change it, open **Options → Controls → Key Binds → Borya’s choice wheel**. [Original English guide and release](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
 
 ## Playing together
 
 The host and every guest in the same world share one story Borya. Group size follows your host’s player limit. Anyone nearby can press **R** and choose **Follow me** or **Stop following**. While follow mode is on, he tracks the closest living player in his dimension and can switch to another player as you move. Spectators are excluded. Borya still needs rest and can pause for his other tasks.
 
 Any player can press **K** to buy an available skill. Borya, Combat and Mine each use their own pool of points shared by everyone in the world. Every open skills screen updates after a purchase. Friends who join later see the current balance and unlocks. When two players spend the last point at once, the server accepts one purchase. The world keeps its upgrades when the host saves and reopens it.
-
-For Essential on **Minecraft 1.21.11**, install Borya **1.3.0** on the host and every guest. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and OpSec installed. Guests using ViaFabricPlus should select **1.21.11**. Guests using OpSec should turn **Spoof as Vanilla** off, set **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 
@@ -69,10 +70,6 @@ For a group fight, stand on open ground and run these in order.
 ```
 
 Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove the temporary actors.
-
-## Essential multiplayer
-
-Install the matching Borya JAR, Fabric API and Essential on every computer. The host opens a single-player world, selects **Host World** in Essential and invites the other players. Essential can also use **R** for its emote wheel. If the emote wheel opens, change its binding in **Options → Controls → Key Binds**, or right-click Borya with both hands empty. You can resolve a **K** conflict in the same menu. [Essential downloads](https://essential.gg/downloads)
 
 ## Build
 
