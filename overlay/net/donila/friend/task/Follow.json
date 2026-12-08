@@ -1,11 +1,26 @@
 {
  "before": "76fdaf0e2af31be0fa7a174e55a6547c46e037a8fdaaba0f996fbf2e1c0b2b0b",
- "after": "6bd9c5becda153341d31fffdac4900b8d61b0020abbaeccf85991c25fa4e86f5",
+ "after": "f77785f56c013da50fc06d6a22269930a73ba94ff5f3067fb60c9806375b416c",
  "edits": [
+  [
+   17360,
+   17392,
+   ""
+  ],
   [
    21187,
    21327,
    "sendSystemMessage(Component.translatable(\"mcfriend.follow.tired\", new Object[]{who.getBlockX(), who.getBlockY(), who.getBlockZ()})"
+  ],
+  [
+   34861,
+   34861,
+   " || this.player != null\n                && (this.player.isRemoved() || !this.player.isAlive() || this.player.isSpectator())"
+  ],
+  [
+   34925,
+   35354,
+   "boolean following = who.switched(\"ходить за мной\");\n            double range = following || !who.былРядом() ? -1.0 : 64.0;\n            Player nearest = who.level().getNearestPlayer(who.getX(), who.getY(), who.getZ(), range,\n                entity -> EntitySelector.NO_SPECTATORS.test(entity) && entity.isAlive());\n            boolean handoff = following && this.player != null && nearest != this.player;\n            boolean restartPath = handoff && who.tasks().current() == this;\n            if (restartPath) this.end(who);\n            this.player = nearest;\n            if (handoff) {\n                this.тыБыл = null;\n                this.тыБылВТоннеле = null;\n                this.тыЛомал.clear();\n                this.видитПроверял = -1000;\n                this.сбоку = null;\n                this.сбокуДо = 0;\n                this.впередиДо = 0;\n                this.назадДо = 0;\n                if (nearest != null) {\n                    who.заМнойОтсюда(nearest.blockPosition(), who.level().getGameTime());\n                    if (restartPath) this.begin(who);\n                }"
   ]
  ]
 }

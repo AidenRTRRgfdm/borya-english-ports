@@ -1,33 +1,35 @@
-# Gameplay checks for Borya English 1.2.2
+# Gameplay checks for Borya English 1.3.0
 
-## Gooba conversation regression
+## Gooba 1.21.11 with Essential
 
-The control test used Minecraft 1.21.11, Fabric Loader 0.19.5, Gooba’s 40 enabled mod JARs, a copy of an existing survival world and the profile’s saved keybindings. Borya was alive and within conversation range. The profile assigned R to his wheel and backslash to Essential’s emotes. ViaFabricPlus had 26.2 selected.
+The host ran Gooba with ViaFabricPlus 4.4.15, Krypton 0.2.10 and its original strict OpSec settings. The guest selected native 1.21.11 in ViaFabricPlus, turned off Spoof as Vanilla and allowed `mcfriend` in OpSec’s custom whitelist. Both players connected and saw one story Borya with the same entity UUID.
 
-Two runs used Borya 1.2.1. With OpSec 1.1.7.1 set to **Spoof as Vanilla**, the game received K and opened skills. Tapping R, holding R through keyboard repeats and pressing R from skills all failed to open the wheel. In the comparison run, explicitly allowing Borya’s mod messages in the disposable profile restored the wheel. Clicking **Follow me** changed the companion’s follow state on the server. The earlier 1.2.1 controls test used different OpSec defaults and missed this profile-specific failure.
+The guest opened **R** and chose **Follow me**. The server recorded Borya walking toward the nearer host. After the players changed places, that same Borya turned and walked toward the nearer guest. The host chose **Stop following**. The guest reopened the wheel and saw **Follow me** again.
 
-With the 1.2.2 JAR installed and the original OpSec settings restored in the test copy, a macOS R keypress opened Borya’s conversation wheel. Holding R through repeats, pressing K then R, and right-clicking Borya with both hands empty also opened it. Clicking the visible **Follow me** option changed the integrated server’s follow state from off to on.
+With both **K** screens open, the guest bought Mine and the host bought Combat. Their screens and the server agreed on the remaining points and unlocked nodes. A purchase that lacked its prerequisite was rejected. When both players clicked the same node at once, the world charged once. When they selected different nodes with one point left, exactly one node unlocked.
 
-## Other Minecraft versions
+The host saved and closed the world. Both Minecraft processes restarted and the guest joined again. The same Borya, unlocked nodes and point balances were present in the reopened world.
 
-On **26.1, 26.1.2, 26.2 and 26.3**, R opened the wheel from normal gameplay and from the main skills screen. Each test clicked the visible **Follow me** option and checked that the authoritative follow state changed on the integrated server.
+## Minecraft 26.1, 26.1.2, 26.2 and 26.3
 
-## Essential Host World
+Each version ran two Minecraft clients through Essential Host World. The host and guest both saw one Borya, the guest turned following on and the host turned it off. From the open skills screen the two clients exercised the purchase handler for the Mine and Combat branches, Wooden Sword and Stone Pickaxe. Changes appeared on both clients and an attempted purchase with no remaining points was refused. A separate singleplayer world on each version also accepted a first tool purchase and deducted the point.
 
-On **1.21.11**, the host kept Gooba’s original OpSec settings, opened Borya’s wheel, then used Essential 1.5.2.1 to share the world. A second Minecraft client joined and opened its own wheel with R over Fabric networking. The guest clicked the visible **Follow me** option. The host stayed in the world while the guest had the wheel open, and the server applied the guest’s choice.
+The multiplayer tests used two processes on the same computer, connected through the actual port Essential opened. They covered hosting, joining and gameplay after connection. Internet invitations were outside these tests.
 
-On **26.3**, both the host and the guest opened their wheels with R. The guest selected **Follow me**, and the host server confirmed that following turned on. These tests connected two local clients through the port opened by Essential. They did not exercise internet invitations.
+## Dedicated servers and saved data
+
+Separate server-only Fabric launches on 1.21.11 and 26.3 loaded the mod, started a test world, applied a first tool purchase and rejected a duplicate. After shutdown, the world’s saved skill data contained the unlock and one spent point. All five versions also passed 63 checks covering purchase rules, prerequisite validation, points, packet round trips and isolation between play sessions.
 
 ## Release files
 
-All five JARs built from source matched the independent installer’s reconstruction from the original English archive.
+The independent installer reconstructed all five built JARs byte for byte from the pinned English release.
 
 | Minecraft Java | JAR SHA-256 |
 | --- | --- |
-| 1.21.11 | `a124409ae5aaa555df0e464ffadd20b21650b7629c95997c37e5fa3a43b25350` |
-| 26.1 | `6a64647c796e1bbbcdb4c63e98598240b6957ec2cb721d9220120ecc84523928` |
-| 26.1.2 | `34a6ff16dd4da3383827974679df3ae42415ffddd98bb10a72d6c90772e0c6a8` |
-| 26.2 | `7131ef32fde29e8d0666d9fb17f40dd1e7d13eb09ef1e778971ff7548752fcc3` |
-| 26.3 | `fe6610e762ecdaace4836f1e486ac579717db1a2b7ef84bf7eb7fdd730558d61` |
+| 1.21.11 | `fbce3c005e4a9ff0fe4957e71106c9f57b5e2a0464169bee5c766caefee4400c` |
+| 26.1 | `302aa663f1259e4a157fe8da32d7c180d2b54a1a119d51c0071aed999b889539` |
+| 26.1.2 | `d0881d6bd72fa4021b7c3ca42cc2ef6c8d9b1bc8a3a9da5566e7c98e39b9e2ba` |
+| 26.2 | `0f5e320f4d03709fea3b97449da9918be0cd7afb8b2e78f07669ea4c9fb5212a` |
+| 26.3 | `81180d7b8b9cfc34fa0c293f28b7c32a0e4b6b9e0175482c1ebf07916186f038` |
 
-Earlier reports cover the centered skills UI, encounter dialogue, original cat sounds and operator commands. [1.2.1 skills and click tests](../../blob/v1.2.1/TESTING.md) · [1.2.0 dialogue and command tests](../../blob/v1.2.0/TESTING.md)
+Earlier reports cover the skills UI layout, dialogue, original cat sounds, operator commands and the Gooba conversation wheel. [1.2.2 gameplay checks](../../blob/v1.2.2/TESTING.md)

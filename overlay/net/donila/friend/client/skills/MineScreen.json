@@ -1,7 +1,27 @@
 {
  "before": "4db97213535f69e21d44cb28e1f350467aabdad04399ca3b793896b338a13c90",
- "after": "058b48a68c3ef28425ae65a477e12df20d1f29a68402d220f5addd8820783f99",
+ "after": "3a7891e9592945f21911b0ecf725063fe42e7a515b6557423ac2e88d9c1b615c",
  "edits": [
+  [
+   21846,
+   21877,
+   "ClientSkills.mineOpened"
+  ],
+  [
+   26747,
+   26882,
+   "кирка(n))"
+  ],
+  [
+   26964,
+   26964,
+   "                return;\n"
+  ],
+  [
+   26978,
+   26978,
+   "            ClientSkills.buy(this, \"mine\", n.id(), accepted -> {\n                if (accepted) {\n                    this.взятие = new MineScreen.Взятие(n, Util.getMillis());\n                } else {\n                    з((SoundEvent)SoundEvents.NOTE_BLOCK_BASS.value(), 0.35, 0.7);\n                }\n            });\n"
+  ],
   [
    33901,
    36149,

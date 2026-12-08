@@ -1,0 +1,21 @@
+{
+ "before": "02cd82b94a6985b4d881a991fcd855a19df88e2e430cdcb3986d34487677eb48",
+ "after": "39a0b2e32b75341224e042cfcdbc4dfe40db3d80c6c4e87f6e75907153b430cb",
+ "edits": [
+  [
+   270,
+   357,
+   "java.util.List<String> ЗА_ОЧКО = java.util.List.of(\"и1\", \"и2\", \"и3\", \"и4\", \"и5\", \"бой\", \"шахта\", \"добыча\")"
+  ],
+  [
+   1051,
+   1064,
+   "if (п.прожито >= п.nextPointTime) {\n                    п.nextPointTime = нужно(заработано() + 1);\n                    п.изменено();\n                } else {\n                    п.setDirty();\n                }"
+  ],
+  [
+   2276,
+   2276,
+   "!ЗА_ОЧКО.contains(id) || "
+  ]
+ ]
+}

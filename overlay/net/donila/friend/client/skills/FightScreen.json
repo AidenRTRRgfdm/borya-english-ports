@@ -1,7 +1,12 @@
 {
  "before": "d1fb9ffb8de2c61065e20bdcd4e7f96f26d2811c1f5f9d856aca8aa4eb4c77e3",
- "after": "f8afb4afcfa17cd6be63aa705d30b9d121422078053e58b7e770f9864b1f2c18",
+ "after": "4b0bc99a6d35200d5eba45eb9ef3d518b0ff444d750f7efc32c80bf1cc3bc209",
  "edits": [
+  [
+   25666,
+   25890,
+   "ClientSkills.buy(this, \"fight\", n.id(), accepted -> {\n                if (accepted) {\n                    this.взятие = new FightScreen.Взятие(n, Util.getMillis());\n                } else {\n                    з((SoundEvent)SoundEvents.NOTE_BLOCK_BASS.value(), 0.35, 0.7);\n                }\n            });"
+  ],
   [
    32475,
    34723,

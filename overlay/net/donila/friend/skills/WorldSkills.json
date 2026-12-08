@@ -1,6 +1,6 @@
 {
  "before": "125209418a3f166edc11a4515dd8360b37a90292e4527c8b423572a3befee4dd",
- "after": "c5209962270bf57c02717f780dba6629926059fc7a2a34a92d67c93db2441234",
+ "after": "8d35dc2504f712e270683f8f953f8015cbfc1b32c1ab24cfe5e284947b271af5",
  "edits": [
   [
    823,
@@ -8,9 +8,34 @@
    "net.minecraft.world.level.saveddata.SavedDataType<WorldSkills> FACTORY = net.donila.friend.compat.LegacyTags.saved(\"mcfriend_skills\", WorldSkills::новая, WorldSkills::load, value -> value.save(new CompoundTag(), null)"
   ],
   [
+   982,
+   982,
+   "    private static final ThreadLocal<WorldSkills> clientView = new ThreadLocal<>();\n    private boolean receivedSnapshot;\n    long nextPointTime;\n    final java.util.concurrent.atomic.AtomicLong revision = new java.util.concurrent.atomic.AtomicLong();\n    long lastRevision;\n    CompoundTag lastBroadcast;\n    final java.util.Map<String, Integer> extraTiers = new java.util.concurrent.ConcurrentHashMap<>();\n    final java.util.Map<String, Integer> extraShown = new java.util.concurrent.ConcurrentHashMap<>();\n"
+  ],
+  [
+   2375,
+   2388,
+   "WorldSkills view = clientView.get();\n        return view == null ? сейчас : view;\n    }\n\n    public static void beginClientView() {\n        clientView.set(new WorldSkills());\n    }\n\n    public static void clearClientView() {\n        clientView.remove();\n    }\n\n    public static void applyClientSnapshot(CompoundTag snapshot) {\n        WorldSkills previous = clientView.get();\n        if (previous == null) return;\n        WorldSkills updated = load(snapshot, null);\n        // A remote player's reveal animations are local to that player. Preserve\n        // them while refreshing authoritative points, experience, tiers and nodes.\n        if (previous.receivedSnapshot) {\n            updated.очкиБориПоказано = previous.очкиБориПоказано;\n            updated.ступеньБориПоказана = previous.ступеньБориПоказана;\n            updated.extraShown.clear();\n            updated.extraShown.putAll(previous.extraShown);\n            if (updated.уровеньБоя >= previous.уровеньБоя && updated.открытые.containsAll(previous.открытые.stream().filter(key -> key.startsWith(\"fight.\")).toList())) {\n                updated.стенкиПоказаны = previous.стенкиПоказаны;\n                updated.узлыПоказаны = previous.узлыПоказаны;\n                updated.ступеньБояПоказана = previous.ступеньБояПоказана;\n                updated.замокБояСломан = previous.замокБояСломан;\n            }\n            if (updated.уровеньШахты >= previous.уровеньШахты && updated.открытые.containsAll(previous.открытые.stream().filter(key -> key.startsWith(\"mine.\")).toList())) {\n                updated.стенкиШахтыПоказаны = previous.стенкиШахтыПоказаны;\n                updated.узлыШахтыПоказаны = previous.узлыШахтыПоказаны;\n                updated.ступеньШахтыПоказана = previous.ступеньШахтыПоказана;\n                updated.киркаШахтыПоказана = previous.киркаШахтыПоказана;\n            }\n        }\n        updated.receivedSnapshot = true;\n        clientView.set(updated)"
+  ],
+  [
+   2784,
+   2784,
+   "        SkillSync.register();\n"
+  ],
+  [
    2915,
    2934,
    ""
+  ],
+  [
+   2991,
+   2991,
+   "        this.revision.incrementAndGet();\n"
+  ],
+  [
+   3114,
+   3114,
+   "        for (String branch : SkillTiers.EXTRA_BRANCHES) {\n            if (тег.contains(\"tier_\" + branch)) п.extraTiers.put(branch, тег.getIntOr(\"tier_\" + branch, 1));\n            if (тег.contains(\"shown_\" + branch)) п.extraShown.put(branch, тег.getIntOr(\"shown_\" + branch, 1));\n        }\n"
   ],
   [
    3190,
@@ -36,6 +61,11 @@
    5035,
    5055,
    "Or(\"первоеКопаниеЖдёт\", false"
+  ],
+  [
+   5155,
+   5155,
+   "        this.extraTiers.forEach((branch, tier) -> nbt.putInt(\"tier_\" + branch, tier));\n        this.extraShown.forEach((branch, tier) -> nbt.putInt(\"shown_\" + branch, tier));\n"
   ],
   [
    8020,

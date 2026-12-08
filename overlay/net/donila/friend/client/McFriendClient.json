@@ -1,11 +1,16 @@
 {
  "before": "4a40e348ef54a62f7accf044479ad9fc028a5ef5989264dc38defc60ff24624b",
- "after": "d7888113bf2cf562b64e8fbad19a63906b13a91ac33ce6e7bf6ae30efeb7e24c",
+ "after": "b5562af66aeb90f4cb778123f963ad3bdaa5b2037271ea84c4002c752adc8616",
  "edits": [
   [
    339,
    339,
    "import net.donila.friend.client.wheel.LocalWheel;\n"
+  ],
+  [
+   870,
+   888,
+   "client.skills.ClientSkill"
   ],
   [
    1627,
@@ -20,7 +25,12 @@
   [
    3528,
    3777,
-   "LocalWheel.register();\n        Platform.get().network().onClient(WheelShow.TYPE, (payload, context) ->\n            context.client().execute(() -> LocalWheel.show(context.client(), payload)"
+   "LocalPlaySession.register();\n        LocalWheel.register();\n        ClientSkills.register();\n        Platform.get().network().onClient(WheelShow.TYPE, (payload, context) ->\n            context.client().execute(() -> LocalWheel.show(context.client(), payload)"
+  ],
+  [
+   6790,
+   6808,
+   "ClientSkills.returnedToGame"
   ],
   [
    7707,

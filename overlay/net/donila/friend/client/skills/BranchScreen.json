@@ -1,16 +1,26 @@
 {
  "before": "50a629672216d35901b10cfebb55d624100019b8cc76995f4651ec403f2b938e",
- "after": "e6454234d6c8062d493e6adb7643f62d5c0f3595112ecf28235f574b3a0e0c8b",
+ "after": "1137b805c015186423e5ae3990a3fe7468dbfde65c8c17ca64e02c1a823ced96",
  "edits": [
+  [
+   2941,
+   3481,
+   "float k = this.масштаб();\n        Branches.Узел node = this.найти((mouseX - originX(k)) / k, (mouseY - originY(k)) / k);\n        if (button == 0 && node != null && this.вид(node) == Branches.Вид.МОЖНО) {\n            ClientSkills.buy(this, this.ветка.id(), node.id(), accepted -> {\n                if (accepted) {\n                    this.minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));\n                    SkillSounds.звук(SoundEvents.EXPERIENCE_ORB_PICKUP, 0.22, 1.1);\n                    SkillSounds.звук(SoundEvents.AMETHYST_BLOCK_CHIME, 0.5, 1.0);\n                } else {\n                    SkillSounds.звук((SoundEvent)SoundEvents.NOTE_BLOCK_BASS.value(), 0.35, 0.7);\n                }\n            });"
+  ],
   [
    3883,
    3948,
-   "FightScreen.пикселейНаТочку(окно, 370, 244) / окно.getGuiScale("
+   "FightScreen.пикселейНаТочку(окно, 370, 244) / окно.getGuiScale();\n    }\n\n    private float originX(float scale) {\n        Window window = this.minecraft.getWindow();\n        double guiScale = window.getGuiScale();\n        return (float)(Math.floor((window.getWidth() - 370.0 * scale * guiScale) / 2.0) / guiScale);\n    }\n\n    private float originY(float scale) {\n        Window window = this.minecraft.getWindow();\n        double guiScale = window.getGuiScale();\n        double pixels = scale * guiScale;\n        return (float)(Math.floor((window.getHeight() - 244.0 * pixels) / 2.0 + 3.0 * pixels) / guiScale"
   ],
   [
    5710,
    5773,
    ""
+  ],
+  [
+   5852,
+   6133,
+   "float x0 = originX(k);\n        float y0 = originY(k"
   ]
  ]
 }

@@ -31,7 +31,13 @@ The counts include lines from earlier drops. Borya uses the same animated Englis
 4. Open a world and find Borya. Tap **R** to open his conversation wheel, or empty both hands and **right-click Borya**. Click **Ask…** to see available requests. On a new world, early requests can stay gray during the first three minutes of play.
 5. **K** opens Borya’s skills, **H** shows his camera and status, and **B** marks a problem. You can also press the conversation key from the main skills screen. To change it, open **Options → Controls → Key Binds → Borya’s choice wheel**. [Original English guide and release](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
 
-In singleplayer, the conversation wheel opens and applies choices inside the world running on your computer. This also applies to the host of an Essential shared world. On profiles such as Gooba, you can keep OpSec’s **Spoof as Vanilla** setting when playing as the host. Friends who join your world use the usual Fabric connection and need a profile that permits Borya’s mod messages.
+## Playing together
+
+Everyone in the same world shares one story Borya. Either player can press **R** near him and choose **Follow me** or **Stop following**. While follow mode is on, he tracks the closest living player in his dimension and can switch to another player as you move. Spectators are excluded. Borya still needs rest and can pause for his other tasks.
+
+Open **K** on either computer to buy an available skill. Borya, Combat and Mine each use their own pool of points shared by everyone in the world. Both open screens update after a purchase. When two players spend the last point at once, the server accepts one purchase. The world keeps its upgrades when the host saves and reopens it.
+
+For Essential on **Gooba 1.21.11**, use Borya **1.3.0** on both computers. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and the original Gooba OpSec settings. A friend joining from Gooba should select **1.21.11** in ViaFabricPlus. On the guest, turn **Spoof as Vanilla** off, set OpSec’s **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 

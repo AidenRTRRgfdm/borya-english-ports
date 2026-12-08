@@ -9,13 +9,15 @@ def resources(v,original,voices):
         files={n:z.read(n) for n in z.namelist() if not n.endswith(('.class','/')) and not n.startswith('META-INF/')}
     main=json.loads(files['fabric.mod.json'])
     legacy = v == '1.21.11'
-    release = '1.2.2'
+    release = '1.3.0'
     main.update(version=release+'+mc'+v, name='Borya English',contributors=['snixxyy (English translation)','Unofficial version port'])
     main['entrypoints']={'main':['net.donila.friend.fabric.McFriendFabric'],'client':['net.donila.friend.fabric.McFriendClientFabric']}
     main['depends'].update(minecraft='='+v,java='>=21' if legacy else '>=25',fabricloader='>=0.19.5' if legacy else '>=0.20.1')
     files['fabric.mod.json']=dump(main)
     cc=json.loads(files['mcfriend.client.mixins.json'])
     cc['client']=[n for n in cc['client'] if n!='ModelHeads']+['GraphicsStateAccess','CompanionRendererSelection']
+    if legacy:
+        cc['client'].append('HostedConnectionCompression')
     files['mcfriend.client.mixins.json']=dump(cc)
     for n in list(files):
         if n.startswith('assets/mcfriend/models/item/') and n.endswith('.json'):

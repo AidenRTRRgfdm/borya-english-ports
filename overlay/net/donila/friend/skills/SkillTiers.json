@@ -1,0 +1,56 @@
+{
+ "before": "681a08766743e02b31025bb2899053d6b1b7ae57fd18d13174d61e31c4c0a420",
+ "after": "69f248c198fd4f111b184ced3ce1d0a4ebab41922cf455d5306a0884999c2976",
+ "edits": [
+  [
+   52,
+   102,
+   "List"
+  ],
+  [
+   250,
+   410,
+   "static final List<String> EXTRA_BRANCHES = List.of(\"herd\", \"garden\", \"friend\""
+  ],
+  [
+   761,
+   768,
+   "WorldSkills.get().extraTiers"
+  ],
+  [
+   1328,
+   1336,
+   "WorldSkills.get().extraShown"
+  ],
+  [
+   1392,
+   1534,
+   ""
+  ],
+  [
+   1602,
+   1607,
+   "EXTRA_BRANCHES.contains"
+  ],
+  [
+   1680,
+   1738,
+   "WorldSkills world = WorldSkills.get();\n            world.extraTiers.put(ветка, ст);\n            world.extraShown.put(ветка, ст);\n            world.изменено("
+  ],
+  [
+   1834,
+   1838,
+   "!EXTRA_BRANCHES.contains"
+  ],
+  [
+   1987,
+   2053,
+   "WorldSkills world = WorldSkills.get();\n        world.extraShown.putIfAbsent(ветка, ст);\n        world.extraTiers.put(ветка, ст + 1);\n        world.изменено("
+  ],
+  [
+   2543,
+   2579,
+   "if (EXTRA_BRANCHES.contains(ветка)) {\n            WorldSkills world = WorldSkills.get();\n            world.extraShown.put(ветка, ст);\n            world.изменено("
+  ]
+ ]
+}
