@@ -6,15 +6,15 @@ An unofficial five-version port of DoNila's Borya companion with snixxyy's Engli
 
 [View the five 4K screenshots](screenshots/)
 
-| Minecraft Java | Java to play | Minimum Fabric Loader | Fabric API used for this build | Encounter lines in this version |
-| --- | --- | --- | --- | ---: |
-| 1.21.11 | 21 | 0.19.5 | 0.141.7+1.21.11 | 48 |
-| 26.1 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 |
-| 26.1.2 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 |
-| 26.2 | 25 | 0.20.1 | 0.161.1+26.2 | 99 |
-| 26.3 | 25 | 0.20.1 | 0.168.0+26.3 | 119 |
+| Minecraft Java | Java to play | Minimum Fabric Loader | Fabric API used for this build | New encounter lines | Distinct dialogue templates |
+| --- | --- | --- | --- | ---: | ---: |
+| 1.21.11 | 21 | 0.19.5 | 0.141.7+1.21.11 | 48 | 6,069 |
+| 26.1 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 | 6,105 |
+| 26.1.2 | 25 | 0.20.1 | 0.155.4+26.1.2 | 84 | 6,105 |
+| 26.2 | 25 | 0.20.1 | 0.161.1+26.2 | 99 | 6,120 |
+| 26.3 | 25 | 0.20.1 | 0.168.0+26.3 | 119 | 6,140 |
 
-The counts include lines from earlier drops. Borya uses the same animated English speech bubbles and mood-dependent cat sounds that he uses throughout the original mod.
+Each build includes the encounter lines from earlier drops. The dialogue count combines the original phrase catalog with those encounters and counts repeated English wording once. Each line with placeholders counts as one template. Borya displays the text in bubbles and makes his original cat sounds.
 
 | Minecraft drop | Encounters to try with Borya nearby |
 | --- | --- |
@@ -33,11 +33,11 @@ The counts include lines from earlier drops. Borya uses the same animated Englis
 
 ## Playing together
 
-Everyone in the same world shares one story Borya. Either player can press **R** near him and choose **Follow me** or **Stop following**. While follow mode is on, he tracks the closest living player in his dimension and can switch to another player as you move. Spectators are excluded. Borya still needs rest and can pause for his other tasks.
+The host and every guest in the same world share one story Borya. Group size follows your host’s player limit. Anyone nearby can press **R** and choose **Follow me** or **Stop following**. While follow mode is on, he tracks the closest living player in his dimension and can switch to another player as you move. Spectators are excluded. Borya still needs rest and can pause for his other tasks.
 
-Open **K** on either computer to buy an available skill. Borya, Combat and Mine each use their own pool of points shared by everyone in the world. Both open screens update after a purchase. When two players spend the last point at once, the server accepts one purchase. The world keeps its upgrades when the host saves and reopens it.
+Any player can press **K** to buy an available skill. Borya, Combat and Mine each use their own pool of points shared by everyone in the world. Every open skills screen updates after a purchase. Friends who join later see the current balance and unlocks. When two players spend the last point at once, the server accepts one purchase. The world keeps its upgrades when the host saves and reopens it.
 
-For Essential on **Gooba 1.21.11**, use Borya **1.3.0** on both computers. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and the original Gooba OpSec settings. A friend joining from Gooba should select **1.21.11** in ViaFabricPlus. On the guest, turn **Spoof as Vanilla** off, set OpSec’s **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
+For Essential on **Gooba 1.21.11**, install Borya **1.3.0** on the host and every guest. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and the original Gooba OpSec settings. A friend joining from Gooba should select **1.21.11** in ViaFabricPlus. On the guest, turn **Spoof as Vanilla** off, set OpSec’s **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 
@@ -72,9 +72,9 @@ Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove th
 
 ## Essential multiplayer
 
-Install the matching Borya JAR, Fabric API and Essential on both computers. The host opens a single-player world, then selects **Host World** in Essential and invites the other player. Essential can also use **R** for its emote wheel. If the emote wheel opens, change its binding in **Options → Controls → Key Binds**, or right-click Borya with both hands empty. You can resolve a **K** conflict in the same menu. [Essential downloads](https://essential.gg/downloads)
+Install the matching Borya JAR, Fabric API and Essential on every computer. The host opens a single-player world, selects **Host World** in Essential and invites the other players. Essential can also use **R** for its emote wheel. If the emote wheel opens, change its binding in **Options → Controls → Key Binds**, or right-click Borya with both hands empty. You can resolve a **K** conflict in the same menu. [Essential downloads](https://essential.gg/downloads)
 
-The test report covers R in a Gooba survival world, all five singleplayer builds and two-client Essential hosting. [Gameplay test results](TESTING.md)
+The test report covers singleplayer and shared Borya controls and progression in Essential-hosted worlds. [Gameplay test results](TESTING.md)
 
 ## Build
 
