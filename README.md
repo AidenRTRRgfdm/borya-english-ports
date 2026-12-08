@@ -37,7 +37,7 @@ The host and every guest in the same world share one story Borya. Group size fol
 
 Any player can press **K** to buy an available skill. Borya, Combat and Mine each use their own pool of points shared by everyone in the world. Every open skills screen updates after a purchase. Friends who join later see the current balance and unlocks. When two players spend the last point at once, the server accepts one purchase. The world keeps its upgrades when the host saves and reopens it.
 
-For Essential on **Gooba 1.21.11**, install Borya **1.3.0** on the host and every guest. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and the original Gooba OpSec settings. A friend joining from Gooba should select **1.21.11** in ViaFabricPlus. On the guest, turn **Spoof as Vanilla** off, set OpSec’s **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
+For Essential on **Minecraft 1.21.11**, install Borya **1.3.0** on the host and every guest. The host can keep ViaFabricPlus 4.4.15, Krypton 0.2.10 and OpSec installed. Guests using ViaFabricPlus should select **1.21.11**. Guests using OpSec should turn **Spoof as Vanilla** off, set **Whitelist Mode** to **CUSTOM**, and allow **Borya English** (`mcfriend`).
 
 The optional Python installer can also reconstruct the JAR. It downloads the original English release, applies the patch for your version, and verifies the result against the release hash. For an offline install using a previously downloaded original, run `python3 install.py 26.3 --base borya_beta_by_snixxyy.zip`. To reconstruct every version in one run, use `python3 install.py all`.
 
@@ -73,8 +73,6 @@ Use `/borya fun ceasefire` to stop the fight and `/borya fun clear` to remove th
 ## Essential multiplayer
 
 Install the matching Borya JAR, Fabric API and Essential on every computer. The host opens a single-player world, selects **Host World** in Essential and invites the other players. Essential can also use **R** for its emote wheel. If the emote wheel opens, change its binding in **Options → Controls → Key Binds**, or right-click Borya with both hands empty. You can resolve a **K** conflict in the same menu. [Essential downloads](https://essential.gg/downloads)
-
-The test report covers singleplayer and shared Borya controls and progression in Essential-hosted worlds. [Gameplay test results](TESTING.md)
 
 ## Build
 
