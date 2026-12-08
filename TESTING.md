@@ -14,7 +14,17 @@ The host saved and closed the world. Both Minecraft processes restarted and the 
 
 Each version ran two Minecraft clients through Essential Host World. The host and guest both saw one Borya, the guest turned following on and the host turned it off. From the open skills screen the two clients exercised the purchase handler for the Mine and Combat branches, Wooden Sword and Stone Pickaxe. Changes appeared on both clients and an attempted purchase with no remaining points was refused. A separate singleplayer world on each version also accepted a first tool purchase and deducted the point.
 
-The multiplayer tests used two processes on the same computer, connected through the actual port Essential opened. They covered hosting, joining and gameplay after connection. Internet invitations were outside these tests.
+The multiplayer tests ran separate Minecraft processes on one computer, connected through the port Essential opened. They covered hosting, joining and gameplay after connection. Internet invitations were outside these tests.
+
+## Playing with two guests
+
+On all five Minecraft versions, a host and two guests connected to the same Essential world in three separate game clients. Each client saw the same story Borya UUID.
+
+On Gooba 1.21.11, the first guest bought Mine. The second guest joined afterwards, saw Mine already unlocked and bought Combat. All three open skills screens showed both unlocks and two points left. Each player used the conversation wheel. When following was active, the Gooba wheel offered **You don't have to follow me**. Borya walked toward the host, then turned and walked toward the second guest when that guest became closest. All three clients had the full Gooba profile, including ViaFabricPlus and Krypton.
+
+On 26.1, 26.1.2, 26.2 and 26.3, the second guest turned following back on from the conversation wheel. During the skills check, the second guest saw the first four purchases and bought the fifth skill. The host and first guest saw that purchase and the updated point balance.
+
+A separate 26.3 server test used four simulated players. Each could open Borya’s wheel, and moving each one closer in turn switched Borya’s target through all four. A late joiner received the current unlocks, and all four received the next purchase.
 
 ## Dedicated servers and saved data
 
