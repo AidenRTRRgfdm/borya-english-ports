@@ -1,11 +1,16 @@
 {
  "before": "d2146a6923efb8ac4ec46d8a1ba7d716bbea2dbdba16e6755d22d567e93e77b1",
- "after": "8e0babc0ff2fd646014c4cd6e4158d5c7db906dd914a04135eb3e15ff332ac77",
+ "after": "abf7bec23435e4d736defd6ddcf409cc5f8da7ba78a492dc6f4b123feeff85d6",
  "edits": [
   [
    159,
    159,
    "import java.util.function.BiPredicate;\n"
+  ],
+  [
+   1460,
+   1460,
+   "    public static final String HIGHLIGHT = \"highlight_borya\";\n"
   ],
   [
    4315,
@@ -28,6 +33,11 @@
    "DarkOutside"
   ],
   [
+   10518,
+   10518,
+   "        ответы.add(BoryaLocator.OPTION);\n"
+  ],
+  [
    18099,
    18106,
    "l"
@@ -48,14 +58,29 @@
    "l"
   ],
   [
-   27592,
+   27546,
+   27546,
+   "        WheelShow response;\n"
+  ],
+  [
+   27586,
    27654,
-   "sendOverlayMessage(Component.literal(\"Бори рядом нет\")"
+   "response = new WheelShow(\"Borya\", List.of(BoryaLocator.OPTION), Long.MIN_VALUE"
   ],
   [
    27751,
    27940,
-   "WheelShow response = new WheelShow(боря.getName().getString(), ответы(игрок, боря, кровать),\n                кровать == null ? Long.MIN_VALUE : кровать.asLong());\n            if (!localReply.test(игрок, response)) Platform.get().sendToPlayer(игрок, response"
+   "response = new WheelShow(боря.getName().getString(), ответы(игрок, боря, кровать),\n                кровать == null ? Long.MIN_VALUE : кровать.asLong()"
+  ],
+  [
+   27953,
+   27953,
+   "        if (!localReply.test(игрок, response)) Platform.get().sendToPlayer(игрок, response);\n"
+  ],
+  [
+   28032,
+   28032,
+   "        if (HIGHLIGHT.equals(выбор.id())) return BoryaLocator.locate(игрок);\n"
   ]
  ]
 }

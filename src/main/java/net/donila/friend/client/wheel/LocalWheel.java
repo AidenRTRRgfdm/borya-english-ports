@@ -16,6 +16,7 @@ public final class LocalWheel {
     public static void register() {
         Wheel.setLocalReply((player, response) ->
             LocalPlaySession.deliver(player, client -> show(client, response)));
+        ClientBoryaHighlight.register();
     }
 
     public static void ask(WheelAsk request) {

@@ -1,32 +1,32 @@
 {
   "1.21.11": {
     "filename": "Borya-English-Fabric-1.21.11.jar",
-    "size": 4659742,
-    "sha256": "fbce3c005e4a9ff0fe4957e71106c9f57b5e2a0464169bee5c766caefee4400c",
-    "patch_sha256": "9b3b7c4dcffa6eb3d78f551f9aeae940fbeb1dd344eaae95822a8cd8e9d4bc44"
+    "size": 4668188,
+    "sha256": "cdc1b85a588ed2c8aee65509f7f13aa2946a398cab90cf75c94e1e062e64686d",
+    "patch_sha256": "4ad52f0711b61240cb64bfb47c4ec997c2272b7de5b0144a180f9fb7768cc9fb"
   },
   "26.1": {
     "filename": "Borya-English-Fabric-26.1.jar",
-    "size": 4740583,
-    "sha256": "302aa663f1259e4a157fe8da32d7c180d2b54a1a119d51c0071aed999b889539",
-    "patch_sha256": "520bdefa9912a6a7743a9b66a427a47c58fafc65897b6949a9fd57e4cdf42f8a"
+    "size": 4749132,
+    "sha256": "edf99bfd2f36cddc5c1f3c76710338e3ee536e62afa1a90ead08a3c8c04c40c1",
+    "patch_sha256": "5cb68f1fbd7d3971d9093c2eef1e67cc6949d119dffd9ea1a57120803d45bbdc"
   },
   "26.1.2": {
     "filename": "Borya-English-Fabric-26.1.2.jar",
-    "size": 4740586,
-    "sha256": "d0881d6bd72fa4021b7c3ca42cc2ef6c8d9b1bc8a3a9da5566e7c98e39b9e2ba",
-    "patch_sha256": "cdc4e6ae13cb695826204f617867c99ec2ddbd6457cbb3dd386be70946d7a40d"
+    "size": 4749135,
+    "sha256": "994ef86eb47b9346c6ec138446408c82feddbc501a02d92b9bbdaceebd98778a",
+    "patch_sha256": "97b558d80db8971102f34e9739eb6778cdf42203167bf51c7b5032f66e9b8644"
   },
   "26.2": {
     "filename": "Borya-English-Fabric-26.2.jar",
-    "size": 4743966,
-    "sha256": "0f5e320f4d03709fea3b97449da9918be0cd7afb8b2e78f07669ea4c9fb5212a",
-    "patch_sha256": "2258c88ecc19619611a236141b879e177e5e398687e49bf928109c8114458381"
+    "size": 4752508,
+    "sha256": "cbbbe5ebdae8af264813596940301de2b47e579dd4b35cdbe6adac5787cbf22e",
+    "patch_sha256": "f11194475f2fc789110a352ec8e1c77adeaafcf117ef759f930ad04c66751c1b"
   },
   "26.3": {
     "filename": "Borya-English-Fabric-26.3.jar",
-    "size": 4749074,
-    "sha256": "81180d7b8b9cfc34fa0c293f28b7c32a0e4b6b9e0175482c1ebf07916186f038",
-    "patch_sha256": "f513c0483a6d52a014bc1840d0c909e2c22447cf134dc724a0ef857838dddc06"
+    "size": 4757617,
+    "sha256": "4dd4e599052acc5e37c189940e5cb2a3b7efa1b2c23dfc2dbc74ae68798d79a8",
+    "patch_sha256": "0906eea41bcfe1b16434599ee2bba88444d5435283636d1de467aa80d3933a3c"
   }
 }

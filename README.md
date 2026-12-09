@@ -36,6 +36,7 @@ Borya notices what you’re holding or riding, along with nearby creatures, bloc
 ## Controls
 
 - **Talk to Borya** — Stand near him and press **R**, or right-click him with both hands empty. Choose **Ask…** to see what you can ask him to do. In a new world, **Get some wood** and **Find some food** become available after three minutes of normal play.
+- **Find Borya** — Press **R** and choose **Highlight Borya**. A gold outline shows through walls for 10 seconds while he’s in rendering range. His location appears above your hotbar. If he’s in another dimension, you’ll see which one. If his chunk is unloaded, you’ll see his last known area when one has been recorded. Only the player who asks sees the outline.
 - **K** opens his skill trees. **H** shows his camera and status. **B** marks a problem.
 - **R** also opens the conversation wheel from the main skills screen. You can change the key under **Options → Controls → Key Binds → Borya’s choice wheel**. [Original English guide](https://github.com/snixxyy/borya-english/releases/tag/v1.0)
 

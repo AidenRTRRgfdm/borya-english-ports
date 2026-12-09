@@ -7,6 +7,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Items;
 import net.donila.friend.entity.BoryaEntity;
+import net.donila.friend.client.wheel.ClientBoryaHighlight;
 import net.donila.friend.talk.Speaks;
 
 public final class CompanionRenderState extends AvatarRenderState {
@@ -18,6 +19,7 @@ public final class CompanionRenderState extends AvatarRenderState {
     void capture(LivingEntity entity, float partialTick) {
         subject = entity;
         partial = partialTick;
+        if (ClientBoryaHighlight.appliesTo(entity)) outlineColor = 0xFFFFD05A;
         showHat = showJacket = showLeftPants = showRightPants = showLeftSleeve = showRightSleeve = true;
         var offhand = entity.getOffhandItem();
         pointing = (entity instanceof BoryaEntity b && b.показывает()) || offhand.is(ItemTags.FLOWERS)

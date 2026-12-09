@@ -1,16 +1,21 @@
 {
  "before": "db01277ab143ef9b1d947de980363369251b494cfd8d0f843fa7d9902121e683",
- "after": "6e297064aa7a0d8a308f00e5185cd8f5caa45d49a1228d5ad032e088fa37d99d",
+ "after": "928f5448de5e99f36d2842188a0cbdf2ce298285367bb8b287f367dca13d3574",
  "edits": [
   [
-   398,
-   442,
-   ""
+   423,
+   440,
+   "wheel.Wheel"
   ],
   [
    9781,
    9844,
    ""
+  ],
+  [
+   10246,
+   10283,
+   "почему().isEmpty() && (!к.ответ.можно() || Wheel.HIGHLIGHT.equals(к.ответ.id())"
   ],
   [
    14150,
@@ -44,8 +49,8 @@
   ],
   [
    24139,
-   24166,
-   "LocalWheel.pick"
+   24261,
+   "LocalWheel.pick(new WheelPick(к.ответ.id(), this.колесо.кровать()));\n        if (this.minecraft.player != null && !Wheel.HIGHLIGHT.equals(к.ответ.id())"
   ]
  ]
 }

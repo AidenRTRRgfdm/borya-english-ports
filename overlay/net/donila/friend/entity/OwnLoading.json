@@ -1,6 +1,6 @@
 {
  "before": "c4660b7060ff0eb9bbd4db1d6c454f1cebedaf252821fcdabb2f878032493c50",
- "after": "eaa1b9f570814ee2548efcba057f9e16891e1ec592e6e29c717132491d96fdc3",
+ "after": "91c3e7039f0abb7c6d83d30ee231e41c8e4f9cfd6538d791a31671e4a2979d18",
  "edits": [
   [
    850,
@@ -11,6 +11,11 @@
    1148,
    1260,
    " БУДИЛЬНИК = Platform.get().registry().register(net.minecraft.core.registries.BuiltInRegistries.TICKET_TYPE, McFriend.id(\"mcfriend_borya_wake\"), new TicketType(1200L, TicketType.FLAG_LOADING | TicketType.FLAG_SIMULATION)"
+  ],
+  [
+   1321,
+   1321,
+   "    public static Map<UUID, Long> rememberedChunks(ServerLevel level) {\n        OwnLoading records = level.getDataStorage().get(FACTORY);\n        return records == null ? Map.of() : Map.copyOf(records.где);\n    }\n\n"
   ],
   [
    1447,
